@@ -250,3 +250,17 @@ Dudas:
 - **Varón febril:** EAU 2024 literal, mínimo 2 semanas, preferiblemente con quinolona; IDSA y la ITU complicada de la EAU, 14 días solo si no se descarta prostatitis. Puesto «hasta 14 días si puede ser prostatitis». ¿Preferís «14 días» sin matiz?
 - **Criterio ambulatorio** (fiebre < 39 °C, sin dolor intenso ni vómitos): SEIMC 2017, para mujeres sin factores de riesgo. Lo hemos extendido al adulto sin sepsis; ¿lo dejamos así?
 - Sin diapositiva CLAVE MIR. Fuera de la ficha: embarazo, sonda vesical y cistitis (posible ficha aparte).
+
+## Cuenta atrás MIR 05-08 (`mir-ep05/` a `mir-ep08/`, solo carruseles), 30/11
+Generador: `python3 tools/mir_lote_05_08.py borradores`. Sin imágenes (no se ha descargado ninguna sin permiso). Casos propios; no se tuvo acceso al documento de planificación de casos de la serie. Sin revisor clínico independiente. Fuentes y justificación en el `CASOS.md` de cada carpeta.
+Dudas:
+- MIR 05: **Velocidad del potasio:** la CUN permite hasta 20 mEq/h sin vía central (máximo 40 mEq/h); el Parc Taulí, 20-40 mEq/h con ≤ 60 mEq/L. En la diapositiva va la cifra prudente (20). La cifra de la ERC 2025 no se pudo leer en la copia consultada [VERIFICAR DATO CLÍNICO]. ¿Cuál es el protocolo del HUPM?
+- MIR 05: La dosis de magnesio no figura en las diapositivas. ¿La añadimos?
+- MIR 06: No se dan en las diapositivas la tabla de dosis de tenecteplasa por peso, los tiempos del bolo ni la carga de clopidogrel en > 75 años (no verificados).
+- MIR 06: El bolo de 250 ml de salino: confirma que coincide con vuestro protocolo.
+- MIR 07: **Numeración:** PLANNING v5 da al código ictus la Ficha 10, pero `tools/codigo_ictus.py` y COLA siguen con 11. Hay que renumerar la ficha antes de publicarla. Si no sale antes del 13/12, quitar la remisión.
+- MIR 07: La regla de Ottawa se ha leído en un resumen secundario (American Family Physician), no en el artículo original.
+- MIR 07: La PL frente a la angio-TC tras TC negativa depende del centro. La diapositiva da PL como respuesta, según AHA/ASA 2023. ¿Os encaja?
+- MIR 08: «Neumotórax a tensión: descomprime sin esperar la radiografía» no se ha comprobado literalmente en las fuentes leídas [VERIFICAR DATO CLÍNICO].
+- MIR 08: «PaCO2 normal ya es mala señal» es enseñanza clásica; no se ha citado una frase literal.
+- MIR 08: La guía ERS/EACTS/ESTS 2024 (leído solo el resumen) es más cauta con el manejo conservador (recomendación condicional) y prefiere la aspiración al drenaje si hay que intervenir. El enunciado pregunta qué manejo es «aceptable».

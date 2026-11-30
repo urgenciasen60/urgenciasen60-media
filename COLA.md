@@ -31,6 +31,10 @@ Ritmo de publicación: lunes, miércoles y viernes a las 21:00 (Europe/Madrid), 
 | MIR 02 | Cuenta atrás MIR · Ep. 02: abdomen agudo (úlcera perforada e isquemia mesentérica con gas portal) + reel | `mir-ep02/` | Publicada | mié 25/11 14:00 (carrusel) y jue 26/11 14:00 (reel) | Aprobada por Eduardo el 20/11; imágenes reales CC BY 4.0 (Rx: Baker et al., JETEM 2016; TC: Florim et al., Insights Imaging 2018). Eduardo rechazó las imágenes sintéticas: «o imagen real o sin imagen» |
 | MIR 03 | Cuenta atrás MIR · Ep. 03: politrauma (xABCDE y shock hemorrágico) + reel | `borradores/mir-ep03/` | **Programada** dom 29/11 14:00 (carrusel) y lun 30/11 14:00 (reel) | Aprobada por Eduardo el 28/11 |
 | MIR 04 | Cuenta atrás MIR · Ep. 04: shock séptico y perfiles hemodinámicos + reel (remite a la Guía 01) | `borradores/mir-ep04/` | **Programada** mié 2/12 14:00 (carrusel) y jue 3/12 14:00 (reel) | Aprobada por Eduardo el 28/11 |
+| MIR 05 | Cuenta atrás MIR · Ep. 05: Sodio y potasio (solo carrusel) | `borradores/mir-ep05/` | Pendiente de revisión (30/11); antes del jue 3/12; prevista dom 6/12 20:00 | — |
+| MIR 06 | Cuenta atrás MIR · Ep. 06: IAMCEST y ventrículo derecho (solo carrusel) | `borradores/mir-ep06/` | Pendiente de revisión (30/11); antes del mar 8/12; prevista mié 9/12 14:00 | — |
+| MIR 07 | Cuenta atrás MIR · Ep. 07: HSA e ictus de gran vaso (solo carrusel) | `borradores/mir-ep07/` | Pendiente de revisión (30/11); antes del mar 8/12; prevista dom 13/12 20:00 | — |
+| MIR 08 | Cuenta atrás MIR · Ep. 08: Asma grave y neumotórax (solo carrusel) | `borradores/mir-ep08/` | Pendiente de revisión (30/11); antes del dom 13/12; prevista mié 16/12 14:00 | — |
 | 11 | Código ictus: la primera hora (+ reel) | `borradores/codigo-ictus/` | Pendiente de revisión (20/11) | — |
 | 09 (antes 12) | IC aguda y edema agudo de pulmón (8 diapos + reel; revisada con el consenso ESC/EuSEM 2026) | `ica-eap/` | **Programada** lun 7/12 21:00 (carrusel) y mar 8/12 21:00 (reel) | Aprobada por Eduardo el 20/11 |
 | 13 | Agudización de EPOC (+ reel) | `borradores/epoc/` | Pendiente de revisión (20/11) | — |
