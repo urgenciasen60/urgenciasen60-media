@@ -3,6 +3,7 @@
 Reglas aprendidas de los datos. Se aplican a toda pieza nueva y a los reels. Base:
 - `investigacion/auditoria-2026-11.md`: nuestros datos de Metricool del 16 al 28/11.
 - `investigacion/tendencias-2026-11.md`: 10 cuentas del nicho.
+- `investigacion/auditoria-2026-12.md` y `investigacion/plan-experimentos-2026-12.md`: auditoría del 16/11 al 1/12 y pruebas aprobadas por Eduardo el 1/12/2026 (hora, CTA y gancho del reel).
 
 Se revisa cada mes con una auditoría y un estudio de tendencias nuevos. Si choca con una regla de `COLA.md`, manda `COLA.md`, y se anota la discrepancia en `borradores/REVISION.md`.
 
@@ -24,6 +25,7 @@ En noviembre, el 78 % de quien abre un reel se fue antes de los 3 s.
   2. **Lo que ya no se hace / lo que nunca se hace**, con la guía que lo cambió: «Corticoide a todos al alta. Ya no».
   3. **Atajo numerado**: «Solo 2 de los 4 se desfibrilan», «3 preguntas antes de…».
 - El tono sigue siendo para aprender: el gancho puede ir contra lo aprendido, pero el texto no señala a nadie («error» no se usa como etiqueta).
+- **Prueba (1/12/2026):** en los reels nuevos se alternan la fórmula 1 y la fórmula 2, hasta 5 reels por variante. Se mide el salto en 3 s y el tiempo medio. Objetivo: más del 35 % pasa de 3 s (hoy ~21 %).
 
 ## 3. Temas
 
@@ -33,26 +35,29 @@ En noviembre, el 78 % de quien abre un reel se fue antes de los 3 s.
 ## 4. Formatos
 
 - **Carrusel**: sigue siendo la pieza principal. Los carruseles de TikTok (modo fotos) rinden más que los vídeos, en nuestra cuenta y en el nicho (en @mirmedic, 3,4 veces más). Todo carrusel se publica también en TikTok.
-- **Reel**: el primer segundo sigue el punto 2, cada plano dura 4 s o menos y cada escena lleva un solo mensaje. El cierre remite a la ficha. Objetivo: que más del 35 % pase de los 3 s.
+- **Reel**: el primer segundo sigue el punto 2, cada plano dura 4 s o menos y cada escena lleva un solo mensaje. El cierre remite a la ficha y lleva el CTA del punto 5. Objetivo: que más del 35 % pase de los 3 s.
 - **Serie MIR**:
   - en vídeo, la imagen (ECG, radiografía o TC) a pantalla completa desde el primer segundo, con la pregunta encima, nunca solo texto;
   - en carrusel, la imagen va en la portada.
   - El reel de pregunta en texto tuvo un 92 % de salto.
 - **Técnicas**: vídeo de 60 s sin voz, con subtítulos (regla del 25/11).
 
-## 5. Pie de foto
+## 5. Pie de foto y CTA
 
 - Los primeros 125 caracteres (lo que se ve antes de «… más») llevan el gancho o la perla completa.
-- La pregunta final pide una **cifra o una práctica concreta del servicio** («¿a partir de qué potasio llamáis a Nefrología?»), nunca «¿qué opináis?». En noviembre hubo 1 comentario en 15 piezas.
-- Llamada a guardar y a enviar: «Envíasela a quien tenga guardia».
+- **CTA (cambio del 1/12/2026):** cada pieza lleva **un solo CTA**, visible en la imagen (última diapositiva del carrusel y último plano del reel), y el pie de foto termina con ese mismo CTA. Se retira la pregunta final del pie mientras dure la prueba (en noviembre hubo 1 comentario en 15 piezas).
+  - Variante A: «Envíaselo a tu R1».
+  - Variante B: «Guárdalo para tu próxima guardia».
+  - Se alternan por pieza; hasta 5 piezas por variante. Se mide en envíos y guardados por 1000 de alcance.
 - Fuente en estilo Vancouver y aviso de que el contenido es formativo, al final. Como mucho 5 hashtags específicos.
 - Antes de dar una pieza por lista, pasar la revisión de la skill `urgencias-control-copy` (pie de foto y ritmo) si está disponible. Si no, aplicar a mano los criterios de este punto y del punto 4.
 
 ## 6. Horarios
 
-- Instagram: 21:00 (Europe/Madrid) para los carruseles y 14:00 para la serie MIR, hasta que Metricool tenga datos propios de la cuenta.
-- TikTok: Metricool marca los máximos a las 10:00 y las 18:00. Las 21:00 rinden en torno al 45 % del máximo. **Prueba propuesta**: publicar en TikTok a las 18:00 durante dos semanas y comparar visualizaciones con las de las 21:00. Solo se aplica cuando Eduardo la apruebe en `COLA.md`.
+- **Prueba de hora (1/12/2026):** los carruseles de ficha de la Ficha 10 a la 19 se publican a las **12:00 o a las 18:00**, alternando por pieza y con Instagram y TikTok en franjas distintas (calendario en `investigacion/plan-experimentos-2026-12.md`). Línea base: las piezas ya publicadas a las 21:00. Gana la franja con mediana ≥1,3× la de las 21:00 y mayor que la otra; si no, se mantiene 21:00. Revisión hacia el 9/1/2027.
+- Siguen igual durante la prueba: la serie MIR (14:00), los reels, las técnicas (vídeo 17:00 y carrusel 21:00), los domingos de guías y papers (21:00; reel 12:00) y las Fichas 07, 08 y 09, ya programadas a las 21:00.
+- Metricool, TikTok: máximos a las 10:00, 12:00 y 18:00; las 21:00 rinden en torno al 45 % del máximo. Instagram: Metricool no tiene datos propios aún (todo en 0).
 
 ## 7. Qué no copiar
 
-Humor de guardia, vídeos personales y promociones dan mucho alcance en el nicho, pero apenas se guardan (1–3 ‰). No encajan en un canal sin cara de consulta rápida. Las colaboraciones con otras cuentas sí multiplican el alcance: proponer a Eduardo, como mucho una al mes, con cuentas sanitarias afines.
+Humor de guardia, vídeos personales y promociones dan mucho alcance en el nicho, pero apenas se guardan (1–3 ‰). No encajan en un canal sin cara de consulta rápida. Las colaboraciones con otras cuentas sí multiplican el alcance, pero con la cuenta pequeña (Eduardo, 1/12) se aplazan hasta que pase de unos 150 seguidores: entonces, como mucho una al mes, con cuentas sanitarias afines (por ejemplo @tambienllego_ o @semesmir).

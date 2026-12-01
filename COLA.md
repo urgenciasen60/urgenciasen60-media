@@ -5,7 +5,7 @@ Solo se programa lo que Eduardo ha aprobado. Las imágenes van siempre en JPG (T
 
 **Qué tema toca:** sigue el orden de `TEMARIO.md` (Fase A), que sustituye a cualquier otra lista de temas. Las familias Técnica, Paper, Prueba y Fármaco tienen numeración y estructura propias, descritas allí; hasta que Eduardo apruebe un prototipo de cada familia, produce solo fichas clínicas.
 
-Ritmo de publicación: lunes, miércoles y viernes a las 21:00 (Europe/Madrid), en Instagram y TikTok.
+Ritmo de publicación: lunes, miércoles y viernes (Europe/Madrid), en Instagram y TikTok. Hasta la Ficha 09, a las 21:00; **de la Ficha 10 a la 19 el carrusel sale a las 12:00 o a las 18:00** según `investigacion/plan-experimentos-2026-12.md` (prueba de hora aprobada por Eduardo el 1/12/2026). Cada pieza nueva lleva un solo CTA, como indica `GUIA_PUBLICACIONES.md` (punto 5).
 
 | Ficha | Tema | Carpeta | Estado | Publicación |
 |---|---|---|---|---|

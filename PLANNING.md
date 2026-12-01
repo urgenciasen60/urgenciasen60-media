@@ -5,7 +5,7 @@ Versión 5 (25/11/2026). Cambio sobre la v4, decidido por Eduardo en el hilo de 
 **Este hilo es solo el programa del canal:** estado, qué está listo y qué falta por validar. No se crea contenido aquí. Si se pide, recordar a Eduardo que el contenido va en otro hilo.
 
 **Ritmo (algo cada día):**
-- **Lunes, miércoles y viernes, 21:00:** fichas y técnicas. Reel al día siguiente a las 21:00.
+- **Lunes, miércoles y viernes:** fichas y técnicas. Reel al día siguiente a las 21:00. Fichas 07 a 09 a las 21:00; **de la Ficha 10 a la 19, el carrusel sale a las 12:00 o a las 18:00 según `investigacion/plan-experimentos-2026-12.md`** (prueba de hora del 1/12/2026, revisión hacia el 9/1/2027). Las técnicas siguen con vídeo a las 17:00 y carrusel a las 21:00.
 - **Técnicas:** vídeo de 60 s a las 17:00 y carrusel a las 21:00 el mismo día; reel al día siguiente. Ninguna técnica se publica sin el OK de Eduardo al vídeo renderizado; si no le gusta, queda pendiente hasta que dé el OK.
 - **Domingo, 21:00:** guías y papers. Su reel sale el domingo siguiente como recordatorio, a las 12:00.
 - **Serie MIR:** domingo y miércoles a las 14:00 (el Ep. 01 salió a las 20:00); reel al día siguiente a las 14:00.
