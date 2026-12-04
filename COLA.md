@@ -21,32 +21,33 @@ Ritmo de publicación: lunes, miércoles y viernes (Europe/Madrid), en Instagram
 | 05 | Hipoglucemia (+ reel) | `hipoglucemia/` | Publicada | mié 25/11 21:00 (carrusel) y jue 26/11 21:00 (reel) | — |
 | Técnica 03 | Toracocentesis: con eco y encima de la costilla (vídeo 60 s sin voz + carrusel + reel) | `borradores/tecnica-toracocentesis/` | Pendiente de revisión (hecho el 25/11; sale mié 6/1 según `PLANNING.md`) | — |
 | Técnica 02 | Epistaxis: de la compresión al taponamiento (vídeo 60 s sin voz + carrusel + reel) | `borradores/tecnica-epistaxis/` | Pendiente de revisión (vídeo v2 hecho el 25/11; sale mié 16/12 según `PLANNING.md`) | — |
-| Técnica 01 | Punción lumbar: vídeo 60 s sin voz + carrusel + reel | `tecnica-puncion-lumbar/` | **Programada** mié 2/12 17:00 (vídeo), mié 2/12 21:00 (carrusel) y jue 3/12 21:00 (reel) | Aprobada por Eduardo el 25/11 (versión sin voz, con tubo y guante mate) |
-| Guía 01 | Sepsis en Urgencias 2026 (GT-LATINFURG), 11 diapositivas + reel 49 s | `borradores/guia-01-sepsis/` | **Programada** dom 29/11 21:00 (carrusel: Metricool solo TikTok; Instagram lo publica Eduardo a mano, 28/11) y dom 6/12 12:00 (reel) | Validada por Eduardo el 23/11; adaptada a la guía de publicaciones el 28/11 a petición de Eduardo (título como excepción) |
+| Técnica 01 | Punción lumbar: vídeo 60 s sin voz + carrusel + reel | `tecnica-puncion-lumbar/` | Publicada: vídeo y carrusel lun 30/11 17:00 y 21:00 (Buffer); reel «¿Punta de lápiz o biselada?» mié 2/12 21:00 (Metricool) | Aprobada por Eduardo el 25/11 (versión sin voz, con tubo y guante mate) |
+| Guía 01 | Sepsis en Urgencias 2026 (GT-LATINFURG), 11 diapositivas + reel 49 s | `borradores/guia-01-sepsis/` | Carrusel publicado dom 29/11 21:00; reel **programado** dom 6/12 12:00 (Metricool) | Validada por Eduardo el 23/11; adaptada a la guía de publicaciones el 28/11 a petición de Eduardo (título como excepción) |
 | Paper 01 | Ensayo BEST: bougie o fiador en el trauma grave | `borradores/paper-best/` | En biblioteca (Eduardo prefiere de momento papers de médico de puerta) | — |
 | 04 | Punción lumbar: ¿sí o no? (+ reel) | `puncion-lumbar-indicaciones/` | Publicada | lun 23/11 21:00 (carrusel) y mar 24/11 21:00 (reel) | — |
 | 26 (antes 07/09) | Fibrilación auricular en Urgencias | `borradores/fibrilacion-auricular/` | Pendiente de revisión (18/11) | Movida al lun 25/1/2027 (cede el puesto de Ficha 07 al VIH, 25/11) |
 | 10 | Síncope: estratificación del riesgo | `borradores/sincope/` | Pendiente de revisión (18/11) | — |
 | MIR 01 | Cuenta atrás MIR · Ep. 01: ECG (BAV completo y taquicardia de QRS estrecho) + reel | `mir-ep01/` | Publicada | dom 22/11 20:00 (carrusel) y lun 23/11 14:00 (reel) | Aprobada por Eduardo el 18/11 |
 | MIR 02 | Cuenta atrás MIR · Ep. 02: abdomen agudo (úlcera perforada e isquemia mesentérica con gas portal) + reel | `mir-ep02/` | Publicada | mié 25/11 14:00 (carrusel) y jue 26/11 14:00 (reel) | Aprobada por Eduardo el 20/11; imágenes reales CC BY 4.0 (Rx: Baker et al., JETEM 2016; TC: Florim et al., Insights Imaging 2018). Eduardo rechazó las imágenes sintéticas: «o imagen real o sin imagen» |
-| MIR 03 | Cuenta atrás MIR · Ep. 03: politrauma (xABCDE y shock hemorrágico) + reel | `borradores/mir-ep03/` | **Programada** dom 29/11 14:00 (carrusel) y lun 30/11 14:00 (reel) | Aprobada por Eduardo el 28/11 |
-| MIR 04 | Cuenta atrás MIR · Ep. 04: shock séptico y perfiles hemodinámicos + reel (remite a la Guía 01) | `borradores/mir-ep04/` | **Programada** mié 2/12 14:00 (carrusel) y jue 3/12 14:00 (reel) | Aprobada por Eduardo el 28/11 |
-| MIR 05 | Cuenta atrás MIR · Ep. 05: Sodio y potasio (solo carrusel) | `borradores/mir-ep05/` | Pendiente de revisión (30/11); antes del jue 3/12; prevista dom 6/12 20:00 | — |
+| MIR 03 | Cuenta atrás MIR · Ep. 03: politrauma (xABCDE y shock hemorrágico) + reel | `borradores/mir-ep03/` | Publicada: dom 29/11 14:00 (carrusel) y lun 30/11 14:00 (reel) | Aprobada por Eduardo el 28/11 |
+| MIR 04 | Cuenta atrás MIR · Ep. 04: shock séptico y perfiles hemodinámicos + reel (remite a la Guía 01) | `borradores/mir-ep04/` | Publicada: mié 2/12 14:00 (carrusel) y jue 3/12 14:00 (reel) | Aprobada por Eduardo el 28/11 |
+| MIR 05 | Cuenta atrás MIR · Ep. 05: Sodio y potasio (solo carrusel) | `borradores/mir-ep05/` | Pendiente de revisión (30/11); **fecha de revisión pasada**: el dom 6/12 14:00 queda vacío si no se aprueba antes del sáb 5/12 | — |
 | MIR 06 | Cuenta atrás MIR · Ep. 06: IAMCEST y ventrículo derecho (solo carrusel) | `borradores/mir-ep06/` | Pendiente de revisión (30/11); antes del mar 8/12; prevista mié 9/12 14:00 | — |
 | MIR 07 | Cuenta atrás MIR · Ep. 07: HSA e ictus de gran vaso (solo carrusel) | `borradores/mir-ep07/` | Pendiente de revisión (30/11); antes del mar 8/12; prevista dom 13/12 20:00 | — |
 | MIR 08 | Cuenta atrás MIR · Ep. 08: Asma grave y neumotórax (solo carrusel) | `borradores/mir-ep08/` | Pendiente de revisión (30/11); antes del dom 13/12; prevista mié 16/12 14:00 | — |
 | 11 | Código ictus: la primera hora (+ reel) | `borradores/codigo-ictus/` | Pendiente de revisión (20/11) | — |
 | 09 (antes 12) | IC aguda y edema agudo de pulmón (8 diapos + reel; revisada con el consenso ESC/EuSEM 2026) | `ica-eap/` | **Programada** lun 7/12 21:00 (carrusel) y mar 8/12 21:00 (reel) | Aprobada por Eduardo el 20/11 |
 | 13 | Agudización de EPOC (+ reel) | `borradores/epoc/` | Pendiente de revisión (20/11) | — |
-| 07 | PPE al VIH en Urgencias (Día Mundial del VIH) + reel + historia de Instagram | `borradores/vih-ppe/` | **Programada** mar 1/12 17:00 (historia IG) y 21:00 (carrusel); reel mié 2/12 12:00 | Aprobada por Eduardo el 28/11 |
+| 07 | PPE al VIH en Urgencias (Día Mundial del VIH) + reel + historia de Instagram | `borradores/vih-ppe/` | Publicada: mar 1/12 17:00 (historia IG) y 21:00 (carrusel); reel mié 2/12 12:00 | Aprobada por Eduardo el 28/11 |
 | Guía 02 | Soporte vital avanzado del adulto: guías ERC 2025 (11 diapositivas + reel de 46 s sin voz) | `guia-02-sva/` | **Programada** dom 20/12 21:00 (carrusel: Metricool solo TikTok; Instagram lo publica Eduardo a mano, 28/11) y dom 27/12 12:00 (reel recordatorio) | Aprobada por Eduardo el 25/11; adaptada a la guía de publicaciones el 28/11 a petición de Eduardo (título como excepción) |
 | 13 | Vértigo agudo: periférico o central (HINTS) + reel | `borradores/vertigo/` | Pendiente de revisión (25/11) | Planning: vie 18/12 |
 | 14 | SCACEST: el reloj empieza en el ECG + reel | `borradores/scacest/` | Pendiente de revisión (25/11) | Planning: lun 21/12 |
 | 15 | Cetoacidosis diabética + reel | `borradores/cetoacidosis/` | Pendiente de revisión (25/11) | Planning: mié 23/12 |
 | 16 | Estado epiléptico y primera crisis + reel | `borradores/estado-epileptico/` | Pendiente de revisión (25/11) | Planning: lun 28/12 |
 | 17 | Pielonefritis e ITU febril (clasificación EAU 2025: localizada o sistémica) + reel | `borradores/pielonefritis/` | Pendiente de revisión (27/11) | Planning: mié 30/12 |
+| 18 | TEP: probabilidad, dímero D ajustado a la edad, gravedad y destino (7 diapos + reel de 24 s; CTA A «Envíaselo a tu R1»; gancho del reel: fórmula 1) | `borradores/tep/` | Pendiente de revisión (4/12) | Planning: lun 4/1/2027 (IG 12:00, TikTok 18:00, prueba de hora); reel mar 5/1 21:00 |
 
-Próximo número libre: Ficha 18 (según `PLANNING.md`; borradores; al publicarse se renumeran por orden: la siguiente publicada tras la 09 será la 10), Técnica 03, Guía 03, Paper 02. Las dudas clínicas de cada borrador están en `borradores/REVISION.md`.
+Próximo número libre: Ficha 19 (según `PLANNING.md`; borradores; al publicarse se renumeran por orden: la siguiente publicada tras la 09 será la 10), Técnica 03, Guía 03, Paper 02. Las dudas clínicas de cada borrador están en `borradores/REVISION.md`.
 
 ## Aviso del 18/11/2026 (ejecución programada)
 - Ninguna pieza en estado «Aprobada» sin programar. Publicaciones cubiertas hasta el jue 26/11 (reel de hipoglucemia). **Desde el vie 27/11 no hay nada aprobado.**
@@ -63,6 +64,12 @@ Próximo número libre: Ficha 18 (según `PLANNING.md`; borradores; al publicars
 - Marcadas como publicadas: asma, PL ¿sí o no?, hipoglucemia, MIR 01 y MIR 02. El cólico nefrítico sale hoy a las 21:00.
 - Fichas y técnicas cubiertas hasta el **mar 8/12** (reel del EAP). **Desde el mié 9/12 no hay nada aprobado** (viaje de Eduardo del 9 al 13/12). Huecos más próximos: VIH (mar 1/12), MIR 03 (dom 29/11) y MIR 04 (mié 2/12).
 - 13 piezas pendientes de revisión: esta semana se produce solo una, la Ficha 17 (pielonefritis), siguiente de la Fase A.
+
+## Aviso del 04/12/2026 (ejecución programada)
+- Ninguna pieza «Aprobada» sin programar; nada programado hoy. Metricool coincide con esta cola; Buffer no tiene nada pendiente (sus 27 envíos desde el 28/11 ya salieron).
+- Marcadas como publicadas: Técnica 01, Ficha 07 (VIH), MIR 03, MIR 04 y el carrusel de la Guía 01. Ojo: el reel «¿Punta de lápiz o biselada?» salió dos veces (lun 30/11 por Buffer y mié 2/12 por Metricool).
+- Cubierto hasta el **mar 8/12** (reel del EAP); después, solo la Guía 02 (dom 20/12) y su reel (dom 27/12). **Desde el mié 9/12 no hay nada aprobado** y Eduardo viaja del 9 al 13/12. MIR 05 (dom 6/12) tampoco está aprobado.
+- Con 15 piezas pendientes de revisión (16 con esta), esta semana se produce solo una: Ficha 18 (TEP), siguiente de la Fase A. Primera pieza con el CTA único (variante A) en imagen y pie.
 
 **Planning vigente:** `PLANNING.md` (versión 5, 25/11/2026), copia en el proyecto (`planning-publicaciones`). Manda sobre cualquier plan anterior de este archivo.
 

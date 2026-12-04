@@ -29,7 +29,7 @@ Versión 5 (25/11/2026). Cambio sobre la v4, decidido por Eduardo en el hilo de 
 | 18–24 ene | Ficha 23 · Shock: abordaje inicial | Ficha 24 · Taquicardia supraventricular | Ficha 25 · Sepsis (rehecha con GT-LATINFURG) | Lun 18: mié 13 · Mié 20: vie 15 · Vie 22: dom 17 |
 | 25–31 ene | Ficha 26 · Fibrilación auricular (movida desde el 30/11) | **Técnica 04** · por decidir (mié 27/1) | … | FA: mié 20/1 |
 
-Borradores ya producidos (25/11): Fichas 13 vértigo, 14 SCACEST, 15 cetoacidosis y 16 estado epiléptico, pendientes de revisión.
+Borradores ya producidos (25/11): Fichas 13 vértigo, 14 SCACEST, 15 cetoacidosis y 16 estado epiléptico, pendientes de revisión. 27/11: Ficha 17 pielonefritis. 4/12: Ficha 18 TEP.
 Reserva: dolor torácico (en espera de Eduardo) y bradicardia sintomática.
 Sepsis (ficha y reel del 20/11): borradores aparcados en Metricool a 22/1 y 23/1/2027 21:00, marcados «EN RESERVA: no publicar». La Ficha 25 se rehace con GT-LATINFURG; estos borradores son material de partida. Ojo: la Guía 01 (dom 29/11) ya cubre la sepsis; la Ficha 25 deberá distinguirse de ella.
 

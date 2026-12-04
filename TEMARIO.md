@@ -50,7 +50,7 @@ El estilo es siempre el mismo (amarillo, negro y rojo; Anton e Inter; portada am
 | 16 | Cetoacidosis diabética | Ficha | Ficha 15 (planning), pendiente de revisión |
 | 17 | Crisis epiléptica y estatus | Ficha | Ficha 16 (planning), pendiente de revisión |
 | 18 | Infección urinaria y pielonefritis | Ficha | Ficha 17 (planning), pendiente de revisión (27/11) |
-| 19 | Tromboembolismo pulmonar | Ficha | |
+| 19 | Tromboembolismo pulmonar | Ficha | Ficha 18 (planning), pendiente de revisión (4/12) |
 | 20 | Hemorragia digestiva alta | Ficha | |
 | 21 | Crisis hipertensiva frente a emergencia hipertensiva | Ficha | |
 | 22 | Gasometría en 5 pasos | Prueba | |

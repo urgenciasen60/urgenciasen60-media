@@ -4,7 +4,7 @@ Y="#FFD60A"; K="#111111"; R="#D7141A"; G="#4A4A4A"
 FONT=os.path.join(os.path.dirname(os.path.abspath(__file__)),"fonts","anton-latin-400-normal.woff2")
 A="font-family: Anton, sans-serif; line-height: 1.02"
 B="#0B4F9E"
-def page(n,total,tema,body,cover=False,ficha=None,strip=None,fam="FICHA",dark=False,famc=None):
+def page(n,total,tema,body,cover=False,ficha=None,strip=None,fam="FICHA",dark=False,famc=None,cta=None):
     """strip: color de la franja superior (rojo por defecto; negro = Técnica; azul B = Paper/Guía). fam: FICHA, TÉCNICA, PAPER, GUÍA."""
     strip = strip or R
     bg = Y if cover else "#FFFFFF"; fb = K if cover else Y; ff = Y if cover else K
@@ -14,7 +14,7 @@ def page(n,total,tema,body,cover=False,ficha=None,strip=None,fam="FICHA",dark=Fa
         strip=famc; bg=famc if cover else "#FFFFFF"; fg="#FFFFFF" if cover else K
         fb="#FFFFFF" if cover else famc; ff=famc if cover else "#FFFFFF"
     right = f"{fam} {ficha}" if ficha else f"{n} / {total}"
-    last = "Guárdalo" if ficha else "Desliza →"
+    last = cta or ("Guárdalo" if ficha else "Desliza →")   # cta: CTA único de la prueba del 1/12 en la última diapositiva
     return f'''<!doctype html><html><head><meta charset="utf-8"><style>@font-face{{font-family:Anton;src:url("file://{FONT}") format("woff2")}}body{{margin:0}}</style></head><body>
 <div style="width:1080px;height:1350px;box-sizing:border-box;display:flex;flex-direction:column;background:{bg};color:{fg};font-family:Inter,sans-serif">
 <div style="height:28px;background:{strip}"></div>
