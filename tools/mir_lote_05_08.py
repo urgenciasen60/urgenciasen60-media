@@ -5,13 +5,22 @@ from mir_ep02 import page, opts, sol, render, LOGO, A, MG, Y, K, R, G, W
 def card(t, x):
     return f'<div style="background:{W};color:{K};padding:20px 24px"><div style="{A};font-size:36px;color:{MG};margin-bottom:6px">{t}</div><div style="font-size:28px;line-height:1.38">{x}</div></div>'
 
-def episodio(ep, dias, c1, c2, hook, hook_y, tema, casos, clave_titulo, clave_cards, clave_extra, fuentes, cta="Guárdalo para el repaso"):
+def episodio(ep, dias, c1, c2, hook, hook_y, tema, casos, clave_titulo, clave_cards, clave_extra, fuentes, cta="Guárdalo para el repaso", portada=None):
     P = []
     P.append(page(f'''<div style="display:flex;gap:26px;align-items:center"><img src="{LOGO}" style="width:150px;height:150px">
 <div style="border:5px solid {Y};padding:12px 24px"><div style="color:{Y};font-size:26px;font-weight:800;letter-spacing:4px;line-height:1.2;margin-bottom:12px">FALTAN</div><div style="{A};font-size:64px;line-height:1.1">{dias} DÍAS</div></div></div>
 <div style="{A};font-size:124px;line-height:1.06">{hook}</div>
 <div style="{A};font-size:88px;color:{Y};line-height:1.08">{hook_y}</div>
 <div style="font-size:34px;font-weight:500">{tema}</div>''', f"{ep} · CASOS {c1}-{c2}", "Responde y desliza →", green=True))
+    if portada:
+        src, credito, h1, h2 = portada
+        src = "file://" + os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), src)
+        P[0] = page(f'''<div style="display:flex;gap:26px;align-items:center"><img src="{LOGO}" style="width:120px;height:120px">
+<div style="border:5px solid {Y};padding:10px 24px"><div style="color:{Y};font-size:24px;font-weight:800;letter-spacing:4px;line-height:1.2;margin-bottom:8px">FALTAN</div><div style="{A};font-size:52px;line-height:1.1">{dias} DÍAS</div></div></div>
+<div><div style="background:{W};padding:12px"><img src="{src}" style="width:896px;display:block"></div><div style="font-size:18px;color:#CFE3D9;margin-top:8px">{credito}</div></div>
+<div style="{A};font-size:88px;line-height:1.08">{h1}</div>
+<div style="{A};font-size:70px;color:{Y};line-height:1.08">{h2}</div>
+<div style="font-size:32px;font-weight:500">{tema}</div>''', f"{ep} · CASOS {c1}-{c2}", "Responde y desliza →", green=True)
     def caso(n, c, pos):
         return page(f'''<div style="font-size:31px;line-height:1.42">{c["texto"]}</div>
 <div style="{A};font-size:44px">{c["pregunta"]}</div>
@@ -52,7 +61,8 @@ E["05"] = episodio("EP. 05", 48, "09", "10", "SODIO 112 Y CONVULSIONA", "¿QUÉ 
   ("SI TE PASAS","Suspende el tratamiento. Con un experto, valora glucosado 10 ml/kg en 1 h y desmopresina 2 µg IV."),
   ("POTASIO GRAVE","K &lt; 2,5 o síntomas: IV en salino, monitor y magnesio 1-2 g IV.")],
  "<b>En el ECG de la hipopotasemia:</b> T aplanada, descenso del ST, onda U y QT-U largo.",
- "Fuentes: Spasovski G, et al. Eur J Endocrinol 2014; ERC 2025, circunstancias especiales; guías de urgencias de la Clínica Universidad de Navarra (2018) y del Parc Taulí.", cta="Guárdalo para tu próxima guardia")
+ "Fuentes: Spasovski G, et al. Eur J Endocrinol 2014; ERC 2025, circunstancias especiales; guías de urgencias de la Clínica Universidad de Navarra (2018) y del Parc Taulí.", cta="Guárdalo para tu próxima guardia",
+ portada=("borradores/mir-ep05/assets/ecg_hipok.jpg", "Imagen real de hipopotasemia (otro paciente): Sameer S, et al. Cureus 2025 · CC BY 4.0 · recortada", "K 2,3 Y DIARREA", "¿CÓMO LO REPONES?"))
 
 E["06"] = episodio("EP. 06", 45, "11", "12", "TA 82/54 Y PULMONES LIMPIOS", "¿LE PONES NITROGLICERINA?",
  "2 casos MIR de infarto con elevación del ST", [
