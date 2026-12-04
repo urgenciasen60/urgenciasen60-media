@@ -26,7 +26,7 @@ Ritmo de publicación: lunes, miércoles y viernes (Europe/Madrid), en Instagram
 | Paper 01 | Ensayo BEST: bougie o fiador en el trauma grave | `borradores/paper-best/` | En biblioteca (Eduardo prefiere de momento papers de médico de puerta) | — |
 | 04 | Punción lumbar: ¿sí o no? (+ reel) | `puncion-lumbar-indicaciones/` | Publicada | lun 23/11 21:00 (carrusel) y mar 24/11 21:00 (reel) | — |
 | 26 (antes 07/09) | Fibrilación auricular en Urgencias | `borradores/fibrilacion-auricular/` | Pendiente de revisión (18/11) | Movida al lun 25/1/2027 (cede el puesto de Ficha 07 al VIH, 25/11) |
-| 10 | Síncope: estratificación del riesgo | `borradores/sincope/` | Pendiente de revisión (18/11) | — |
+| 10 → 11 | Síncope: estratificación del riesgo | `borradores/sincope/` | Pendiente de revisión (18/11) | — |
 | MIR 01 | Cuenta atrás MIR · Ep. 01: ECG (BAV completo y taquicardia de QRS estrecho) + reel | `mir-ep01/` | Publicada | dom 22/11 20:00 (carrusel) y lun 23/11 14:00 (reel) | Aprobada por Eduardo el 18/11 |
 | MIR 02 | Cuenta atrás MIR · Ep. 02: abdomen agudo (úlcera perforada e isquemia mesentérica con gas portal) + reel | `mir-ep02/` | Publicada | mié 25/11 14:00 (carrusel) y jue 26/11 14:00 (reel) | Aprobada por Eduardo el 20/11; imágenes reales CC BY 4.0 (Rx: Baker et al., JETEM 2016; TC: Florim et al., Insights Imaging 2018). Eduardo rechazó las imágenes sintéticas: «o imagen real o sin imagen» |
 | MIR 03 | Cuenta atrás MIR · Ep. 03: politrauma (xABCDE y shock hemorrágico) + reel | `borradores/mir-ep03/` | Publicada: dom 29/11 14:00 (carrusel) y lun 30/11 14:00 (reel) | Aprobada por Eduardo el 28/11 |
@@ -35,7 +35,7 @@ Ritmo de publicación: lunes, miércoles y viernes (Europe/Madrid), en Instagram
 | MIR 06 | Cuenta atrás MIR · Ep. 06: IAMCEST y ventrículo derecho (solo carrusel) | `borradores/mir-ep06/` | Aprobada (texto y portada, 4/12) | Programada en Buffer: mié 9/12 14:00 (IG y TikTok). Reel sin producir | Cambios de Eduardo del 4/12 aplicados 
 | MIR 07 | Cuenta atrás MIR · Ep. 07: HSA e ictus de gran vaso (solo carrusel) | `borradores/mir-ep07/` | Pendiente de revisión (30/11); antes del mar 8/12; prevista dom 13/12 20:00 | — |
 | MIR 08 | Cuenta atrás MIR · Ep. 08: Asma grave y neumotórax (solo carrusel) | `borradores/mir-ep08/` | Pendiente de revisión (30/11); antes del dom 13/12; prevista mié 16/12 14:00 | — |
-| 11 | Código ictus: la primera hora (+ reel) | `borradores/codigo-ictus/` | Pendiente de revisión (20/11) | — |
+| 10 | Código ictus: la primera hora (+ reel) | `borradores/codigo-ictus/` | Aprobada (5/12). Programada en Buffer: carrusel mié 9/12 (IG 12:00, TikTok 18:00); reel jue 10/12 21:00 | — |
 | 09 (antes 12) | IC aguda y edema agudo de pulmón (8 diapos + reel; revisada con el consenso ESC/EuSEM 2026) | `ica-eap/` | **Programada** lun 7/12 21:00 (carrusel) y mar 8/12 21:00 (reel) | Aprobada por Eduardo el 20/11 |
 | 13 | Agudización de EPOC (+ reel) | `borradores/epoc/` | Pendiente de revisión (20/11) | — |
 | 07 | PPE al VIH en Urgencias (Día Mundial del VIH) + reel + historia de Instagram | `borradores/vih-ppe/` | Publicada: mar 1/12 17:00 (historia IG) y 21:00 (carrusel); reel mié 2/12 12:00 | Aprobada por Eduardo el 28/11 |

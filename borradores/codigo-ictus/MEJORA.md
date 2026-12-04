@@ -1,5 +1,5 @@
 # Ficha 10 · Código ictus · Checklist «Mejora por pieza» (27/11/2026)
-Sin cambios en el contenido clínico. Pendiente de que Eduardo elija hooks; después se rehace la portada y el reel (el reel actual es del 20/11 y lleva dosis: no cumple la regla del 22/11). La ficha final dice «FICHA 11»: pasa a «FICHA 10» al aprobarla.
+APROBADA el 5/12 (v4, FICHA 10). Reel rehecho sin dosis (tools/reel_ictus.py). Lo que sigue es el histórico del 27/11.
 
 ## Hooks de portada
 1. ¿Se despertó así? Todavía puede tener tratamiento
