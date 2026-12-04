@@ -1,4 +1,4 @@
-## Episodio 5 · Sodio y potasio · PENDIENTE DE VALIDAR (borrador 30/11/2026)
+## Episodio 5 · Sodio y potasio · TEXTO APROBADO por Eduardo el 4/12/2026; falta imagen real en portada
 Publicación prevista: dom 6/12 20:00 (carrusel). «CASOS 09-10 · EP. 05» · «Faltan 48 días». Revisión necesaria antes del jue 3/12. Reel sin producir: espera la aprobación del carrusel. Casos de elaboración propia. Sin imagen. Sin revisor clínico independiente (solo autorrevisión).
 
 ### Caso 9
@@ -18,3 +18,9 @@ Justificación: ERC 2025: grave si K < 2,5 o hay síntomas; corregir el Mg. Ritm
 2. European Resuscitation Council Guidelines 2025: special circumstances in resuscitation. Resuscitation. 2025;215(Suppl 1):110753. doi:10.1016/j.resuscitation.2025.110753
 3. Alfaro-Sánchez C, Lavilla J. Alteraciones del potasio. Guía de actuación en Urgencias. Clínica Universidad de Navarra; revisión 2018.
 4. Parc Taulí. Guía de Urgencias sobre alteraciones del potasio (año no indicado).
+
+
+### Cambios del 4/12 (Eduardo)
+- Potasio periférico: en general hasta 20 mmol/h; ritmos mayores según protocolo y con monitor (la ERC solo da velocidad en la parada). Magnesio 1-2 g IV.
+- Publicación: dom 6/12 10:00.
+- CTA: «Guárdalo para tu próxima guardia».

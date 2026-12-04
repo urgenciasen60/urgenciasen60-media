@@ -5,7 +5,7 @@ from mir_ep02 import page, opts, sol, render, LOGO, A, MG, Y, K, R, G, W
 def card(t, x):
     return f'<div style="background:{W};color:{K};padding:20px 24px"><div style="{A};font-size:36px;color:{MG};margin-bottom:6px">{t}</div><div style="font-size:28px;line-height:1.38">{x}</div></div>'
 
-def episodio(ep, dias, c1, c2, hook, hook_y, tema, casos, clave_titulo, clave_cards, clave_extra, fuentes):
+def episodio(ep, dias, c1, c2, hook, hook_y, tema, casos, clave_titulo, clave_cards, clave_extra, fuentes, cta="Guárdalo para el repaso"):
     P = []
     P.append(page(f'''<div style="display:flex;gap:26px;align-items:center"><img src="{LOGO}" style="width:150px;height:150px">
 <div style="border:5px solid {Y};padding:12px 24px"><div style="color:{Y};font-size:26px;font-weight:800;letter-spacing:4px;line-height:1.2;margin-bottom:12px">FALTAN</div><div style="{A};font-size:64px;line-height:1.1">{dias} DÍAS</div></div></div>
@@ -27,7 +27,7 @@ def episodio(ep, dias, c1, c2, hook, hook_y, tema, casos, clave_titulo, clave_ca
     P.append(page(f'''<div style="{A};font-size:80px;line-height:1.05">{clave_titulo}</div>
 <div style="display:flex;flex-direction:column;gap:16px">{"".join(card(t, x) for t, x in clave_cards)}</div>
 <div style="background:{Y};color:{K};padding:20px 26px;font-size:28px;line-height:1.4">{clave_extra}</div>
-<div style="font-size:18px;line-height:1.4;color:#CFE3D9">{fuentes} Casos de elaboración propia. Contenido formativo; no sustituye a los protocolos de tu centro.</div>''', "CLAVE MIR · 7/7", "Guárdalo para el repaso", green=True))
+<div style="font-size:18px;line-height:1.4;color:#CFE3D9">{fuentes} Casos de elaboración propia. Contenido formativo; no sustituye a los protocolos de tu centro.</div>''', "CLAVE MIR · 7/7", cta, green=True))
     return P
 
 E = {}
@@ -44,23 +44,23 @@ E["05"] = episodio("EP. 05", 48, "09", "10", "SODIO 112 Y CONVULSIONA", "¿QUÉ 
   pregunta="¿CUÁL ES LA CONDUCTA CORRECTA?",
   opciones=[("A","Una ampolla de cloruro potásico en bolo directo"),("B","Cloruro potásico oral y alta con control en su centro de salud"),("C","Cloruro potásico IV diluido en salino, con monitor, y reponer a la vez el magnesio"),("D","Cloruro potásico diluido en glucosado al 5 %, sin monitorizar")],
   ok="C", titulo="HIPOPOTASEMIA GRAVE:<br>IV, MONITOR Y MAGNESIO",
-  explica="K &lt; 2,5 mmol/l con alteraciones del ECG. Reposición <b>IV diluida en salino 0,9 %</b>, con monitorización. Por vía periférica, hasta <b>20 mmol/h</b>; más deprisa exige vía central. Sin corregir el <b>magnesio</b>, el potasio no remonta.",
+  explica="K &lt; 2,5 mmol/l con alteraciones del ECG. Reposición <b>IV diluida en salino 0,9 %</b>, con monitorización. Por vía periférica, en general hasta <b>20 mmol/h</b>; ritmos mayores, según protocolo y con monitor. Repón <b>magnesio, 1-2 g IV</b>: sin él, el potasio no remonta.",
   no=[("A","El potasio nunca se administra en bolo directo fuera de protocolos de parada."),("B","Con arritmias y K 2,3 no basta la vía oral ni cabe el alta."),("D","La glucosa estimula la insulina y puede bajar más el potasio al inicio.")],
   perla="repite el potasio a las <b>2-4 horas</b> y vigila el ECG mientras repones.")],
  'SODIO Y POTASIO:<br><span style="color:'+Y+'">LAS CIFRAS DE LA GUARDIA</span>',
  [("SODIO CON SÍNTOMAS GRAVES","Salino 3 % 150 ml en 20 min. Objetivo inicial: +5 mmol/l. Máximo 10 en 24 h."),
   ("SI TE PASAS","Suspende el tratamiento. Con un experto, valora glucosado 10 ml/kg en 1 h y desmopresina 2 µg IV."),
-  ("POTASIO GRAVE","K &lt; 2,5 o síntomas: IV en salino, monitor y magnesio.")],
+  ("POTASIO GRAVE","K &lt; 2,5 o síntomas: IV en salino, monitor y magnesio 1-2 g IV.")],
  "<b>En el ECG de la hipopotasemia:</b> T aplanada, descenso del ST, onda U y QT-U largo.",
- "Fuentes: Spasovski G, et al. Eur J Endocrinol 2014; ERC 2025, circunstancias especiales; guías de urgencias de la Clínica Universidad de Navarra (2018) y del Parc Taulí.")
+ "Fuentes: Spasovski G, et al. Eur J Endocrinol 2014; ERC 2025, circunstancias especiales; guías de urgencias de la Clínica Universidad de Navarra (2018) y del Parc Taulí.", cta="Guárdalo para tu próxima guardia")
 
 E["06"] = episodio("EP. 06", 45, "11", "12", "TA 82/54 Y PULMONES LIMPIOS", "¿LE PONES NITROGLICERINA?",
  "2 casos MIR de infarto con elevación del ST", [
  dict(texto="Varón de 62 años con dolor opresivo de 1 hora. <b>Elevación del ST en II, III y aVF.</b> TA 82/54, FC 58, <b>ingurgitación yugular</b> y <b>auscultación pulmonar limpia</b>.",
   pregunta="¿QUÉ ES LO MÁS ADECUADO?",
-  opciones=[("A","Nitroglicerina sublingual y morfina"),("B","Furosemida IV por la ingurgitación yugular"),("C","Esperar la troponina antes de decidir"),("D","Derivaciones V3R-V4R, sin nitratos, bolo de salino y activar el código infarto")],
+  opciones=[("A","Nitroglicerina sublingual, morfina y activar el código infarto"),("B","Furosemida IV por la ingurgitación yugular y activar el código infarto"),("C","Seriar troponina y ECG antes de activar el código infarto"),("D","Derivaciones V3R-V4R, bolo de salino y activar el código infarto")],
   ok="D", titulo="INFARTO INFERIOR CON<br>VENTRÍCULO DERECHO",
-  explica="Hipotensión, yugulares llenas y pulmones limpios: <b>infarto de ventrículo derecho</b>. Un ST elevado <b>≥ 1 mm en V4R</b> lo apoya. Depende de la precarga: <b>bolo de 250 ml de salino</b> y reevaluar. La prioridad es la <b>reperfusión</b> (ICP primaria).",
+  explica="Hipotensión, yugulares llenas y pulmones limpios: <b>infarto de ventrículo derecho</b>. Un ST elevado <b>≥ 1 mm en V4R</b> lo apoya. Depende de la precarga: <b>bolo de salino</b> y reevaluar; sin nitratos. La prioridad es la <b>reperfusión</b> (ICP primaria).",
   no=[("A","Nitratos y opiáceos reducen la precarga y pueden hundir la tensión."),("B","El diurético vacía un ventrículo que necesita llenado."),("C","Con elevación del ST y clínica compatible no se espera a la troponina.")],
   perla="si sigue hipotenso tras optimizar el volumen, <b>noradrenalina</b>; no sigas cargando líquido sin respuesta."),
  dict(texto="Mujer de 78 años, <b>infarto anterior con elevación del ST</b> de 2 horas, en un hospital sin hemodinámica. TA 138/80, sin contraindicaciones. El traslado permitiría la angioplastia en <b>160 minutos</b>.",
@@ -75,7 +75,7 @@ E["06"] = episodio("EP. 06", 45, "11", "12", "TA 82/54 Y PULMONES LIMPIOS", "¿L
   ("¿HAY HEMODINÁMICA EN 120 MIN?","Sí: angioplastia primaria. No: fibrinólisis y traslado."),
   ("¿HA FIBRINOLIZADO?","Éxito: coronariografía en 2-24 h. Fracaso: rescate sin demora.")],
  "<b>ECG:</b> interprétalo en los primeros 10 minutos. Si sospechas infarto posterior, añade V7-V9.",
- "Fuentes: Byrne RA, et al. Guía ESC 2023 de síndromes coronarios agudos; Nägele MP, Flammer AJ. Curr Heart Fail Rep 2022 (ventrículo derecho).")
+ "Fuentes: Byrne RA, et al. Guía ESC 2023 de síndromes coronarios agudos; Nägele MP, Flammer AJ. Curr Heart Fail Rep 2022 (ventrículo derecho).", cta="Envíaselo a tu R1")
 
 E["07"] = episodio("EP. 07", 41, "13", "14", "PEOR CEFALEA DE SU VIDA, TC NORMAL", "¿ALTA?",
  "2 casos MIR: hemorragia subaracnoidea e ictus", [
