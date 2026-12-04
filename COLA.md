@@ -31,8 +31,8 @@ Ritmo de publicación: lunes, miércoles y viernes (Europe/Madrid), en Instagram
 | MIR 02 | Cuenta atrás MIR · Ep. 02: abdomen agudo (úlcera perforada e isquemia mesentérica con gas portal) + reel | `mir-ep02/` | Publicada | mié 25/11 14:00 (carrusel) y jue 26/11 14:00 (reel) | Aprobada por Eduardo el 20/11; imágenes reales CC BY 4.0 (Rx: Baker et al., JETEM 2016; TC: Florim et al., Insights Imaging 2018). Eduardo rechazó las imágenes sintéticas: «o imagen real o sin imagen» |
 | MIR 03 | Cuenta atrás MIR · Ep. 03: politrauma (xABCDE y shock hemorrágico) + reel | `borradores/mir-ep03/` | Publicada: dom 29/11 14:00 (carrusel) y lun 30/11 14:00 (reel) | Aprobada por Eduardo el 28/11 |
 | MIR 04 | Cuenta atrás MIR · Ep. 04: shock séptico y perfiles hemodinámicos + reel (remite a la Guía 01) | `borradores/mir-ep04/` | Publicada: mié 2/12 14:00 (carrusel) y jue 3/12 14:00 (reel) | Aprobada por Eduardo el 28/11 |
-| MIR 05 | Cuenta atrás MIR · Ep. 05: Sodio y potasio (solo carrusel) | `borradores/mir-ep05/` | Aprobada (texto, 4/12) | Prevista dom 6/12 10:00 (IG y TikTok), sin programar: falta la imagen real en portada | Cambios de Eduardo del 4/12 aplicados 
-| MIR 06 | Cuenta atrás MIR · Ep. 06: IAMCEST y ventrículo derecho (solo carrusel) | `borradores/mir-ep06/` | Aprobada (texto, 4/12) | Prevista mié 9/12 14:00 (IG y TikTok), sin programar: falta la imagen real en portada | Cambios de Eduardo del 4/12 aplicados 
+| MIR 05 | Cuenta atrás MIR · Ep. 05: Sodio y potasio (solo carrusel) | `borradores/mir-ep05/` | Aprobada (texto y portada, 4/12) | Programada en Buffer: dom 6/12 10:00 (IG y TikTok). Reel sin producir | Cambios de Eduardo del 4/12 aplicados 
+| MIR 06 | Cuenta atrás MIR · Ep. 06: IAMCEST y ventrículo derecho (solo carrusel) | `borradores/mir-ep06/` | Aprobada (texto y portada, 4/12) | Programada en Buffer: mié 9/12 14:00 (IG y TikTok). Reel sin producir | Cambios de Eduardo del 4/12 aplicados 
 | MIR 07 | Cuenta atrás MIR · Ep. 07: HSA e ictus de gran vaso (solo carrusel) | `borradores/mir-ep07/` | Pendiente de revisión (30/11); antes del mar 8/12; prevista dom 13/12 20:00 | — |
 | MIR 08 | Cuenta atrás MIR · Ep. 08: Asma grave y neumotórax (solo carrusel) | `borradores/mir-ep08/` | Pendiente de revisión (30/11); antes del dom 13/12; prevista mié 16/12 14:00 | — |
 | 11 | Código ictus: la primera hora (+ reel) | `borradores/codigo-ictus/` | Pendiente de revisión (20/11) | — |
@@ -68,7 +68,7 @@ Próximo número libre: Ficha 19 (según `PLANNING.md`; borradores; al publicars
 ## Aviso del 04/12/2026 (ejecución programada)
 - Ninguna pieza «Aprobada» sin programar; nada programado hoy. Metricool coincide con esta cola; Buffer no tiene nada pendiente (sus 27 envíos desde el 28/11 ya salieron).
 - Marcadas como publicadas: Técnica 01, Ficha 07 (VIH), MIR 03, MIR 04 y el carrusel de la Guía 01. Ojo: el reel «¿Punta de lápiz o biselada?» salió dos veces (lun 30/11 por Buffer y mié 2/12 por Metricool).
-- Cubierto hasta el **mar 8/12** (reel del EAP); después, solo la Guía 02 (dom 20/12) y su reel (dom 27/12). **Desde el mié 9/12 no hay nada aprobado** y Eduardo viaja del 9 al 13/12. MIR 05 (dom 6/12) tampoco está aprobado.
+- Cubierto hasta el **mié 9/12** (MIR 06); después, solo la Guía 02 (dom 20/12) y su reel (dom 27/12). **Desde el jue 10/12 hasta el 19/12 no hay nada programado de esta cola** y Eduardo viaja del 9 al 13/12.
 - Con 15 piezas pendientes de revisión (16 con esta), esta semana se produce solo una: Ficha 18 (TEP), siguiente de la Fase A. Primera pieza con el CTA único (variante A) en imagen y pie.
 
 **Planning vigente:** `PLANNING.md` (versión 5, 25/11/2026), copia en el proyecto (`planning-publicaciones`). Manda sobre cualquier plan anterior de este archivo.
