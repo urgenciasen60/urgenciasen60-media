@@ -17,7 +17,7 @@ def episodio(ep, dias, c1, c2, hook, hook_y, tema, casos, clave_titulo, clave_ca
         src = "file://" + os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), src)
         P[0] = page(f'''<div style="display:flex;gap:26px;align-items:center"><img src="{LOGO}" style="width:120px;height:120px">
 <div style="border:5px solid {Y};padding:10px 24px"><div style="color:{Y};font-size:24px;font-weight:800;letter-spacing:4px;line-height:1.2;margin-bottom:8px">FALTAN</div><div style="{A};font-size:52px;line-height:1.1">{dias} DÍAS</div></div></div>
-<div><div style="background:{W};padding:12px"><img src="{src}" style="width:896px;display:block"></div><div style="font-size:18px;color:#CFE3D9;margin-top:8px">{credito}</div></div>
+<div style="margin:0 -40px"><img src="{src}" style="width:1000px;display:block;border-radius:6px"><div style="font-size:18px;color:#CFE3D9;margin-top:8px">{credito}</div></div>
 <div style="{A};font-size:88px;line-height:1.08">{h1}</div>
 <div style="{A};font-size:70px;color:{Y};line-height:1.08">{h2}</div>
 <div style="font-size:32px;font-weight:500">{tema}</div>''', f"{ep} · CASOS {c1}-{c2}", "Responde y desliza →", green=True)
@@ -62,7 +62,7 @@ E["05"] = episodio("EP. 05", 48, "09", "10", "SODIO 112 Y CONVULSIONA", "¿QUÉ 
   ("POTASIO GRAVE","K &lt; 2,5 o síntomas: IV en salino, monitor y magnesio 1-2 g IV.")],
  "<b>En el ECG de la hipopotasemia:</b> T aplanada, descenso del ST, onda U y QT-U largo.",
  "Fuentes: Spasovski G, et al. Eur J Endocrinol 2014; ERC 2025, circunstancias especiales; guías de urgencias de la Clínica Universidad de Navarra (2018) y del Parc Taulí.", cta="Guárdalo para tu próxima guardia",
- portada=("borradores/mir-ep05/assets/ecg_hipok.jpg", "Imagen real de hipopotasemia (otro paciente): Sameer S, et al. Cureus 2025 · CC BY 4.0 · recortada", "K 2,3 Y DIARREA", "¿CÓMO LO REPONES?"))
+ portada=("borradores/mir-ep05/assets/ecg_hipok.jpg", "Imagen real de hipopotasemia (otro paciente): Sameer S, et al. Cureus 2025 · CC BY 4.0 · V2, V3, V5 y V6 · recortada", "K 2,3 Y DIARREA", "¿CÓMO LO REPONES?"))
 
 E["06"] = episodio("EP. 06", 45, "11", "12", "TA 82/54 Y PULMONES LIMPIOS", "¿LE PONES NITROGLICERINA?",
  "2 casos MIR de infarto con elevación del ST", [
@@ -85,7 +85,8 @@ E["06"] = episodio("EP. 06", 45, "11", "12", "TA 82/54 Y PULMONES LIMPIOS", "¿L
   ("¿HAY HEMODINÁMICA EN 120 MIN?","Sí: angioplastia primaria. No: fibrinólisis y traslado."),
   ("¿HA FIBRINOLIZADO?","Éxito: coronariografía en 2-24 h. Fracaso: rescate sin demora.")],
  "<b>ECG:</b> interprétalo en los primeros 10 minutos. Si sospechas infarto posterior, añade V7-V9.",
- "Fuentes: Byrne RA, et al. Guía ESC 2023 de síndromes coronarios agudos; Nägele MP, Flammer AJ. Curr Heart Fail Rep 2022 (ventrículo derecho).", cta="Envíaselo a tu R1")
+ "Fuentes: Byrne RA, et al. Guía ESC 2023 de síndromes coronarios agudos; Nägele MP, Flammer AJ. Curr Heart Fail Rep 2022 (ventrículo derecho).", cta="Envíaselo a tu R1",
+ portada=("borradores/mir-ep06/assets/ecg_inferior.jpg", "Imagen real de infarto inferoposterior (otro paciente): Fadah K, et al. Cureus 2021 · CC BY · II, III, aVL y aVF · recortada", "TA 82/54", "¿NITROGLICERINA?"))
 
 E["07"] = episodio("EP. 07", 41, "13", "14", "PEOR CEFALEA DE SU VIDA, TC NORMAL", "¿ALTA?",
  "2 casos MIR: hemorragia subaracnoidea e ictus", [
