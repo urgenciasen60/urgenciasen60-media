@@ -12,7 +12,7 @@ page(2,N,T,kicker("TIEMPO Y OÍDO")+big("¿QUÉ TIENES DELANTE?",100,R,True)+tab
  ["VPPB","&lt; 1 min, al mover la cabeza","Normal","Maniobra posicional positiva"],
  ["Neuritis","Continuo, días","Normal","Nistagmo en una dirección"],
  ["Ménière","Horas, se repite","Hipoacusia y acúfenos","Crisis previas"],
- ["Central","Variable","Puede fallar","Focalidad o no camina"]],"180px 1fr 1fr 1fr",31)+note("La hipoacusia no descarta un origen central. Una primera crisis con hipoacusia no es Ménière hasta demostrarlo.")),
+ ["Central","Variable","Puede haber hipoacusia","Focalidad o no camina"]],"180px 1fr 1fr 1fr",31)+note("La hipoacusia no descarta un origen central. Una primera crisis con hipoacusia no es Ménière hasta demostrarlo.")),
 page(3,N,T,kicker("EXPLORACIÓN")+big("EN ESTE ORDEN",120,R,True)+pasos("TA, glucemia y ECG","Otoscopia y diapasón","Ojos en reposo: ¿hay nistagmo?","Pares, habla, dismetría, fuerza y sensibilidad","Marcha","Con nistagmo en reposo: <b>HINTS</b>. Sin él y posicional: <b>Dix-Hallpike y giro en supino</b>")+red("Alarma: cefalea o dolor cervical nuevos, bajo nivel de consciencia, focalidad, no puede andar, fiebre u otalgia intensa, inicio brusco con riesgo vascular")),
 page(4,N,T,kicker("CON NISTAGMO EN REPOSO")+big("¿PERIFÉRICO O CENTRAL?",90,R,True)+tabla(["Mira","Periférico","Central"],[
  ["Nistagmo","Una sola dirección, horizontal-torsional","Cambia de dirección o es vertical"],
