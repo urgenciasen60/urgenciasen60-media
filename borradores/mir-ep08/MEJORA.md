@@ -35,4 +35,4 @@ neumotórax espontáneo primario · manejo conservador neumotórax · guía BTS 
 ## Sin hacer (falta decisión de Eduardo)
 - Tema de la encuesta o caja de preguntas.
 - Fecha y hora de la historia.
-- Imagen de portada: falta su permiso para descargarla (Costumbrado J, Kim S. JETem 2017, CC BY 4.0; Rx de neumotórax derecho en un varón de 16 años).
+- Imagen de portada: puesta el 5/12 (Rx de neumotórax derecho, Costumbrado J, Kim S. 2017, CC BY 4.0, recortada). Crédito en el pie.

@@ -35,4 +35,4 @@ cefalea en trueno · hemorragia subaracnoidea urgencias · regla de Ottawa HSA �
 ## Sin hacer (falta decisión de Eduardo)
 - Tema de la encuesta o caja de preguntas.
 - Fecha y hora de la historia.
-- Imagen de portada: falta su permiso para descargarla (Renga V. Case Rep Neurol Med 2025, CC BY; panel A, TC del día 1 sin hemorragia).
+- Imagen de portada: puesta el 5/12 (TC normal, Renga V. Case Rep Neurol Med 2025, CC BY, panel A recortado). Crédito en el pie.

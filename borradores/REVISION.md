@@ -289,3 +289,7 @@ Adaptados a la guía vigente: CTA único alternado (05 B, 06 A, 07 B, 08 A) en l
 
 ## MIR 07, cambios del 5/12 (noche)
 Regla de Ottawa reescrita con el texto de Eduardo (cuándo aplicarla, con un criterio TC, exclusiones). PL tras TC normal: se mantiene. Trombectomía en anticoagulados: pendiente de la guía de ictus del HUPM. Portadas con imagen real de MIR 07 y 08: el proxy de la sesión solo deja llegar a GitHub, así que no se pueden descargar; hace falta que Eduardo aporte los archivos.
+
+
+### MIR 07 y 08, imágenes (5/12, noche)
+Portadas con imagen real CC BY descargada desde el PC con permiso de Eduardo (commit 7568ead). 07: TC normal (Renga V, Case Rep Neurol Med 2025; caso con HSA al día siguiente). 08: Rx de neumotórax derecho (Costumbrado J, Kim S, 2017; revista [VERIFICAR]). Aviso: la Rx muestra un neumotórax grande con flechas; el caso 16 dice 3 cm casi asintomático. Trombectomía en anticoagulados: guía HUPM no localizada en la web pública; la diapositiva del caso 14 no se ha tocado.
