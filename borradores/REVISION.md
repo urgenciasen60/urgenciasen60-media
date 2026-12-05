@@ -109,6 +109,8 @@ Dudas para Eduardo:
 
 Nota de diseño común: siguiendo `TEMARIO.md`, las franjas van por color de urgencia (ictus naranja, IC aguda roja, EPOC verde). Las fichas anteriores llevan todas la roja: ¿mantenemos el código de colores o volvemos a la roja para todas?
 
+**Decidido (Eduardo, 5/12):** franja roja en todas las fichas clínicas. Ficha 10 cambiada (carrusel y reel). Pendiente: Ficha 17 pielonefritis (sigue en verde, `tools/pielonefritis.py`): cambiarla a roja cuando se revise.
+
 ## Ficha 11 · Código ictus (`codigo-ictus/`)
 Fuentes (texto completo): Ministerio de Sanidad. Estrategia en Ictus del SNS. Actualización 2024 (activación, Rec. 5; tiempos, Rec. 6 y p. 74). Berge E, et al. ESO guidelines on intravenous thrombolysis for acute ischaemic stroke. Eur Stroke J. 2021;6(1):I-LXII. doi:10.1177/2396987321989865. Alamowitch S, et al. ESO expedited recommendation on tenecteplase. Eur Stroke J. 2023;8(1):8-54. doi:10.1177/23969873221150022. Turc G, et al. ESO-ESMINT guidelines on mechanical thrombectomy. J Neurointerv Surg. 2019. doi:10.1136/neurintsurg-2018-014569. Prabhakaran S, et al. 2026 Guideline for the Early Management of Patients With Acute Ischemic Stroke. Stroke. 2026;57(8):e316-e436. doi:10.1161/STR.0000000000000513. RACE: Pérez de la Ossa N, et al. Stroke. 2014;45(1):87-91. doi:10.1161/STROKEAHA.113.003071.
 Dudas y discrepancias:

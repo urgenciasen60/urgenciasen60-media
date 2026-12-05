@@ -10,7 +10,7 @@ El estilo es siempre el mismo (amarillo, negro y rojo; Anton e Inter; portada am
 
 | Familia | Numeración | Franja | Estructura |
 |---|---|---|---|
-| **Ficha clínica** | FICHA 01… | Roja (vital), naranja (tiempo-dependiente) o verde (frecuente) | Reconoce, primera línea, si no responde, segunda línea, destino |
+| **Ficha clínica** | FICHA 01… | Roja en todas (Eduardo, 5/12/2026) | Reconoce, primera línea, si no responde, segunda línea, destino |
 | **Técnica** | TÉCNICA 01… | Negra | Indicación y contraindicación, material, referencias anatómicas, pasos numerados, comprobación, complicaciones |
 | **Paper** | PAPER 01… | Azul | La pregunta, qué hicieron, qué encontraron, qué cambia mañana en la guardia, límites del estudio |
 | **Prueba** (ECG, gasometría, eco, radiografía) | PRUEBA 01… | Morada | Lectura sistemática en pasos, patrón que no hay que perder, trampas |
