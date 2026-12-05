@@ -53,6 +53,18 @@ En noviembre, el 78 % de quien abre un reel se fue antes de los 3 s.
 - Fuente en estilo Vancouver y aviso de que el contenido es formativo, al final. Como mucho 5 hashtags específicos.
 - Antes de dar una pieza por lista, pasar la revisión de la skill `urgencias-control-copy` (pie de foto y ritmo) si está disponible. Si no, aplicar a mano los criterios de este punto y del punto 4.
 
+## 5 bis. Checklist «Mejora por pieza» (Eduardo, 5/12/2026)
+
+Obligatorio en cada ficha o carrusel desde la primera entrega. Se guarda en `borradores/<tema>/MEJORA.md` y se envía con las diapositivas para que Eduardo elija. No toca el contenido clínico.
+
+- 3 ganchos de portada (marcar el usado).
+- 3 ganchos de reel, sin cifras ni dosis (marcar el propuesto y su fórmula).
+- Estructura del reel (escenas y tiempos). El reel no se genera hasta el OK de la ficha.
+- 8 términos de búsqueda.
+- 3 grupos de hashtags (tema, urgencias, formación); en el pie, 5 como máximo.
+- 3 titulares de historia.
+- Lo que dependa de un tema o fecha no decididos (encuesta, fecha de historia) se deja sin hacer y se avisa.
+
 ## 6. Horarios
 
 - **Prueba de hora (1/12/2026):** los carruseles de ficha de la Ficha 10 a la 19 se publican a las **12:00 o a las 18:00**, alternando por pieza y con Instagram y TikTok en franjas distintas (calendario en `investigacion/plan-experimentos-2026-12.md`). Línea base: las piezas ya publicadas a las 21:00. Gana la franja con mediana ≥1,3× la de las 21:00 y mayor que la otra; si no, se mantiene 21:00. Revisión hacia el 9/1/2027.
