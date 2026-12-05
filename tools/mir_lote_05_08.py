@@ -13,11 +13,11 @@ def episodio(ep, dias, c1, c2, hook, hook_y, tema, casos, clave_titulo, clave_ca
 <div style="{A};font-size:88px;color:{Y};line-height:1.08">{hook_y}</div>
 <div style="font-size:34px;font-weight:500">{tema}</div>''', f"{ep} · CASOS {c1}-{c2}", "Responde y desliza →", green=True))
     if portada and os.path.exists(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), portada[0])):
-        src, credito, h1, h2 = portada
+        src, credito, h1, h2 = portada[:4]; anch = portada[4] if len(portada) > 4 else 1000
         src = "file://" + os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), src)
         P[0] = page(f'''<div style="display:flex;gap:26px;align-items:center"><img src="{LOGO}" style="width:120px;height:120px">
 <div style="border:5px solid {Y};padding:10px 24px"><div style="color:{Y};font-size:24px;font-weight:800;letter-spacing:4px;line-height:1.2;margin-bottom:8px">FALTAN</div><div style="{A};font-size:52px;line-height:1.1">{dias} DÍAS</div></div></div>
-<div style="margin:0 -40px"><img src="{src}" style="width:1000px;display:block;border-radius:6px"><div style="font-size:18px;color:#CFE3D9;margin-top:8px">{credito}</div></div>
+<div style="margin:0 -40px"><img src="{src}" style="width:{anch}px;display:block;margin:0 auto;border-radius:6px"><div style="font-size:18px;color:#CFE3D9;margin-top:8px">{credito}</div></div>
 <div style="{A};font-size:88px;line-height:1.08">{h1}</div>
 <div style="{A};font-size:70px;color:{Y};line-height:1.08">{h2}</div>
 <div style="font-size:32px;font-weight:500">{tema}</div>''', f"{ep} · CASOS {c1}-{c2}", "Responde y desliza →", green=True)
@@ -110,7 +110,7 @@ E["07"] = episodio("EP. 07", 41, "13", "14", "PEOR CEFALEA DE SU VIDA, TC NORMAL
   ("ICTUS","Glucemia, hora de inicio, TC y angio-TC. RACE ≥ 5: piensa en gran vaso.")],
  "<b>Código ictus completo</b> (tiempos, presión arterial y dosis): <b>Ficha 10</b> del perfil.",
  "Fuentes: Hoh BL, et al. Stroke 2023; Perry JJ, et al. BMJ 2011; Estrategia en Ictus del SNS 2024; ESO 2021; ESO-ESMINT 2019.", cta="Guárdalo para tu próxima guardia",
- portada=("borradores/mir-ep07/assets/tc_normal.jpg", "Imagen real de TC craneal normal (otro paciente): Renga V. Case Rep Neurol Med 2025 · CC BY · recortada", "PEOR CEFALEA, TC NORMAL", "¿ALTA?"))
+ portada=("borradores/mir-ep07/assets/tc_normal.jpg", "Imagen real de TC craneal normal (otro paciente): Renga V. Case Rep Neurol Med 2025 · CC BY · recortada", "PEOR CEFALEA, TC NORMAL", "¿ALTA?", 700))
 
 E["08"] = episodio("EP. 08", 38, "15", "16", "ASMA QUE YA NO PITA", "¿ESTÁ MEJORANDO?",
  "2 casos MIR: asma grave y neumotórax", [
@@ -134,7 +134,7 @@ E["08"] = episodio("EP. 08", 38, "15", "16", "ASMA QUE YA NO PITA", "¿ESTÁ MEJ
   ("A TENSIÓN","Es un diagnóstico clínico: descomprime sin esperar la radiografía.")],
  "<b>Crisis de asma completa</b> (dosis de la primera hora y alta o ingreso): <b>Ficha 03</b> del perfil.",
  "Fuentes: GEMA 5.5 (2025); Roberts ME, et al. BTS Guideline for pleural disease. Thorax 2023.", cta="Envíaselo a tu R1",
- portada=("borradores/mir-ep08/assets/rx_neumotorax.jpg", "Imagen real de neumotórax derecho (otro paciente): Costumbrado J, Kim S. JETem 2017 · CC BY 4.0 · recortada", "NEUMOTÓRAX DE 3 CM", "¿HAY QUE DRENAR?"))
+ portada=("borradores/mir-ep08/assets/rx_neumotorax.jpg", "Imagen real de neumotórax derecho (otro paciente): Costumbrado J, Kim S. JETem 2017 · CC BY 4.0 · recortada", "NEUMOTÓRAX DE 3 CM", "¿HAY QUE DRENAR?", 760))
 
 if __name__ == "__main__":
     base = os.path.abspath(sys.argv[1])
