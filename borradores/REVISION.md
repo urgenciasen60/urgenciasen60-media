@@ -138,7 +138,15 @@ Cambios respecto al primer borrador (todos del consenso; tabla 1, tabla 2, figur
 Dudas que quedan:
 - 20/11 (Eduardo): la diapositiva 2 mantiene las cuatro formas con títulos clínicos (IC descompensada, edema agudo de pulmón, fallo derecho aislado, shock cardiogénico) y una línea de cómo se presenta y qué pide cada una. Se añade la diapositiva 7, «Destino» (MEESSI-AHF; bajo riesgo, alta posible con mortalidad < 2 % a 30 días; resto, ingreso; hipoperfusión, UCI o intermedios; al alta, mantener el tratamiento y revisión en 1 semana). Total: 8 diapositivas.
 
-## Ficha 13 · Agudización de EPOC (`epoc/`)
+## Ficha 12 · Agudización de EPOC (`epoc/`)
+Cambios del 5/12 (Eduardo):
+- Gravedad con la escala de GesEPOC en lugar de Roma (FR moderada 24-29 para no solapar con la grave). Tabla tomada del protocolo del HUPM; la figura 2 original de GesEPOC no se ha podido leer.
+- VMNI: sin umbral de pH 7,25 como criterio de intubación o de aviso a UCI; se maneja en Urgencias.
+- Corticoide e indicaciones de antibiótico según GesEPOC; contraindicaciones de VMNI; gasometría a los 30-60 min (BTS).
+- Franja roja como el resto de fichas; corticoide en recuadro propio (diapositiva 3).
+- GOLD 2027: solo leída la guía de bolsillo.
+- El reel antiguo (`urgenciasen60-epoc-reel.mp4`) tiene contenido anterior: no publicar.
+Notas anteriores (20-21/11), superadas en lo que contradigan lo anterior:
 Fuentes (texto completo): Soler-Cataluña JJ, Piñera P, Trigueros JA, et al. Actualización 2021 de GesEPOC. Diagnóstico y tratamiento del síndrome de agudización de la EPOC. Arch Bronconeumol. 2022;58(2):159-70. doi:10.1016/j.arbres.2021.05.011. Global Initiative for Chronic Obstructive Lung Disease. GOLD 2026 Report, cap. 4. Rochwerg B, et al. Official ERS/ATS clinical practice guidelines: noninvasive ventilation for acute respiratory failure. Eur Respir J. 2017;50(2):1602426. doi:10.1183/13993003.02426-2016.
 Dudas y discrepancias:
 - [VERIFICAR DATO CLÍNICO] GOLD 2027 salió el 18/11/2026; según la prensa no cambia el tratamiento de la agudización, pero no he leído su capítulo 4.

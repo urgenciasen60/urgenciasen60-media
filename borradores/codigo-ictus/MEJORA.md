@@ -1,41 +1,32 @@
-# Ficha 10 · Código ictus · Checklist «Mejora por pieza» (27/11/2026)
-APROBADA el 5/12 (v4, FICHA 10). Reel rehecho sin dosis (tools/reel_ictus.py). Lo que sigue es el histórico del 27/11.
+# Ficha 10 · Código ictus · Checklist «Mejora por pieza» (revisión 5/12/2026)
+Ficha aprobada y programada en Buffer (carrusel 9/12, reel 10/12). Propuestas sin aplicar: cambiar un gancho obliga a rehacer y volver a subir. No se ha podido leer `claude/estrategia-canal-urgencias`; se usan las categorías pedidas y `GUIA_PUBLICACIONES.md`.
 
 ## Hooks de portada
-1. ¿Se despertó así? Todavía puede tener tratamiento
-2. Ictus en la puerta: glucemia antes que TAC
+1. ¿Se despertó así? Puede quedar ventana (actual)
+2. Ictus en la puerta: glucemia antes que TC
 3. Más de 4,5 horas no siempre es tarde
 
-## Hooks de reel (primeros 2 s)
-1. Se acostó bien y se despertó sin poder hablar
-2. Antes de pedir el TAC, pincha el dedo
-3. Hora de inicio desconocida no es un no
+## Hooks de reel (sin cifras)
+1. Se despertó sin poder hablar. ¿Llega tarde? (actual)
+2. Déficit brusco en la puerta: ¿qué haces antes del TC?
+3. Nadie sabe a qué hora empezó. ¿Activas el código?
 
-## Estructura del reel (≈26 s, sin voz, sin dosis ni cifras)
-- 0–2 s · Hook en grande sobre amarillo → retención.
-- 2–6 s · Micro-curiosidad: «La hora que cuenta no es la que crees» → «la última vez que se le vio bien» → replay.
-- 6–11 s · Activa: déficit brusco de menos de un día o de inicio desconocido; la escala RACE ayuda a sospechar un gran vaso → retención.
-- 11–13 s · Reenganche: «¿Y si se despertó así?» → retención.
-- 13–18 s · Con resonancia o perfusión, todavía puede haber trombólisis o trombectomía → retención.
-- 18–21 s · Glucemia antes de la imagen y tensión controlada antes de trombolizar.
-- 21–26 s · Cierre con la ficha en pantalla: «Tiempos, contraindicaciones y dosis, en la Ficha 10» → guardado.
+## Estructura del reel (montado, 24,5 s, sin voz)
+0-2,3 gancho · 2,3-6,4 la hora · 6,4-10,5 glucemia antes de la imagen · 10,5-14,6 presión arterial · 14,6-18,7 gran vaso · 18,7-24,5 ficha y «Envíaselo a tu R1»
 
-## Búsqueda (primera línea del copy y texto en pantalla)
+## Términos de búsqueda
 código ictus · ictus agudo en urgencias · trombólisis en el ictus · tenecteplasa · trombectomía mecánica · ictus del despertar · presión arterial antes de trombolizar · escala RACE
-Primera línea propuesta: «Código ictus en Urgencias: trombólisis, trombectomía y el ictus del despertar.»
 
-## Hashtags [Suponiendo: volumen no verificable]
-- Baja: #codigoictus #ictusdeldespertar #tenecteplasa #escalaRACE
-- Media: #ictus #trombolisis #trombectomia #neurologiavascular
-- Alta: #urgencias #medicinadeurgencias #MIR #enfermeria
-Uso por pieza: 3 + 3 + 3 (9).
+## Hashtags (volumen sin verificar; máximo 5 por pieza)
+- Tema: #codigoictus #ictus #trombectomia
+- Urgencias: #urgencias #medicinadeurgencias #emergencias
+- Formación: #MIR #residentes #neurologia
 
 ## Titulares de historia
 1. ¿Se despertó con el ictus? Puede quedar ventana
-2. Ictus: glucemia antes que TAC
+2. Ictus: glucemia antes que TC
 3. La hora del ictus: la última vez visto bien
 
-## Sin hacer (pendiente de Eduardo)
-- Encuesta o caja de preguntas: falta el tema de debate.
-- Fecha y hora de la historia: el planning solo prevé historia para la Ficha 07.
-- Medición: en el análisis semanal tras publicar (guardados y envíos por alcance, % no seguidores).
+## Sin hacer (falta decisión de Eduardo)
+- Tema de la encuesta o caja de preguntas.
+- Fecha y hora de la historia.

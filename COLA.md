@@ -37,7 +37,7 @@ Ritmo de publicación: lunes, miércoles y viernes (Europe/Madrid), en Instagram
 | MIR 08 | Cuenta atrás MIR · Ep. 08: Asma grave y neumotórax (solo carrusel) | `borradores/mir-ep08/` | Pendiente de revisión (30/11); antes del dom 13/12; prevista mié 16/12 14:00 | — |
 | 10 | Código ictus: la primera hora (+ reel) | `borradores/codigo-ictus/` | Aprobada (5/12). Programada en Buffer: carrusel mié 9/12 (IG 12:00, TikTok 18:00); reel jue 10/12 21:00 | — |
 | 09 (antes 12) | IC aguda y edema agudo de pulmón (8 diapos + reel; revisada con el consenso ESC/EuSEM 2026) | `ica-eap/` | **Programada** lun 7/12 21:00 (carrusel) y mar 8/12 21:00 (reel) | Aprobada por Eduardo el 20/11 |
-| 13 | Agudización de EPOC (+ reel) | `borradores/epoc/` | Pendiente de revisión (20/11) | — |
+| 12 | Agudización de EPOC (7 diapos; CTA A «Envíaselo a tu R1») | `borradores/epoc/` | Aprobada (5/12), sin programar; reel por rehacer (el anterior no sirve) | Planning: lun 14/12 (IG y TikTok 12:00) |
 | 07 | PPE al VIH en Urgencias (Día Mundial del VIH) + reel + historia de Instagram | `borradores/vih-ppe/` | Publicada: mar 1/12 17:00 (historia IG) y 21:00 (carrusel); reel mié 2/12 12:00 | Aprobada por Eduardo el 28/11 |
 | Guía 02 | Soporte vital avanzado del adulto: guías ERC 2025 (11 diapositivas + reel de 46 s sin voz) | `guia-02-sva/` | **Programada** dom 20/12 21:00 (carrusel: Metricool solo TikTok; Instagram lo publica Eduardo a mano, 28/11) y dom 27/12 12:00 (reel recordatorio) | Aprobada por Eduardo el 25/11; adaptada a la guía de publicaciones el 28/11 a petición de Eduardo (título como excepción) |
 | 13 | Vértigo agudo: periférico o central (HINTS) + reel | `borradores/vertigo/` | Pendiente de revisión (25/11) | Planning: vie 18/12 |
