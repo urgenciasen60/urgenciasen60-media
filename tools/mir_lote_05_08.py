@@ -12,7 +12,7 @@ def episodio(ep, dias, c1, c2, hook, hook_y, tema, casos, clave_titulo, clave_ca
 <div style="{A};font-size:124px;line-height:1.06">{hook}</div>
 <div style="{A};font-size:88px;color:{Y};line-height:1.08">{hook_y}</div>
 <div style="font-size:34px;font-weight:500">{tema}</div>''', f"{ep} · CASOS {c1}-{c2}", "Responde y desliza →", green=True))
-    if portada:
+    if portada and os.path.exists(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), portada[0])):
         src, credito, h1, h2 = portada
         src = "file://" + os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), src)
         P[0] = page(f'''<div style="display:flex;gap:26px;align-items:center"><img src="{LOGO}" style="width:120px;height:120px">
@@ -109,7 +109,8 @@ E["07"] = episodio("EP. 07", 41, "13", "14", "PEOR CEFALEA DE SU VIDA, TC NORMAL
   ("HSA CONFIRMADA","Nimodipino 60 mg enteral cada 4 h y tratar el aneurisma, a poder ser en 24 h."),
   ("ICTUS","Glucemia, hora de inicio, TC y angio-TC. RACE ≥ 5: piensa en gran vaso.")],
  "<b>Código ictus completo</b> (tiempos, presión arterial y dosis): <b>Ficha 10</b> del perfil.",
- "Fuentes: Hoh BL, et al. Stroke 2023; Perry JJ, et al. BMJ 2011; Estrategia en Ictus del SNS 2024; ESO 2021; ESO-ESMINT 2019.")
+ "Fuentes: Hoh BL, et al. Stroke 2023; Perry JJ, et al. BMJ 2011; Estrategia en Ictus del SNS 2024; ESO 2021; ESO-ESMINT 2019.", cta="Guárdalo para tu próxima guardia",
+ portada=("borradores/mir-ep07/assets/tc_normal.jpg", "Imagen real de TC craneal normal (otro paciente): Renga V. Case Rep Neurol Med 2025 · CC BY · recortada", "PEOR CEFALEA, TC NORMAL", "¿ALTA?"))
 
 E["08"] = episodio("EP. 08", 38, "15", "16", "ASMA QUE YA NO PITA", "¿ESTÁ MEJORANDO?",
  "2 casos MIR: asma grave y neumotórax", [
@@ -132,7 +133,8 @@ E["08"] = episodio("EP. 08", 38, "15", "16", "ASMA QUE YA NO PITA", "¿ESTÁ MEJ
   ("NEUMOTÓRAX DE ALTO RIESGO","Inestable, hipoxemia importante, bilateral, pulmón enfermo, ≥ 50 años muy fumador o hemoneumotórax."),
   ("A TENSIÓN","Es un diagnóstico clínico: descomprime sin esperar la radiografía.")],
  "<b>Crisis de asma completa</b> (dosis de la primera hora y alta o ingreso): <b>Ficha 03</b> del perfil.",
- "Fuentes: GEMA 5.5 (2025); Roberts ME, et al. BTS Guideline for pleural disease. Thorax 2023.")
+ "Fuentes: GEMA 5.5 (2025); Roberts ME, et al. BTS Guideline for pleural disease. Thorax 2023.", cta="Envíaselo a tu R1",
+ portada=("borradores/mir-ep08/assets/rx_neumotorax.jpg", "Imagen real de neumotórax derecho (otro paciente): Costumbrado J, Kim S. JETem 2017 · CC BY 4.0 · recortada", "NEUMOTÓRAX DE 3 CM", "¿HAY QUE DRENAR?"))
 
 if __name__ == "__main__":
     base = os.path.abspath(sys.argv[1])

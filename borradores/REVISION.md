@@ -283,3 +283,6 @@ Dudas:
 - **Alta:** «en las primeras 24 h» (consenso español) y «revisión en una semana» (AHA 2026, mensaje para urgenciólogos). ESC 2019 pide además descartar disfunción de VD y trombo en cavidades derechas antes del alta precoz: va en la nota de la diapositiva 6.
 - Sin diapositiva CLAVE MIR (límite de 7). Fuera de la ficha: embarazo (YEARS adaptado), TEP subsegmentario aislado, filtro de cava, duración de la anticoagulación.
 - Pie de foto sin pregunta final, por la prueba de CTA del 1/12 (choca con la skill `urgencias-control-copy`, que pide pregunta: manda `GUIA_PUBLICACIONES.md`).
+
+## MIR 07 y 08, reestructura del 5/12
+Adaptados a la guía vigente: CTA único alternado (05 B, 06 A, 07 B, 08 A) en la última diapositiva y al final del pie; pie sin pregunta final; checklist en `MEJORA.md`; portada con imagen real (MIR 07: Renga 2025, TC sin hemorragia; MIR 08: Costumbrado y Kim, JETem 2017), a la espera de permiso de descarga. Sin imagen se mantiene la portada de texto del 30/11. Reel sin producir.
