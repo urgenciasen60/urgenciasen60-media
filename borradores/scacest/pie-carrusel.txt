@@ -2,9 +2,12 @@
 
 SCACEST: criterios y equivalentes, fármacos según la reperfusión y contraindicaciones de la fibrinólisis. La ficha, en la última diapositiva.
 
+ACC/AHA 2025 difiere en algunas contraindicaciones y en el criterio de rescate.
+
 Fuentes:
 1. Byrne RA, et al. 2023 ESC Guidelines for the management of acute coronary syndromes. Eur Heart J. 2023;44(38):3720-826. doi:10.1093/eurheartj/ehad191
 2. Grupo de Trabajo de la SEC. Comentarios a la guía ESC 2023. Rev Esp Cardiol. 2024;77(3):201-5. doi:10.1016/j.rec.2023.11.006
+3. Rao SV, et al. 2025 ACC/AHA/ACEP/NAEMSP/SCAI Guideline for the management of patients with acute coronary syndromes. Circulation. 2025;151:e771-e862. doi:10.1161/CIR.0000000000001309
 
 Contenido formativo para profesionales sanitarios; no sustituye a los protocolos de tu centro.
 
