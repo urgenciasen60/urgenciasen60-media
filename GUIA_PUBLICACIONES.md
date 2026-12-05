@@ -35,6 +35,7 @@ En noviembre, el 78 % de quien abre un reel se fue antes de los 3 s.
 ## 4. Formatos
 
 - **Carrusel**: sigue siendo la pieza principal. Los carruseles de TikTok (modo fotos) rinden más que los vídeos, en nuestra cuenta y en el nicho (en @mirmedic, 3,4 veces más). Todo carrusel se publica también en TikTok.
+- **Orden de producción (Eduardo, 5/12/2026):** no se produce ningún reel hasta que Eduardo confirme la ficha o el carrusel. Primero diapositivas, ficha final y pie; con el OK, el reel. Vale para piezas nuevas y revisiones.
 - **Reel**: el primer segundo sigue el punto 2, cada plano dura 4 s o menos y cada escena lleva un solo mensaje. El cierre remite a la ficha y lleva el CTA del punto 5. Objetivo: que más del 35 % pase de los 3 s.
 - **Serie MIR**:
   - en vídeo, la imagen (ECG, radiografía o TC) a pantalla completa desde el primer segundo, con la pregunta encima, nunca solo texto;
