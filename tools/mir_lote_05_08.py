@@ -134,7 +134,7 @@ E["08"] = episodio("EP. 08", 38, "15", "16", "ASMA QUE YA NO PITA", "¿ESTÁ MEJ
   ("A TENSIÓN","Es un diagnóstico clínico: descomprime sin esperar la radiografía.")],
  "<b>Crisis de asma completa</b> (dosis de la primera hora y alta o ingreso): <b>Ficha 03</b> del perfil.",
  "Fuentes: GEMA 5.5 (2025); Roberts ME, et al. BTS Guideline for pleural disease. Thorax 2023.", cta="Envíaselo a tu R1",
- portada=("borradores/mir-ep08/assets/rx_neumotorax.jpg", "Imagen real de neumotórax apical izquierdo (otro paciente): Shakhloul M, Amer A. Cureus 2025 · CC BY 4.0 · recortada", "NEUMOTÓRAX DE 3 CM", "¿HAY QUE DRENAR?", 760))
+ portada=("borradores/mir-ep08/assets/rx_neumotorax.jpg", "Imagen real de neumotórax apical izquierdo (otro paciente): Jain R et al. Tomography 2025 · CC BY · recortada", "NEUMOTÓRAX DE 3 CM", "¿HAY QUE DRENAR?", 760))
 
 if __name__ == "__main__":
     base = os.path.abspath(sys.argv[1])

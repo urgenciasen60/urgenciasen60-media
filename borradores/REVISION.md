@@ -298,3 +298,5 @@ Portadas con imagen real CC BY descargada desde el PC con permiso de Eduardo (co
 - 08: portada con neumotórax apical izquierdo pequeño (Shakhloul M, Amer A. Cureus 2025, CC BY 4.0, confirmado en PMC11968114). Sustituye a la Rx grande. Gancho del pie alineado con la portada.
 - Ganchos elegidos por Claude por encargo de Eduardo: portada 1 en ambos; reel 1 en ambos.
 - Trombectomía en anticoagulados, cotejado con el Protocolo de actuación en patología cerebrovascular, HUPM (Moya Molina, Rubio Esteban; Cádiz 2023, del Drive): alteplasa contraindicada si ACOD en las 48 h previas o INR > 1,7 con acenocumarol; la trombectomía solo excluye anticoagulación oral con INR > 3 (no cita los ACOD como exclusión). La diapositiva del caso 14 cuadra; sin cambios.
+
+- 08 (6/12, 00:30): portada cambiada de nuevo a la Rx con flecha de Jain R et al. (Tomography 2025, PMC12656181, CC BY 4.0), porque Eduardo no veía el neumotórax en la de Cureus. Paciente con FQ.

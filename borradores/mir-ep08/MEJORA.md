@@ -35,4 +35,4 @@ neumotórax espontáneo primario · manejo conservador neumotórax · guía BTS 
 ## Sin hacer (falta decisión de Eduardo)
 - Tema de la encuesta o caja de preguntas.
 - Fecha y hora de la historia.
-- Imagen de portada: cambiada el 5/12 a un neumotórax apical izquierdo pequeño (Shakhloul M, Amer A. Cureus 2025, CC BY 4.0, recortada). Crédito en el pie. La Rx anterior (grande) se descartó por no cuadrar con el caso de 3 cm.
+- Imagen de portada: cambiada dos veces el 5-6/12. Final: neumotórax apical izquierdo pequeño con flecha (Jain R et al. Tomography 2025, CC BY 4.0, panel a recortado). Se descartaron la Rx grande (no cuadra con 3 cm) y la de Cureus 2025 (neumotórax invisible sin flechas). Aviso: es un paciente con fibrosis quística (patrón pulmonar y reservorio visibles); crédito en el pie.
