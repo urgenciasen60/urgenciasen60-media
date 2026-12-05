@@ -89,12 +89,11 @@ Nada de este lote está programado. Cada bloque recoge la fuente, lo que NO pude
 - [VERIFICAR] Matiz de la FA < 24 h: el consenso permite omitir la anticoagulación previa solo si CHA2DS2-VASc es 0; en el resto, anticoagular antes de cardiovertir. La diapositiva 3 dice «cardioversión posible en Urgencias» sin detallarlo.
 - Preguntas: ¿añadimos la energía de la cardioversión eléctrica (el consenso no la da)?; ¿mantenemos vernakalant (disponibilidad irregular en España)?; ¿preferís bisoprolol/atenolol oral como alternativa al metoprolol IV?; ¿diapositiva «CLAVE MIR» (no cabe sin quitar otra)?
 
-## Ficha 10 · Síncope (`sincope/`)
-- Fuente (versión española, leída): Brignole M, Moya A, de Lange FJ, Deharo JC, Elliott PM, Fanciulli A, et al. Guía ESC 2018 sobre el diagnóstico y el tratamiento del síncope. Rev Esp Cardiol. 2018;71(10):837.e1-e92. doi:10.1016/j.recesp.2018.08.018.
-- La tabla de alto riesgo (tabla 6) se ha condensado con redacción propia; no se distinguen criterios mayores y menores (los menores solo cuentan con cardiopatía o ECG anormal). [VERIFICAR] la asignación mayor/menor de los bloqueos de rama y ondas Q.
-- No he encontrado un consenso SEMES reciente de síncope en abierto. La ESC 2018 desaconseja usar escalas (Canadian Syncope Risk Score, San Francisco) de forma aislada: no se incluyen.
-- Preguntas: ¿añadimos la Canadian Syncope Risk Score en una pieza aparte («Escala en 60»)?; ¿vuestro hospital tiene unidad de síncope o el destino «alto riesgo» debería decir «ingreso»?; ¿diapositiva «CLAVE MIR»?
-
+## Ficha 11 · Síncope (`sincope/`) — OK de Eduardo el 5/12
+- Fuente: Brignole M, Moya A, de Lange FJ, Deharo JC, Elliott PM, Fanciulli A, et al. Guía ESC 2018 sobre el diagnóstico y el tratamiento del síncope. Rev Esp Cardiol. 2018;71(10):837.e1-e92. doi:10.1016/j.recesp.2018.08.018.
+- Criterios mayores y menores contrastados con reproducciones de la tabla 6 (no con la tabla original en este cambio). Bloqueo de rama, HVI y ondas Q: mayores. Preexcitación y muerte súbita familiar: menores, con su condición.
+- Destino adaptado a un hospital sin unidad de síncope: causa grave a su especialidad; bajo, alta; intermedio (por exclusión), observación y consulta preferente; alto, monitor, cardiología e ingreso. La ESC admite también evaluación intensiva en observación de Urgencias.
+- Pendiente para el libro o pieza aparte: Canadian Syncope Risk Score.
 
 ## Ficha 11 — HTA en Urgencias (borrador 18/11/2026)
 Fuentes: ESC 2024 (McEvoy JW, et al. Eur Heart J 2024;45(38):3912-4018): umbral ≥ 180/110 para valorar emergencia, HTA grave sin daño con tratamiento oral y revisión ambulatoria, confirmar preferiblemente en una semana, ictus (reperfusión < 185/110 antes y < 180/105 24 h; sin reperfusión solo si ≥ 220/110-120, −15 % en 24 h) y HIC (PAS 140–160 en 6 h; no bajar > 70 mmHg en 1 h). La tabla de emergencias concretas de la ESC 2024 está en material suplementario (tabla S13), así que los objetivos y fármacos por cuadro (SCA, EAP, disección, encefalopatía, HTA maligna, preeclampsia) se han tomado de la tabla 24 de la ESH 2023 (idéntica a la ESC/ESH 2018). ACEP 2013/2025: no buscar daño de rutina en asintomático, no bajar rápido, valorar oral al alta y seguimiento. Dosis: fichas técnicas AEMPS de labetalol (50 mg IV en ≥ 1 min, repetir cada 5 min, máx 200 mg) y urapidilo (25 mg en 20 s, repetir a los 5 min).
