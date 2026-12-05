@@ -14,6 +14,11 @@ Justificación: ESO 2021 y ESO-ESMINT 2019 (según la ficha de código ictus; no
 - La regla de Ottawa se ha leído en un resumen secundario (American Family Physician), no en el artículo original.
 - La PL frente a la angio-TC tras TC negativa depende del centro. La diapositiva da PL como respuesta, según AHA/ASA 2023. ¿Os encaja?
 
+### Cambios del 5/12 (Eduardo)
+- Regla de Ottawa: texto de Eduardo (6 criterios; con uno solo, TC; exclusiones). Cuándo aplicarla y cuándo no, en la diapositiva 7.
+- Punción lumbar tras TC normal pasadas 6 h: se mantiene (es lo que hacen en el HUPM). Duda cerrada.
+- Trombectomía en anticoagulado: pendiente de cotejar con la guía de ictus del HUPM (no localizada en Drive).
+
 ### Referencias
 1. Hoh BL, Ko NU, Amin-Hanjani S, et al. 2023 Guideline for the management of patients with aneurysmal subarachnoid hemorrhage. Stroke. 2023;54(7):e314-70. doi:10.1161/STR.0000000000000436
 2. Perry JJ, Stiell IG, Sivilotti MLA, et al. Sensitivity of computed tomography performed within six hours of onset of headache for diagnosis of subarachnoid haemorrhage. BMJ. 2011;343:d4277. doi:10.1136/bmj.d4277

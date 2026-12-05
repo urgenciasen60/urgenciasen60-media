@@ -105,7 +105,7 @@ E["07"] = episodio("EP. 07", 41, "13", "14", "PEOR CEFALEA DE SU VIDA, TC NORMAL
   no=[("A","Está anticoagulado; además, nunca se espera la respuesta para pedir trombectomía."),("C","Deja sin reperfusión una oclusión tratable."),("D","Contraindica el fibrinolítico, no el tratamiento endovascular.")],
   perla="la trombectomía llega <b>hasta las 24 h</b> en pacientes seleccionados por imagen.")],
  'CABEZA:<br><span style="color:'+Y+'">SANGRADO Y GRAN VASO</span>',
- [("REGLA DE OTTAWA","Desde los 15 años, consciente, cefalea nueva con máximo en menos de 1 h y sin déficit. Solo descarta HSA si no hay: edad ≥ 40, dolor o rigidez de nuca, pérdida de consciencia presenciada, inicio con esfuerzo, cefalea en trueno ni flexión cervical limitada."),
+ [("REGLA DE OTTAWA: ¿PIDO TC?","Cefalea aguda con máximo en menos de 1 h, Glasgow 15 y sin déficit focal. <b>Con un solo criterio, TC:</b> edad ≥ 40, dolor o rigidez de nuca, pérdida de consciencia presenciada, inicio con esfuerzo, cefalea en trueno o flexión cervical limitada. <b>Sin ninguno, se descarta HSA.</b> No vale tras TCE reciente, con HSA, aneurisma o tumor previos, ni en cefalea recurrente idéntica."),
   ("HSA CONFIRMADA","Nimodipino 60 mg enteral cada 4 h y tratar el aneurisma, a poder ser en 24 h."),
   ("ICTUS","Glucemia, hora de inicio, TC y angio-TC. RACE ≥ 5: piensa en gran vaso.")],
  "<b>Código ictus completo</b> (tiempos, presión arterial y dosis): <b>Ficha 10</b> del perfil.",

@@ -286,3 +286,6 @@ Dudas:
 
 ## MIR 07 y 08, reestructura del 5/12
 Adaptados a la guía vigente: CTA único alternado (05 B, 06 A, 07 B, 08 A) en la última diapositiva y al final del pie; pie sin pregunta final; checklist en `MEJORA.md`; portada con imagen real (MIR 07: Renga 2025, TC sin hemorragia; MIR 08: Costumbrado y Kim, JETem 2017), a la espera de permiso de descarga. Sin imagen se mantiene la portada de texto del 30/11. Reel sin producir.
+
+## MIR 07, cambios del 5/12 (noche)
+Regla de Ottawa reescrita con el texto de Eduardo (cuándo aplicarla, con un criterio TC, exclusiones). PL tras TC normal: se mantiene. Trombectomía en anticoagulados: pendiente de la guía de ictus del HUPM. Portadas con imagen real de MIR 07 y 08: el proxy de la sesión solo deja llegar a GitHub, así que no se pueden descargar; hace falta que Eduardo aporte los archivos.
