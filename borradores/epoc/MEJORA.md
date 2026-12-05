@@ -1,5 +1,5 @@
 # Ficha 12 · Agudización de EPOC · Checklist «Mejora por pieza» (5/12/2026)
-Carrusel validado por Eduardo (5/12). Reel pendiente de su validación.
+Carrusel y reel validados por Eduardo (5/12), con el gancho de reel 1.
 
 ## Ganchos de portada
 1. EPOC agudizada: más oxígeno no es mejor (usado, validado)

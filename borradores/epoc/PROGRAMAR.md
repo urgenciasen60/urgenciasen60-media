@@ -1,9 +1,9 @@
-# Ficha 12 · Listo para programar (NO programar el reel sin OK de Eduardo)
+# Ficha 12 · Listo para programar (carrusel y reel validados 5/12)
 
 | Pieza | Día y hora (Madrid) | Redes |
 |---|---|---|
 | Carrusel (validado 5/12) | lun 14/12 12:00 | Instagram y TikTok |
-| Reel (pendiente de OK) | mar 15/12 21:00 | Instagram y TikTok |
+| Reel (validado 5/12) | mar 15/12 21:00 | Instagram y TikTok |
 
 Título TikTok carrusel: EPOC agudizada: más oxígeno no es mejor
 Título TikTok reel: EPOC: ¿oxígeno a tope?

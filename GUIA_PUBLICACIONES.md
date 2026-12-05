@@ -55,11 +55,16 @@ En noviembre, el 78 % de quien abre un reel se fue antes de los 3 s.
 
 ## 5 bis. Checklist «Mejora por pieza» (Eduardo, 5/12/2026)
 
-Obligatorio en cada ficha o carrusel desde la primera entrega. Se guarda en `borradores/<tema>/MEJORA.md` y se envía con las diapositivas para que Eduardo elija. No toca el contenido clínico.
+Obligatorio en cada ficha o carrusel. Se guarda en `borradores/<tema>/MEJORA.md` y **se muestra completo en la conversación** (no basta con citar el archivo). No toca el contenido clínico.
+
+Orden (Eduardo, 5/12): primero se propone, él elige y después se produce.
+1. Entrega: diapositivas, pie, checklist completo y guion del reel escena por escena (textos exactos).
+2. Eduardo elige ganchos y valida carrusel y guion.
+3. Solo entonces se aplica lo elegido y se monta el reel.
 
 - 3 ganchos de portada (marcar el usado).
 - 3 ganchos de reel, sin cifras ni dosis (marcar el propuesto y su fórmula).
-- Estructura del reel (escenas y tiempos). El reel no se genera hasta el OK de la ficha.
+- Guion del reel (escenas, textos y tiempos). El reel no se monta hasta el OK de la ficha y del guion.
 - 8 términos de búsqueda.
 - 3 grupos de hashtags (tema, urgencias, formación); en el pie, 5 como máximo.
 - 3 titulares de historia.
