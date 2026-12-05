@@ -1,12 +1,37 @@
 from _comun_2511 import *
-T="VÉRTIGO AGUDO"; N=7
+T="VÉRTIGO"; N=7
+red=lambda t: f'<div style="border-top:4px solid {K};padding-top:16px;font-size:35px;font-weight:800;line-height:1.28;color:{R}">{t}</div>'
+def pasos(*x):
+    return '<div style="display:flex;flex-direction:column;gap:14px">'+"".join(f'<div style="display:flex;gap:24px;align-items:baseline;border-top:3px solid {K};padding-top:12px"><div style="{A};font-size:54px;color:{R};width:40px;flex-shrink:0">{i}</div><div style="font-size:36px;font-weight:700;line-height:1.25">{t}</div></div>' for i,t in enumerate(x,1))+'</div>'
+def bloque(k,t,red_=False):
+    return f'<div style="border-top:4px solid {K};padding-top:16px"><div style="{A};font-size:46px;color:{R if red_ else K}">{k}</div><div style="font-size:32px;font-weight:600;line-height:1.28;margin-top:8px">{t}</div></div>'
 P=[
-page(1,N,T,big("VÉRTIGO AGUDO",160,nowrap=True)+big(f'UN TAC NORMAL <span style="color:{R}">NO DESCARTA UN ICTUS</span>',110)+'<div style="font-size:40px;font-weight:600;line-height:1.3;max-width:820px">Tiempo, marcha, HINTS e imagen: cómo separar lo periférico de lo central. Con ficha final.</div>',cover=True),
-page(2,N,T,kicker("PRIMERO, EL TIEMPO")+big("¿CUÁNTO DURA?",150,R,True)+rows(row("Continuo, más de 24 h","Síndrome vestibular agudo: HINTS"),row("Episodios al moverse","Desencadenado: Dix-Hallpike"),row("Episodios espontáneos","Piensa también en AIT"))+note("Pregunta por el tiempo y el desencadenante, no por el tipo de mareo: lo segundo orienta mucho menos.")),
-page(3,N,T,kicker("LEVÁNTALO")+big("MIRA LA MARCHA",128,R,True)+rows(row("Grado 0–1","Camina solo, aunque sea inestable"),row("Grado 2","No camina sin apoyo"),row("Grado 3","Se cae al ponerse de pie"))+red("Grado 2–3, diplopía, disartria, disfagia, ataxia de miembros o déficit nuevo: piensa en ictus de fosa posterior")+note("Una NIHSS baja no descarta un ictus de circulación posterior.")),
-page(4,N,T,kicker("SOLO SI HAY NISTAGMO Y VÉRTIGO CONTINUO")+big("HINTS PLUS",170,R,True)+rows(row("Impulso cefálico normal","Central"),row("Nistagmo que cambia de dirección o vertical","Central"),row("Desviación oblicua (skew)","Central"),row("Hipoacusia nueva","Central"))+note("Es periférico solo si los cuatro componentes son benignos. Exige formación: mal hecho, tranquiliza en falso.")),
-page(5,N,T,kicker("IMAGEN")+big("EL TAC NO DESCARTA",114,R,True)+rows(row("TC sin contraste","Detecta muy pocos ictus de fosa posterior"),row("RM con difusión en &lt; 48 h","Normal en el 10–22 % de los ictus"))+line("Con sospecha central: RM, consulta con Neurología y activa el código ictus si procede",True)+note("En las primeras 48 h, un HINTS bien hecho es más sensible que la RM.")),
-page(6,N,T,kicker("SI ES POSICIONAL")+big("VPPB",220,R,True)+rows(row("Diagnóstico","Dix-Hallpike: nistagmo breve hacia arriba y torsional"),row("Tratamiento","Maniobra de Epley en el momento"),row("Canal horizontal","Prueba de giro en supino"),row("Sedantes vestibulares","No en el VPPB; en la neuritis, solo 3–5 días"))+note("Corticoide en la neuritis vestibular: evidencia de certeza muy baja; decisión compartida si consulta en los primeros 3 días.")),
-page(7,N,T,ficha_body("VÉRTIGO AGUDO","Adulto",[("TIEMPO","Continuo &gt; 24 h: HINTS. Al moverse: Dix-Hallpike. Espontáneo: piensa en AIT"),("MARCHA","No camina sin apoyo (grado 2–3): sospecha central",True),("HINTS PLUS","Solo con nistagmo. Central si impulso normal, nistagmo cambiante o vertical, skew o hipoacusia nueva"),("FOCALIDAD","Diplopía, disartria, disfagia, ataxia de miembros: ictus hasta demostrar lo contrario",True),("IMAGEN","TC no descarta. RM con difusión &lt; 48 h puede ser falsamente normal"),("VPPB","Dix-Hallpike y Epley en el momento. Sin sedantes"),("NEURITIS","Sedante vestibular 3–5 días. Corticoide: evidencia muy baja"),("DESTINO","Periférico claro: alta. Central o dudoso: RM y Neurología")],"Edlow JA, et al. GRACE-3. Acad Emerg Med 2023; Vanni S, et al. Intern Emerg Med 2024; SEMERGEN 2024",size=124,fs=25),ficha="13"),
+page(1,N,T,big("VÉRTIGO",250,nowrap=True)+big(f'EL POSICIONAL <span style="color:{R}">NO SE CURA CON PASTILLAS</span>',118)+'<div style="font-size:40px;font-weight:600;line-height:1.3;max-width:860px">VPPB, neuritis, Ménière o central: cómo distinguirlos y qué hacer con cada uno. Con ficha final.</div>',cover=True),
+page(2,N,T,kicker("TIEMPO Y OÍDO")+big("¿QUÉ TIENES DELANTE?",100,R,True)+tabla(["","Tiempo","Oído","Pista"],[
+ ["VPPB","&lt; 1 min, al mover la cabeza","Normal","Maniobra posicional positiva"],
+ ["Neuritis","Continuo, días","Normal","Nistagmo en una dirección"],
+ ["Ménière","Horas, se repite","Hipoacusia y acúfenos","Crisis previas"],
+ ["Central","Variable","Puede fallar","Focalidad o no camina"]],"180px 1fr 1fr 1fr",31)+note("La hipoacusia no descarta un origen central. Una primera crisis con hipoacusia no es Ménière hasta demostrarlo.")),
+page(3,N,T,kicker("EXPLORACIÓN")+big("EN ESTE ORDEN",120,R,True)+pasos("TA, glucemia y ECG","Otoscopia y diapasón","Ojos en reposo: ¿hay nistagmo?","Pares, habla, dismetría, fuerza y sensibilidad","Marcha","Con nistagmo en reposo: <b>HINTS</b>. Sin él y posicional: <b>Dix-Hallpike y giro en supino</b>")+red("Alarma: cefalea o dolor cervical nuevos, bajo nivel de consciencia, focalidad, no puede andar, fiebre u otalgia intensa, inicio brusco con riesgo vascular")),
+page(4,N,T,kicker("CON NISTAGMO EN REPOSO")+big("¿PERIFÉRICO O CENTRAL?",90,R,True)+tabla(["Mira","Periférico","Central"],[
+ ["Nistagmo","Una sola dirección, horizontal-torsional","Cambia de dirección o es vertical"],
+ ["Al fijar la vista","Disminuye","No cede"],
+ ["Impulso cefálico","Sacada correctora",f'<span style="color:{R}">Normal</span>'],
+ ["Skew (tapar y destapar)","Sin salto vertical","Salto vertical"],
+ ["Marcha","Inestable, pero camina","A menudo no puede"],
+ ["Neurológico","Normal","Puede haber focalidad"]],"270px 1fr 1fr",30)+red("Basta un dato central. Un TC normal no descarta ictus")+note("HINTS exige formación. No se usa en el posicional.")),
+page(5,N,T,kicker("SIN NISTAGMO EN REPOSO")+big("VPPB",110,R,True)+bloque("CANAL POSTERIOR","<b>Dix-Hallpike:</b> nistagmo torsional hacia arriba, tras unos segundos, &lt; 1 min.<br><b>Trata:</b> Epley o Semont.")+bloque("CANAL HORIZONTAL","<b>Giro cefálico en supino.</b><br>Hacia el suelo: Lempert o Gufoni (lado sano).<br>Hacia el techo: Gufoni (lado afecto).")+red("Piensa en central: vertical hacia abajo persistente sin torsión, cambio de dirección sin mover la cabeza, focalidad o mala respuesta a maniobras")+note("Sin fármacos para recolocar, ni collarín, ni dormir semisentado.")),
+page(6,N,T,kicker("EL RESTO")+big("TRATAMIENTO",120,R,True)+bloque("NEURITIS","Observación y aviso a ORL. Sintomático el menor tiempo posible (máximo 72 h). Moverse pronto.")+bloque("MÉNIÈRE (CON CRISIS PREVIAS)","Sintomático en la crisis, betahistina y ORL.")+bloque("SOSPECHA CENTRAL","Código ictus si procede o Neurología. RM; una precoz puede ser falsamente normal.",True)+bloque("FÁRMACOS","Alivian, no curan. Cinarizina/dimenhidrinato: máximo 72 h en la crisis aguda; no en glaucoma de ángulo cerrado ni retención urinaria; cuidado en el anciano. Sulpirida: lo menos posible.")),
+page(7,N,T,ficha_body("VÉRTIGO","Adulto",[
+ ("DISTINGUE","VPPB: &lt; 1 min al moverse. Neuritis: continuo, oído normal. Ménière: repetido, con hipoacusia y acúfenos"),
+ ("ALARMA","Focalidad, no camina, cefalea o cervicalgia nueva, bajo nivel de consciencia",True),
+ ("HINTS","Solo con nistagmo en reposo. Central: impulso normal, nistagmo cambiante o vertical, o skew",True),
+ ("IMAGEN","TC normal no descarta. VPPB típico: sin imagen"),
+ ("POSTERIOR","Dix-Hallpike: Epley o Semont"),
+ ("HORIZONTAL","Giro en supino: Lempert o Gufoni"),
+ ("NEURITIS","Observación, sintomático ≤ 72 h, ORL"),
+ ("MÉNIÈRE","Sintomático, betahistina, ORL"),
+ ("AVISA A ORL","Otalgia intensa, otorrea, parálisis facial, TCE")],
+ "Pérez-Vázquez P, et al. Acta Otorrinolaringol Esp 2018; Manual de Urgencias H. U. Virgen del Rocío 2024; Álvarez L, et al. CUN 2018; Martín-Enguix D, et al. Semergen 2024; García E, et al. AMF 2019; Edlow JA, et al. Acad Emerg Med 2023",size=100,fs=26),ficha="13",cta="Guárdalo para tu próxima guardia"),
 ]
 render(P,sys.argv[1] if len(sys.argv)>1 else "out","vertigo")

@@ -184,13 +184,9 @@ Dudas:
 - ¿Quieres que la ficha incluya los riesgos por exposición (anal receptivo 1/90, pinchazo 1/333…)? Hoy no caben.
 - Reel: el mié 2/12 a las 21:00 está ocupado por la Técnica 01; propuesta mié 2/12 a las 12:00.
 
-## Ficha 13 · Vértigo agudo (`vertigo/`)
-Fuentes: Edlow JA, et al. GRACE-3. Acad Emerg Med. 2023;30(5):442-86. doi:10.1111/acem.14728. Vanni S, et al. Intern Emerg Med. 2024;19:1181-202. doi:10.1007/s11739-024-03664-x. Martín-Enguix D, et al. Med Fam SEMERGEN. 2024;50:102114. doi:10.1016/j.semerg.2023.102114. Klein AL, et al. JACEP Open. 2026;7(6):100532. doi:10.1016/j.acepjo.2026.100532.
-Dudas:
-- No hay documento SEMES/SEN de vértigo en urgencias en abierto; la única española es SEMERGEN (Primaria).
-- Grados de marcha 0–3 (GRACE-3, tabla 3). RM con difusión < 48 h: falsamente normal en el 10–22 %.
-- Corticoide en la neuritis: sin dosis (ninguna guía la recomienda con fuerza). Sedante vestibular 3–5 días (GRACE-3); SEMERGEN dice 72 h como máximo.
-- «Espontáneo: piensa también en AIT»: GRACE-3 también incluye migraña vestibular y Ménière; ¿lo ampliamos?
+## Ficha 13 · Vértigo (`vertigo/`) — rehecha el 5/12 con las fuentes de Eduardo
+Fuentes: en `vertigo/pie-carrusel.txt`. Material completo para la sesión: doc del proyecto `claude/vertigo-material-sesion`.
+Dudas: render pendiente de su OK; reel después. No cotejado con García Gil/Mensa. El árbol del Virgen del Rocío se resume sin dosis y sin la asociación sulpirida + metoclopramida.
 
 ## Ficha 14 · SCACEST (`scacest/`)
 Fuentes: Byrne RA, et al. 2023 ESC Guidelines for the management of acute coronary syndromes. Eur Heart J. 2023;44(38):3720-826. doi:10.1093/eurheartj/ehad191. Grupo de Trabajo de la SEC. Comentarios a la guía ESC 2023 sobre SCA. Rev Esp Cardiol. 2024;77(3):201-5. doi:10.1016/j.rec.2023.11.006. Ficha técnica AEMPS de tenecteplasa.
