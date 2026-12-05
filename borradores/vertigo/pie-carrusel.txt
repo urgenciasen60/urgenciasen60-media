@@ -1,6 +1,8 @@
 Vértigo en urgencias: VPPB, neuritis, Ménière o central, y cómo tratar cada uno.
 
-El posicional se trata con maniobras (Dix-Hallpike, Epley), no con una pauta de pastillas. Antes, descarta que sea central: HINTS si hay nistagmo en reposo, y un TC normal no descarta ictus.
+El VPPB se trata con maniobras (Dix-Hallpike, maniobra de Epley), no con una pauta de pastillas. Neuritis vestibular y Ménière van por otro camino.
+
+Antes, vértigo central y periférico: HINTS si hay nistagmo en reposo. Un TC normal no descarta un ictus cerebeloso.
 
 Guárdalo para tu próxima guardia.
 
@@ -13,4 +15,4 @@ Martín-Enguix D, et al. Semergen. 2024;50:102114.
 García García E, González Compta X. AMF. 2019;15(4):184-91.
 Edlow JA, et al. Acad Emerg Med. 2023;30(5):442-86.
 
-#maniobradeepley #neuritisvestibular #medicinadeurgencias #vertigo #urgencias
+#vertigo #maniobradeepley #medicinadeurgencias #urgencias #MIR
