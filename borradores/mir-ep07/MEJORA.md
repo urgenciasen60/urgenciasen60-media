@@ -1,5 +1,5 @@
 # MIR 07 · HSA e ictus de gran vaso · Checklist «Mejora por pieza» (5/12/2026)
-Propuesta pendiente de que Eduardo elija. Carrusel y reel sin validar; reel sin montar.
+Elección delegada por Eduardo el 5/12 (noche): portada 1 y gancho de reel 1 (la fórmula 2 afirma demasiado: con TC temprana y Ottawa negativa sí se puede dar el alta). Carrusel y reel sin validar; reel sin montar.
 
 ## Ganchos de portada
 1. PEOR CEFALEA, TC NORMAL: ¿ALTA? (propuesto; con imagen real)

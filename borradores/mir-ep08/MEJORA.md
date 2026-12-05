@@ -1,5 +1,5 @@
 # MIR 08 · Asma grave y neumotórax · Checklist «Mejora por pieza» (5/12/2026)
-Propuesta pendiente de que Eduardo elija. Carrusel y reel sin validar; reel sin montar.
+Elección delegada por Eduardo el 5/12 (noche): portada 1 y gancho de reel 1. Resto sin validar. Carrusel y reel sin validar; reel sin montar.
 
 ## Ganchos de portada
 1. NEUMOTÓRAX DE 3 CM: ¿HAY QUE DRENAR? (propuesto; con imagen real)
@@ -35,4 +35,4 @@ neumotórax espontáneo primario · manejo conservador neumotórax · guía BTS 
 ## Sin hacer (falta decisión de Eduardo)
 - Tema de la encuesta o caja de preguntas.
 - Fecha y hora de la historia.
-- Imagen de portada: puesta el 5/12 (Rx de neumotórax derecho, Costumbrado J, Kim S. 2017, CC BY 4.0, recortada). Crédito en el pie.
+- Imagen de portada: cambiada el 5/12 a un neumotórax apical izquierdo pequeño (Shakhloul M, Amer A. Cureus 2025, CC BY 4.0, recortada). Crédito en el pie. La Rx anterior (grande) se descartó por no cuadrar con el caso de 3 cm.

@@ -293,3 +293,8 @@ Regla de Ottawa reescrita con el texto de Eduardo (cuándo aplicarla, con un cri
 
 ### MIR 07 y 08, imágenes (5/12, noche)
 Portadas con imagen real CC BY descargada desde el PC con permiso de Eduardo (commit 7568ead). 07: TC normal (Renga V, Case Rep Neurol Med 2025; caso con HSA al día siguiente). 08: Rx de neumotórax derecho (Costumbrado J, Kim S, 2017; revista [VERIFICAR]). Aviso: la Rx muestra un neumotórax grande con flechas; el caso 16 dice 3 cm casi asintomático. Trombectomía en anticoagulados: guía HUPM no localizada en la web pública; la diapositiva del caso 14 no se ha tocado.
+
+### MIR 07 y 08, cambios del 5/12 (00:00)
+- 08: portada con neumotórax apical izquierdo pequeño (Shakhloul M, Amer A. Cureus 2025, CC BY 4.0, confirmado en PMC11968114). Sustituye a la Rx grande. Gancho del pie alineado con la portada.
+- Ganchos elegidos por Claude por encargo de Eduardo: portada 1 en ambos; reel 1 en ambos.
+- Trombectomía en anticoagulados, cotejado con el Protocolo de actuación en patología cerebrovascular, HUPM (Moya Molina, Rubio Esteban; Cádiz 2023, del Drive): alteplasa contraindicada si ACOD en las 48 h previas o INR > 1,7 con acenocumarol; la trombectomía solo excluye anticoagulación oral con INR > 3 (no cita los ACOD como exclusión). La diapositiva del caso 14 cuadra; sin cambios.
