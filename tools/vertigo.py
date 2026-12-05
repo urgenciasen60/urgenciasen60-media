@@ -1,6 +1,7 @@
 from _comun_2511 import *
 T="VÉRTIGO"; N=7
 red=lambda t: f'<div style="border-top:4px solid {K};padding-top:16px;font-size:35px;font-weight:800;line-height:1.28;color:{R}">{t}</div>'
+def compacta(h): return h.replace('width:250px','width:200px').replace('gap:28px;align-items:baseline','gap:20px;align-items:baseline').replace('letter-spacing:2px','letter-spacing:1px').replace('padding-top:16px','padding-top:12px').replace('flex-direction:column;gap:16px','flex-direction:column;gap:12px')
 def pasos(*x):
     return '<div style="display:flex;flex-direction:column;gap:14px">'+"".join(f'<div style="display:flex;gap:24px;align-items:baseline;border-top:3px solid {K};padding-top:12px"><div style="{A};font-size:54px;color:{R};width:40px;flex-shrink:0">{i}</div><div style="font-size:36px;font-weight:700;line-height:1.25">{t}</div></div>' for i,t in enumerate(x,1))+'</div>'
 def bloque(k,t,red_=False):
@@ -22,16 +23,13 @@ page(4,N,T,kicker("CON NISTAGMO EN REPOSO")+big("¿PERIFÉRICO O CENTRAL?",90,R,
  ["Neurológico","Normal","Puede haber focalidad"]],"270px 1fr 1fr",30)+red("Basta un dato central. Un TC normal no descarta ictus")+note("HINTS exige formación. No se usa en el posicional.")),
 page(5,N,T,kicker("SIN NISTAGMO EN REPOSO")+big("VPPB",110,R,True)+bloque("CANAL POSTERIOR","<b>Dix-Hallpike:</b> nistagmo torsional hacia arriba, tras unos segundos, &lt; 1 min.<br><b>Trata:</b> Epley o Semont.")+bloque("CANAL HORIZONTAL","<b>Giro cefálico en supino.</b><br>Hacia el suelo: Lempert o Gufoni (lado sano).<br>Hacia el techo: Gufoni (lado afecto).")+red("Piensa en central: vertical hacia abajo persistente sin torsión, cambio de dirección sin mover la cabeza, focalidad o mala respuesta a maniobras")+note("Sin fármacos para recolocar, ni collarín, ni dormir semisentado.")),
 page(6,N,T,kicker("EL RESTO")+big("TRATAMIENTO",120,R,True)+bloque("NEURITIS","Observación y aviso a ORL. Sintomático el menor tiempo posible (máximo 72 h). Moverse pronto.")+bloque("MÉNIÈRE (CON CRISIS PREVIAS)","Sintomático en la crisis, betahistina y ORL.")+bloque("SOSPECHA CENTRAL","Código ictus si procede o Neurología. RM; una precoz puede ser falsamente normal.",True)+bloque("FÁRMACOS","Alivian, no curan. Cinarizina/dimenhidrinato: máximo 72 h en la crisis aguda; no en glaucoma de ángulo cerrado ni retención urinaria; cuidado en el anciano. Sulpirida: lo menos posible.")),
-page(7,N,T,ficha_body("VÉRTIGO","Adulto",[
+page(7,N,T,compacta(ficha_body("VÉRTIGO","Adulto",[
  ("DISTINGUE","VPPB: &lt; 1 min al moverse. Neuritis: continuo, oído normal. Ménière: repetido, con hipoacusia y acúfenos"),
  ("ALARMA","Focalidad, no camina, cefalea o cervicalgia nueva, bajo nivel de consciencia",True),
  ("HINTS","Solo con nistagmo en reposo. Central: impulso normal, nistagmo cambiante o vertical, o skew",True),
- ("IMAGEN","TC normal no descarta. VPPB típico: sin imagen"),
- ("POSTERIOR","Dix-Hallpike: Epley o Semont"),
- ("HORIZONTAL","Giro en supino: Lempert o Gufoni"),
- ("NEURITIS","Observación, sintomático ≤ 72 h, ORL"),
- ("MÉNIÈRE","Sintomático, betahistina, ORL"),
+ ("IMAGEN","TC normal no descarta. VPPB típico: no hace falta"),
+ ("TRATA",'<span style="color:{R}">VPPB posterior:</span> Dix-Hallpike → Epley o Semont<br><span style="color:{R}">VPPB horizontal:</span> supino → Lempert o Gufoni<br><span style="color:{R}">Neuritis:</span> observación, sintomático ≤ 72 h, ORL<br><span style="color:{R}">Ménière:</span> sintomático, betahistina, ORL'.replace("{R}",R)),
  ("AVISA A ORL","Otalgia intensa, otorrea, parálisis facial, TCE")],
- "Pérez-Vázquez P, et al. Acta Otorrinolaringol Esp 2018; Manual de Urgencias H. U. Virgen del Rocío 2024; Álvarez L, et al. CUN 2018; Martín-Enguix D, et al. Semergen 2024; García E, et al. AMF 2019; Edlow JA, et al. Acad Emerg Med 2023",size=100,fs=26),ficha="13",cta="Guárdalo para tu próxima guardia"),
+ "Pérez-Vázquez P, et al. Acta Otorrinolaringol Esp 2018; Manual de Urgencias H. U. Virgen del Rocío 2024; Álvarez L, et al. CUN 2018; Martín-Enguix D, et al. Semergen 2024; García E, et al. AMF 2019; Edlow JA, et al. Acad Emerg Med 2023",size=104,fs=30)),ficha="13",cta="Guárdalo para tu próxima guardia"),
 ]
 render(P,sys.argv[1] if len(sys.argv)>1 else "out","vertigo")
