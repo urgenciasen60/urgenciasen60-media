@@ -41,7 +41,7 @@ Ritmo de publicación: lunes, miércoles y viernes (Europe/Madrid), en Instagram
 | 07 | PPE al VIH en Urgencias (Día Mundial del VIH) + reel + historia de Instagram | `borradores/vih-ppe/` | Publicada: mar 1/12 17:00 (historia IG) y 21:00 (carrusel); reel mié 2/12 12:00 | Aprobada por Eduardo el 28/11 |
 | Guía 02 | Soporte vital avanzado del adulto: guías ERC 2025 (11 diapositivas + reel de 46 s sin voz) | `guia-02-sva/` | **Programada** dom 20/12 21:00 (carrusel: Metricool, Instagram y TikTok; corregido el 5/12 por Eduardo: no se publica a mano. Metricool publicó la Guía 01 con 11 imágenes en Instagram el 29/11) y dom 27/12 12:00 (reel recordatorio) | Aprobada por Eduardo el 25/11; adaptada a la guía de publicaciones el 28/11 a petición de Eduardo (título como excepción) |
 | 13 | Vértigo agudo: periférico o central (HINTS) + reel | `borradores/vertigo/` | Pendiente de revisión (25/11) | Planning: vie 18/12 |
-| 14 | SCACEST: ¿ICP o fibrinólisis? | `borradores/scacest/` | Carrusel cerrado por Eduardo (5/12); reel nuevo pendiente de su OK, el del 25/11 no vale. Sin programar | Planning: lun 21/12 |
+| 14 | SCACEST: ¿ICP o fibrinólisis? | `borradores/scacest/` | Carrusel cerrado por Eduardo (5/12); reel nuevo montado, pendiente de su visto bueno. Sin programar | Planning: lun 21/12 |
 | 15 | Cetoacidosis diabética + reel | `borradores/cetoacidosis/` | Pendiente de revisión (25/11) | Planning: mié 23/12 |
 | 16 | Estado epiléptico y primera crisis + reel | `borradores/estado-epileptico/` | Pendiente de revisión (25/11) | Planning: lun 28/12 |
 | 17 | Pielonefritis e ITU febril (clasificación EAU 2025: localizada o sistémica) + reel | `borradores/pielonefritis/` | Pendiente de revisión (27/11) | Planning: mié 30/12 |
