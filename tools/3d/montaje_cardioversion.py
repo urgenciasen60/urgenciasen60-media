@@ -79,7 +79,7 @@ def traza(d, box, t, sync, win=3.6, gain=150, base=0.66, col=GRN):
                 d.polygon([(x-12, top), (x+12, top), (x, top+22)], fill=WH)
 
 # ---------------------------------------------------------------- aparato genérico
-SCR = (66, 478, 752, 1128); DY = 58
+SCR = (66, 478, 752, 978); DY = 58
 def knob(d, cx, cy, ang):
     labs = [("Apagado", -150), ("Monitor", -92), ("Desfib.\nmanual", -30), ("DEA", 40), ("Marcap.", 140)]
     a = math.radians(ang-90)
@@ -96,15 +96,15 @@ def boton(d, cx, cy, num, label, col, press=0.0, lit=False):
     if lit: d.ellipse([cx-r-9, cy-r-9, cx+r+9, cy+r+9], outline=(255, 170, 60), width=5)
     if press > 0: d.ellipse([cx-r, cy-r, cx+r, cy+r], fill=(0, 0, 0, int(110*press)))
     f = AN(58); wt = d.textlength(num, font=f); d.text((cx-wt/2, cy-42), num, font=f, fill=K if num == "2" else WH, stroke_width=3, stroke_fill=(245, 246, 248) if num == "2" else (20, 22, 26))
-    f = IN(25, "Black"); wt = d.textlength(label, font=f); d.text((cx-wt/2, cy+r+13), label, font=f, fill=K, stroke_width=3, stroke_fill=(245, 246, 248))
-def anillo(d, cx, cy, t, r=74):
+    f = IN(22, "Black"); wt = d.textlength(label, font=f); d.text((cx-wt/2, cy+r+11), label, font=f, fill=K, stroke_width=3, stroke_fill=(245, 246, 248))
+def anillo(d, cx, cy, t, r=74, grow=34):
     """señal de pulsación"""
     p = (t*1.6) % 1
     for k in (0, 0.5):
-        q = (p+k) % 1; rr = r+34*q
+        q = (p+k) % 1; rr = r+grow*q
         d.ellipse([cx-rr, cy-rr, cx+rr, cy+rr], outline=(255, 214, 10, int(255*(1-q))), width=8)
 BK = {"1": (906, 826), "2": (906, 978), "3": (906, 1130)}
-SOFT = [(66, 1148, 232, 1236), (240, 1148, 406, 1236), (414, 1148, 580, 1236), (588, 1148, 752, 1236)]
+SOFT = [(66, 1016, 232, 1074), (240, 1016, 406, 1074), (414, 1016, 580, 1074), (588, 1016, 752, 1074)]
 
 _body = None
 def body():
@@ -141,7 +141,7 @@ def _aparato(t, st):
     if st.get("energy"):
         d.text((x0+16, y0+104), "Energía:", font=IN(28, "Bold"), fill=GREY)
         d.text((x0+152, y0+96), f"{st['energy']} J", font=IN(38, "Black"), fill=Y)
-    traza(d, (x0, y0+150, x1, y1-84), t, st.get("sync_from") if st.get("sync") else None)
+    traza(d, (x0, y0+150, x1, y1-84), t, st.get("sync_from") if st.get("sync") else None, gain=96, base=0.74)
     # barra de estado
     d.rectangle([x0, y1-80, x1, y1], fill=(10, 14, 18))
     ch = st.get("charge")
@@ -157,7 +157,7 @@ def _aparato(t, st):
         press = st.get("soft_press", 0) if k == 0 else 0
         if press > 0.5: d.rounded_rectangle(b, 14, fill=(255, 214, 10))
         if lab:
-            f = IN(24, "Black"); wt = d.textlength(lab, font=f); d.text(((b[0]+b[2])/2-wt/2, b[1]+29), lab, font=f, fill=K)
+            f = IN(24, "Black"); wt = d.textlength(lab, font=f); d.text(((b[0]+b[2])/2-wt/2, b[1]+16), lab, font=f, fill=K)
     knob(d, 884, 596, st.get("ang", 35))
     boton(d, *BK["1"], "1", "Selec. energ.", (70, 78, 90), st.get("press1", 0))
     boton(d, *BK["2"], "2", "Carga", (190, 140, 0), st.get("press2", 0))
@@ -315,13 +315,13 @@ def frame(t):
             key(d, "4 · SINCRONIZA")
             if 28.6 < t < 30.2: anillo(d, 884, 596+DY, t, 80)
             if 30.2 <= t < 31.6: marco(d, t)
-            if t > 33.0: label(d, (330, 706+DY), (110, 1060), "Marca en cada R", col=Y)
+            if t > 33.0: label(d, (330, 690+DY), (110, 880), "Marca en cada R", col=Y)
         else:
             key(d, "5 · CARGA")
             if 37.4 < t < 41.2:
                 n = min(3, int((t-37.4)/0.55)+1); energias(d, n)
-                anillo(d, BK["1"][0], BK["1"][1]+DY, t, 62)
-            if 41.4 < t < 42.1: anillo(d, BK["2"][0], BK["2"][1]+DY, t, 62)
+                anillo(d, BK["1"][0], BK["1"][1]+DY, t, 56, 0)
+            if 41.4 < t < 42.1: anillo(d, BK["2"][0], BK["2"][1]+DY, t, 56, 0)
             if t >= 37.0 and t < 41.4: pass
     elif t < 49.0:                                                # seguridad
         k = 1.0+0.05*(t-44)/5
@@ -348,9 +348,9 @@ def frame(t):
         im.alpha_composite(dev); d = ImageDraw.Draw(im, "RGBA")
         key(d, "7 · DESCARGA" if t < 54.0 else "8 · REEVALÚA")
         if 49.8 < t < SHOCK:
-            anillo(d, BK["3"][0], BK["3"][1]+DY, t, 62)
+            anillo(d, BK["3"][0], BK["3"][1]+DY, t, 56, 0)
         if 54.6 < t:
-            label(d, (420, 515+DY), (150, 820), "Depende de la configuración", col=Y, size=36)
+            label(d, (420, 515+DY), (150, 780), "Depende de la configuración", col=Y, size=36)
         fl = t-SHOCK
         if 0 <= fl < 0.35:
             im.alpha_composite(Image.new("RGBA", (W, H), (255, 255, 255, int(230*(1-fl/0.35)))))

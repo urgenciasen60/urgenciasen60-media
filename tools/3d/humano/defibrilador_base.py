@@ -86,9 +86,9 @@ M_GRL = mat("rejilla", (110, 116, 124), 0.8)
 YB = 0.0
 rrect("goma", 34, 440, 1046, 1292, 44, YB+0.2, 0.4, M_RUB, 0.05, 4)                 # carcasa con parachoques de goma
 rrect("cuerpo", 44, 450, 1036, 1282, 36, YB-0.2, 0.46, M_PLA, 0.035, 3)         # plástico frontal
-rrect("bisel_o", 48, 460, 770, 1256, 22, YB-0.66, 0.1, M_PAN, 0.02, 3)          # marco de la pantalla
-rrect("bisel", 54, 466, 764, 1250, 16, YB-0.72, 0.06, M_BEZ, 0.015, 3)          # hueco negro
-rrect("cristal", 62, 474, 756, 1132, 8, YB-0.80, 0.02, M_GLS, 0.008, 2)         # cristal de la pantalla
+rrect("bisel_o", 48, 460, 770, 1004, 22, YB-0.66, 0.1, M_PAN, 0.02, 3)          # marco de la pantalla
+rrect("bisel", 54, 466, 764, 998, 16, YB-0.72, 0.06, M_BEZ, 0.015, 3)          # hueco negro
+rrect("cristal", 62, 474, 756, 982, 8, YB-0.80, 0.02, M_GLS, 0.008, 2)         # cristal de la pantalla
 rrect("panel", 782, 470, 1030, 1262, 22, YB-0.66, 0.1, M_PAN, 0.02, 3)          # panel de mandos
 # mando de modo
 disc("anillo_m", 884, 596, 80, YB-0.76, 0.05, M_RNG, bevel=0.01)
@@ -108,19 +108,31 @@ for (cx, cy), m in (((906, 826), M_B1), ((906, 978), M_B2), ((906, 1130), M_B3))
     disc("b%d" % cy, cx, cy, 52, YB-0.79, 0.16, m, bevel=0.04, seg=4)
 # teclas programables bajo la pantalla
 for x0 in (66, 240, 414, 588):
-    rrect("sf%d" % x0, x0, 1148, x0+166, 1236, 14, YB-0.74, 0.07, M_SFT, 0.02, 3)
+    rrect("sf%d" % x0, x0, 1016, x0+166, 1074, 14, YB-0.74, 0.07, M_SFT, 0.02, 3)
 # asa superior y portapalas
 rrect("pp_i", 96, 424, 330, 462, 10, YB+0.05, 0.4, M_ASA, 0.03, 3)
 rrect("pp_d", 750, 424, 984, 462, 10, YB+0.05, 0.4, M_ASA, 0.03, 3)
-rrect("asa_s", 250, 366, 830, 410, 20, YB+0.0, 0.5, M_ASA, 0.05, 4)
-rrect("asa_i", 250, 366, 322, 458, 20, YB+0.0, 0.5, M_ASA, 0.05, 4)
-rrect("asa_d", 758, 366, 830, 458, 20, YB+0.0, 0.5, M_ASA, 0.05, 4)
+rrect("asa_s", 250, 380, 830, 410, 20, YB+0.0, 0.5, M_ASA, 0.05, 4)
+rrect("asa_i", 250, 380, 322, 458, 20, YB+0.0, 0.5, M_ASA, 0.05, 4)
+rrect("asa_d", 758, 380, 830, 458, 20, YB+0.0, 0.5, M_ASA, 0.05, 4)
 # lámpara de alarma, indicadores y altavoz
 rrect("lampara", 330, 456, 490, 466, 5, YB-0.64, 0.05, M_LAM, 0.01, 2)
 for cx in (808, 832, 856):
     dot("led%d" % cx, cx, 488, 5, YB-0.79, M_LED)
 for i in range(14):
-    dot("alt%d" % i, 300+i*14, 1270, 3.4, YB-0.68, M_GRL)
+    dot("alt%d" % i, 360+i*14, 1244, 3.4, YB-0.68, M_GRL)
+# impresora, botones de navegación y mando inferior
+M_PRC = mat("impresora", (206, 210, 215), 0.4, spec=0.5, coat=0.2)
+M_RAN = mat("ranura", (40, 44, 50), 0.5)
+M_NAV = mat("nav", (96, 104, 114), 0.35, spec=0.6, coat=0.3)
+rrect("imp", 62, 1094, 330, 1256, 14, YB-0.66, 0.08, M_PRC, 0.02, 3)
+rrect("imp_r", 84, 1116, 308, 1136, 6, YB-0.76, 0.03, M_RAN, 0.01, 2)
+rrect("imp_t", 100, 1150, 292, 1240, 8, YB-0.72, 0.03, M_PLA, 0.01, 2)
+for cx in (380, 450, 520):
+    for cy in (1124, 1188):
+        disc("nv%d_%d" % (cx, cy), cx, cy, 24, YB-0.76, 0.05, M_SMB, bevel=0.015)
+disc("nav_a", 650, 1170, 62, YB-0.72, 0.04, M_RNG, bevel=0.01)
+disc("nav_m", 650, 1170, 50, YB-0.76, 0.2, M_NAV, bevel=0.03, seg=4)
 
 # fondo con sombra proyectada
 bpy.ops.mesh.primitive_plane_add(size=40, location=(0, 0.6, 0), rotation=(math.pi/2, 0, 0))
