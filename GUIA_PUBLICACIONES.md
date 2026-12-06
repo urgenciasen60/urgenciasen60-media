@@ -24,7 +24,7 @@ En noviembre, el 78 % de quien abre un reel se fue antes de los 3 s.
   1. **Caso de guardia con una decisión de destino**: «Son las 4 de la mañana… ¿alta?». Incluye el dato que engaña: troponina normal, ECG trampa.
   2. **Lo que ya no se hace / lo que nunca se hace**, con la guía que lo cambió: «Corticoide a todos al alta. Ya no».
   3. **Atajo numerado**: «Solo 2 de los 4 se desfibrilan», «3 preguntas antes de…».
-- El tono sigue siendo para aprender: el gancho puede ir contra lo aprendido, pero el texto no señala a nadie («error» no se usa como etiqueta).
+- El tono sigue siendo para aprender: el gancho puede ir contra lo aprendido, pero el texto no señala a nadie. «Error» puede usarse de forma puntual en un gancho cuando sume (Eduardo, 6/12/2026), nunca como recurso fijo en todos los vídeos o carruseles.
 - **Prueba (1/12/2026):** en los reels nuevos se alternan la fórmula 1 y la fórmula 2, hasta 5 reels por variante. Se mide el salto en 3 s y el tiempo medio. Objetivo: más del 35 % pasa de 3 s (hoy ~21 %).
 
 ## 3. Temas
