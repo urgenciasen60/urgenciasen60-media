@@ -2,7 +2,7 @@
 import bpy, json, math, numpy as np
 from mathutils import Vector, Quaternion, Matrix
 import humano
-def build_hand(mat):
+def build_hand(mat, gap=0.004, curl=1.0):
     V,F=humano.load_obj(); sk=json.load(open(humano.D+"rigs/default.mhskel")); J={k:Vector(V[v].mean(0)) for k,v in sk["joints"].items()}
     jb=lambda b,e: J[sk["bones"][b][e]]
     wr=jb("wrist.R","head"); mid=jb("finger3-1.R","tail")-jb("finger3-1.R","head")
@@ -15,7 +15,7 @@ def build_hand(mat):
             pose[b]=(tuple(d.cross(n)*sign),a)
     import os; S=float(os.environ.get("FLEXSIGN","1"))
     flex(2,(30,45,25),S)                      # índice
-    for f in (3,4,5): flex(f,(55,75,45),S)    # medio, anular y meñique recogidos
+    for f in (3,4,5): flex(f,tuple(a*curl for a in (55,75,45)),S)    # medio, anular y meñique recogidos
     pose["finger1-1.R"]=(tuple((across.cross(n)).normalized()),0)
     flex(1,(25,30,20),S*-1 if os.environ.get("THUMBNEG") else S)
     ob,Jp=humano.build(pose,name="mano_tmp")
@@ -26,7 +26,7 @@ def build_hand(mat):
     t2=[ob.matrix_world@v.co for v in me.vertices if any(ge.group==g1.index and ge.weight>0.5 for ge in v.groups)]
     tb=sum(t2,Vector())/len(t2)
     bpy.data.objects.remove(ob)
-    tgt=tip+(n*0.004)
+    tgt=tip+(n*gap)
     pose["finger1-1.R"]=("dir",tuple(((tb+tgt)/2-jb("finger1-1.R","head")).normalized()))
     pose["finger1-2.R"]=("dir",tuple((tgt-tb).normalized()))
     pose["finger1-3.R"]=("dir",tuple((tgt-tb).normalized()))

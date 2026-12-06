@@ -227,6 +227,7 @@ def _pelo(ob, REST, eyeL, eyeR, dom):
         g = _vgroup(ob, "ceja_"+side, w)
         brows.append(_hair_system(ob, "ceja_"+side, g, 520, 0.0075, 5, BM, align=(0.0085*sx, 0, 0.0035), normal=0.30, rnd=0.15, radius=0.000032, clump=0.3))
     return {"hair_scalp": scalp, "hair_brows": brows}
+PANT_WAIST = None   # z de reposo de la cintura del pantalón (None = solo huesos de pelvis y piernas)
 def _ropa(ob, dom, REST_, NB, camiseta=True):
     me = ob.data; ob.data.update()
     TOP = ("spine01", "spine02", "spine03", "spine04", "spine05", "clavicle.L", "clavicle.R", "shoulder01.L", "shoulder01.R",
@@ -256,7 +257,9 @@ def _ropa(ob, dom, REST_, NB, camiseta=True):
         x, y, z = REST_[i]; front = max(0.0, -(y-nb[1])/0.07); lat = max(0.0, 1-(x/0.085)**2)
         return z < nb[2]-0.004-0.040*min(1, front)*lat
     top = shell("camiseta", TOP+("neck01",), 0.006, (0.05, 0.08, 0.13), keep=neck_ok) if camiseta else None
-    bot = shell("pantalon", BOT, 0.007, (0.035, 0.035, 0.04))
+    ARMS = ("upperarm", "lowerarm", "wrist", "finger", "metacarpal", "hand")
+    waist = (lambda p: all(REST_[i][2] < PANT_WAIST+0.03*max(0.0, min(1.0, (REST_[i][1]+0.02)/0.07)) and not dom[i].startswith(ARMS) for i in p.vertices)) if PANT_WAIST is not None else None   # más alto por detrás
+    bot = shell("pantalon", BOT, 0.007, (0.035, 0.035, 0.04), extra=waist)
     # calzado: piel oscura sobre los pies
     shoe = mat("calzado", (0.02, 0.018, 0.016), 0.35); ob.data.materials.append(shoe); k = len(ob.data.materials)-1
     for p in me.polygons:
