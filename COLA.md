@@ -72,6 +72,11 @@ Próximo número libre: Ficha 19 (según `PLANNING.md`; borradores; al publicars
 - Cubierto hasta el **mié 9/12** (MIR 06); después, solo la Guía 02 (dom 20/12) y su reel (dom 27/12). **Desde el jue 10/12 hasta el 19/12 no hay nada programado de esta cola** y Eduardo viaja del 9 al 13/12.
 - Con 15 piezas pendientes de revisión (16 con esta), esta semana se produce solo una: Ficha 18 (TEP), siguiente de la Fase A. Primera pieza con el CTA único (variante A) en imagen y pie.
 
+## Encargo de Eduardo para la ejecución del vie 11/12/2026 (pedido el 6/12)
+- **Primero:** la ficha nueva de crisis convulsiva «normal» (primera crisis, diagnóstico diferencial y qué hacer en Urgencias), según la fila de la Ficha 16. Sin la parte de estado epiléptico.
+- **Además, al menos otras 4 piezas nuevas** (5 en total como mínimo). Eduardo prefiere llevar mucho adelanto: desde ahora cada ejecución semanal produce al menos 5 piezas, aunque haya muchas pendientes de revisión.
+- Huecos del calendario sin pieza hecha (`claude/planning-diario-diciembre`): MIR 09, 10 y 11, Ficha 19 HDA y Paper 01. Siguientes de la Fase A tras el TEP: HDA, gasometría en 5 pasos, agitación psicomotriz y neumonía (la crisis hipertensiva ya la cubre la Ficha 08).
+
 **Planning vigente:** `PLANNING.md` (versión 5, 25/11/2026), copia en el proyecto (`planning-publicaciones`). Manda sobre cualquier plan anterior de este archivo.
 
 ## Reels
