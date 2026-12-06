@@ -97,9 +97,7 @@ def ficha_cta(d, im):
 # eco: panel de 900 × 750 en y = 590 (recorte 480 × 400 del clip, ×1,875)
 EX, EY, ES = 90, 590, 1.875
 def eco_lbl(d, im):
-    label(EX+250*ES, EY+235*ES, 130, 1170, "Pulmón")(d, im)
-    label(EX+330*ES, EY+95*ES, 640, 640-60, "Líquido (anecoico)")(d, im)
-    c = "Eco: F. Ackermann · CC BY-SA 3.0 · Wikimedia Commons (recortado y rotulado)"; f2 = IN(22, "Bold")
+    c = "Eco: F. Ackermann · CC BY-SA 3.0 · Wikimedia Commons (recortado)"; f2 = IN(22, "Bold")
     d.text((EX+900-d.textlength(c, font=f2)-10, EY+750-34), c, font=f2, fill=(200, 200, 200))
 # ---------------- guion: subtítulos (inicio, fin, texto)
 SUBS = [(0.2, 3.0, "Derrame pleural: con eco y por encima de la costilla."),
@@ -109,12 +107,12 @@ SUBS = [(0.2, 3.0, "Derrame pleural: con eco y por encima de la costilla."),
         (13.0, 15.8, "Lateral o posterolateral. Nunca junto a la columna."),
         (15.8, 18.5, "Justo por encima del borde superior de la costilla de abajo."),
         (18.5, 21.5, "Vena, arteria y nervio van por debajo de cada costilla."),
-        (21.5, 24.5, "Por encima de la costilla de abajo, la aguja no los toca."),
-        (24.5, 26.0, "Antiséptico, campo y guantes estériles."),
-        (26.0, 28.5, "Lidocaína al 1 %: piel, borde de la costilla y pleura."),
+        (21.5, 25.0, "Por encima de la costilla de abajo, la aguja no los toca."),
+        (25.0, 26.0, "Antiséptico, campo y guantes estériles."),
+        (26.0, 28.5, "Mepivacaína o lidocaína: piel, borde de la costilla y pleura."),
         (28.5, 32.0, "Perpendicular a la piel, aspirando mientras avanzas."),
         (32.0, 35.0, "Si sale líquido, estás en la pleura."),
-        (38.5, 41.5, "Para evacuar más de 60 ml: catéter con llave de tres pasos."),
+        (38.5, 41.5, "Más de 60 ml: set de toracocentesis o catéter con llave de tres pasos."),
         (41.5, 44.0, "Despacio, con jeringa o por gravedad. Nunca con vacío."),
         (44.0, 48.0, "Para si aparece tos persistente, opresión, dolor o más disnea."),
         (51.0, 53.5, "Radiografía de control solo si hay síntomas, complicaciones o varios intentos.")]
@@ -125,10 +123,10 @@ OVL += [(png("k_hook", key("¿DÓNDE PINCHAS?")), 0, 3.0),
         (png("eco_lbl", eco_lbl), 9.5, 13.0),
         (png("k_2", key("2 · DÓNDE")), 13.0, 18.5), (png("p_2a", pill("Lateral o posterolateral")), 13.0, 15.8),
         (png("p_2b", pill("Encima de la costilla de abajo")), 15.8, 18.5),
-        (png("pv_lbl", label(488, 985, 110, 1180, "Paravertebral: no", col=(255, 90, 90))), 13.6, 15.8),
+        (png("pv_lbl", label(485, 984, 110, 1180, "Paravertebral: no", col=(255, 90, 90))), 14.3, 15.8),
         (png("aqui", label(734, 1076, 800, 1200, "Aquí")), 16.2, 18.5),
-        (png("k_por", key("¿POR QUÉ?")), 18.5, 24.5), (png("p_por", pill("El paquete va bajo la costilla")), 18.5, 24.5),
-        (png("k_3", key("3 · ANESTESIA")), 24.5, 28.5),
+        (png("k_por", key("¿POR QUÉ?")), 18.5, 25.0), (png("p_por", pill("El paquete va bajo la costilla")), 18.5, 25.0),
+        (png("k_3", key("3 · ANESTESIA")), 25.0, 28.5),
         (png("k_4", key("4 · PUNCIÓN")), 28.5, 38.5), (png("p_4", pill("Diagnóstica: aguja 21 G, ~50 ml")), 28.5, 35.0),
         (png("tubos", tubos), 35.0, 38.5),
         (png("k_ev", key("EVACUADORA")), 38.5, 44.0), (png("p_ev", pill("Catéter si más de 60 ml")), 38.5, 41.5),
@@ -141,11 +139,11 @@ OVL += [(png("edema", edema), 48.0, 51.0), (png("k_rx", key("CONTROL")), 51.0, 5
 # rótulos del corte (posiciones medidas sobre el fotograma del corte; se fijan con CORTE_LBL si cambian)
 CL = eval(os.environ.get("CORTE_LBL", "None") or "None")
 if CL:
-    OVL += [(png(f"cl{k}", label(*c)), 19.0+0.4*k, 24.5) for k, c in enumerate(CL)]
+    OVL += [(png(f"cl{k}", label(*c)), 22.7, 25.0) for k, c in enumerate(CL)]   # cuando la aguja ya está quieta (el corte acaba en 22,5 s)
 # ---------------- planos: (tipo, origen, inicio, fin, extra)
 SEG = [("hook", None, 0.0, 3.0, 0), ("anim", f"{E}/f_orbit/%03d.jpg", 3.0, 6.5, 15), ("anim", f"{E}/f_eco/%03d.jpg", 6.5, 9.5, 15),
-       ("eco", ECO, 9.5, 13.0, 0), ("anim", f"{E}/f_rayos/%03d.jpg", 13.0, 15.8, 15), ("still0", f"{E}/s_rayos_cerca.jpg", 15.8, 18.5, 0),
-       ("anim", f"{E}/f_corte/%03d.jpg", 18.5, 24.5, 12), ("still", f"{E}/s_marca.jpg", 24.5, 26.0, 0),
+       ("eco", ECO, 9.5, 13.0, 0), ("anim18", f"{E}/f_rayos/%03d.jpg", 13.0, 15.8, 15), ("still0", f"{E}/s_rayos_cerca.jpg", 15.8, 18.5, 0),
+       ("anim", f"{E}/f_corte/%03d.jpg", 18.5, 25.0, 12), ("still", f"{E}/s_marca.jpg", 25.0, 26.0, 0),
        ("anim", f"{E}/f_anestesia/%03d.jpg", 26.0, 28.5, 15), ("anim", f"{E}/f_puncion/%03d.jpg", 28.5, 35.0, 15),
        ("blur", f"{E}/f_puncion/067.jpg", 35.0, 38.5, 0), ("still", f"{E}/s_cateter.jpg", 38.5, 44.0, 0),
        ("still", f"{E}/s_lateral.jpg", 44.0, 51.0, 0), ("still", f"{E}/s_general.jpg", 51.0, 53.5, 0),
@@ -158,8 +156,8 @@ for i, (kind, src, a, b, x) in enumerate(SEG):
     if kind == "still":
         vf = f"scale=2160:3840,zoompan=z='1+0.07*on/{n}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s=1080x1920:fps=30"
         ff(["-loop", "1", "-i", src, "-vf", vf, "-frames:v", str(n)]+ENC+[out])
-    elif kind == "anim":
-        vf = f"fps={x},scale=1080:1920:flags=lanczos,minterpolate=fps=30:mi_mode=mci:mc_mode=aobmc:me_mode=bidir:vsbmc=1,tpad=stop_mode=clone:stop_duration={d}"
+    elif kind in ("anim", "anim18"):         # anim18: solo los 18 primeros fotogramas y se congela (rótulo sobre imagen quieta)
+        vf = ("trim=end_frame=18," if kind == "anim18" else "")+f"fps={x},scale=1080:1920:flags=lanczos,minterpolate=fps=30:mi_mode=mci:mc_mode=aobmc:me_mode=bidir:vsbmc=1,tpad=stop_mode=clone:stop_duration={d}"
         ff(["-framerate", str(x), "-i", src, "-vf", vf, "-frames:v", str(n)]+ENC+[out])
     elif kind == "hook":                     # espalda real → rayos X (fundido), con acercamiento
         vf = (f"[0:v]scale=2160:3840,zoompan=z='1+0.05*on/{n}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s=1080x1920:fps=30[a];"

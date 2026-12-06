@@ -11,3 +11,8 @@ Referencia de estilo (solo inspiración, no copiar): YouTube FiBsn5GWhRI, «¿C�
 - Render: 540 × 960, 16 muestras, 15 fps con interpolación a 30; planos fijos a 1080 × 1920. Unas 3 h en 2 núcleos.
 - Portada del carrusel: se mantiene negra (T01 y T02 salieron así); dorso de la ficha con CTA «Guárdalo para tu próxima guardia».
 - Reel: sin rehacer (regla: primero el OK a ficha y vídeo).
+
+## v2.1 (6/12, mañana), pedido por Eduardo
+- Fuera los rótulos de la eco (Líquido/Pulmón); queda solo el crédito.
+- Rótulos sincronizados: el de la zona paravertebral aparece con la imagen de rayos X ya quieta (los 18 primeros fotogramas y se congela); los del corte salen a 22,7 s, con la aguja ya parada, y se quedan 2,3 s.
+- Anestesia: «Mepivacaína o lidocaína» (en su hospital se usa más la mepivacaína). Evacuadora: set de toracocentesis (viene todo preparado) o catéter con llave de tres pasos. Mismo cambio en las diapositivas 4, 5 y 7.
