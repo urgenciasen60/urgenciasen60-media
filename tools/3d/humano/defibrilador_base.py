@@ -65,22 +65,23 @@ def dot(name, cx, cy, rpx, y, m):
     for p in ob.data.polygons: p.use_smooth = True
     return ob
 
-M_RUB = mat("goma", (22, 24, 27), 0.85, spec=0.25)
-M_PLA = mat("plastico", (58, 63, 70), 0.42, spec=0.5, coat=0.15)
-M_PAN = mat("panel", (74, 80, 88), 0.38, spec=0.55, coat=0.2)
-M_BEZ = mat("bisel", (10, 12, 14), 0.25, spec=0.7, coat=0.6)
-M_GLS = mat("pantalla", (3, 5, 7), 0.08, spec=0.9, coat=1.0)
-M_KNB = mat("mando", (36, 39, 44), 0.35, metal=0.2, spec=0.6)
-M_KTP = mat("mando_tapa", (118, 124, 132), 0.28, metal=0.85, spec=0.7)
-M_SFT = mat("teclas", (44, 48, 54), 0.55, spec=0.35)
-M_B1 = mat("b1", (92, 101, 114), 0.3, spec=0.6, coat=0.3)
-M_B2 = mat("b2", (205, 150, 0), 0.3, spec=0.6, coat=0.3)
-M_B3 = mat("b3", (214, 62, 22), 0.3, spec=0.6, coat=0.3)
-M_RNG = mat("anillo", (14, 15, 17), 0.6)
-M_SMB = mat("pequenos", (40, 44, 50), 0.4)
+M_RUB = mat("goma", (176, 181, 187), 0.7, spec=0.3)
+M_PLA = mat("plastico", (226, 229, 232), 0.38, spec=0.5, coat=0.2)
+M_PAN = mat("panel", (240, 241, 243), 0.35, spec=0.55, coat=0.25)
+M_BEZ = mat("bisel", (28, 31, 36), 0.25, spec=0.7, coat=0.6)
+M_GLS = mat("pantalla", (3, 5, 7), 0.35, spec=0.3, coat=0.2)
+M_KNB = mat("mando", (236, 238, 241), 0.3, spec=0.6, coat=0.3)
+M_KTP = mat("mando_tapa", (250, 250, 252), 0.25, spec=0.7, coat=0.4)
+M_SFT = mat("teclas", (86, 140, 205), 0.4, spec=0.45, coat=0.2)
+M_B1 = mat("b1", (80, 140, 210), 0.3, spec=0.6, coat=0.3)
+M_B2 = mat("b2", (245, 196, 0), 0.3, spec=0.6, coat=0.3)
+M_B3 = mat("b3", (240, 110, 20), 0.3, spec=0.6, coat=0.3)
+M_RNG = mat("anillo", (96, 102, 110), 0.5)
+M_SMB = mat("pequenos", (150, 190, 230), 0.4)
+M_ASA = mat("asa", (84, 89, 96), 0.45, spec=0.4, coat=0.1)
 M_LED = mat("led", (60, 255, 120), 0.3, emit=((60, 255, 120), 6.0))
 M_LAM = mat("lampara", (70, 8, 8), 0.2, emit=((255, 40, 30), 0.35))
-M_GRL = mat("rejilla", (8, 9, 10), 0.8)
+M_GRL = mat("rejilla", (110, 116, 124), 0.8)
 
 YB = 0.0
 rrect("goma", 34, 440, 1046, 1292, 44, YB+0.2, 0.4, M_RUB, 0.05, 4)                 # carcasa con parachoques de goma
@@ -108,6 +109,12 @@ for (cx, cy), m in (((906, 826), M_B1), ((906, 978), M_B2), ((906, 1130), M_B3))
 # teclas programables bajo la pantalla
 for x0 in (66, 240, 414, 588):
     rrect("sf%d" % x0, x0, 1148, x0+166, 1236, 14, YB-0.74, 0.07, M_SFT, 0.02, 3)
+# asa superior y portapalas
+rrect("pp_i", 96, 424, 330, 462, 10, YB+0.05, 0.4, M_ASA, 0.03, 3)
+rrect("pp_d", 750, 424, 984, 462, 10, YB+0.05, 0.4, M_ASA, 0.03, 3)
+rrect("asa_s", 250, 366, 830, 410, 20, YB+0.0, 0.5, M_ASA, 0.05, 4)
+rrect("asa_i", 250, 366, 322, 458, 20, YB+0.0, 0.5, M_ASA, 0.05, 4)
+rrect("asa_d", 758, 366, 830, 458, 20, YB+0.0, 0.5, M_ASA, 0.05, 4)
 # lámpara de alarma, indicadores y altavoz
 rrect("lampara", 330, 456, 490, 466, 5, YB-0.64, 0.05, M_LAM, 0.01, 2)
 for cx in (808, 832, 856):
@@ -119,13 +126,13 @@ for i in range(14):
 bpy.ops.mesh.primitive_plane_add(size=40, location=(0, 0.6, 0), rotation=(math.pi/2, 0, 0))
 pl = bpy.context.object; pl.is_shadow_catcher = True
 bpy.ops.object.light_add(type="AREA", location=(-4.5, -7, 6.5)); l1 = bpy.context.object
-l1.data.energy = 520; l1.data.size = 7; l1.rotation_euler = (math.radians(50), 0, math.radians(-30))
+l1.data.energy = 700; l1.data.size = 7; l1.rotation_euler = (math.radians(50), 0, math.radians(-30))
 bpy.ops.object.light_add(type="AREA", location=(5, -6, -1)); l2 = bpy.context.object
-l2.data.energy = 130; l2.data.size = 9; l2.rotation_euler = (math.radians(95), 0, math.radians(35))
+l2.data.energy = 260; l2.data.size = 9; l2.rotation_euler = (math.radians(95), 0, math.radians(35))
 bpy.ops.object.light_add(type="AREA", location=(0, -5, 9)); l3 = bpy.context.object
-l3.data.energy = 110; l3.data.size = 10; l3.rotation_euler = (math.radians(20), 0, 0)
+l3.data.energy = 300; l3.data.size = 10; l3.rotation_euler = (math.radians(20), 0, 0)
 w = bpy.data.worlds.new("w"); w.use_nodes = True; w.node_tree.nodes["Background"].inputs["Color"].default_value = (0.05, 0.055, 0.06, 1)
-w.node_tree.nodes["Background"].inputs["Strength"].default_value = 0.3; sc.world = w
+w.node_tree.nodes["Background"].inputs["Strength"].default_value = 1.2; sc.world = w
 bpy.ops.object.camera_add(location=(0, -14, 0), rotation=(math.pi/2, 0, 0)); cam = bpy.context.object
 cam.data.type = "ORTHO"; cam.data.ortho_scale = 10.8; cam.data.sensor_fit = "HORIZONTAL"; sc.camera = cam
 bpy.ops.render.render(write_still=True)

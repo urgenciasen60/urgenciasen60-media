@@ -83,20 +83,20 @@ SCR = (66, 478, 752, 1128); DY = 58
 def knob(d, cx, cy, ang):
     labs = [("Apagado", -150), ("Monitor", -92), ("Desfib.\nmanual", -30), ("DEA", 40), ("Marcap.", 140)]
     a = math.radians(ang-90)
-    d.line([(cx, cy), (cx+44*math.cos(a), cy+44*math.sin(a))], fill=Y, width=12)
+    d.line([(cx, cy), (cx+44*math.cos(a), cy+44*math.sin(a))], fill=(200, 30, 30), width=12)
     d.ellipse([cx-9, cy-9, cx+9, cy+9], fill=K)
     pos = {"Apagado": (cx-122, cy-30), "Monitor": (cx-92, cy-112), "Desfib.\nmanual": (cx+36, cy-134), "DEA": (cx+82, cy+8), "Marcap.": (cx+30, cy+82)}
     for name, an in labs:
         sel = name.startswith("Desfib") and abs(ang-35) < 8
         for k, ln in enumerate(name.split("\n")):
             x, y = pos[name]; f = IN(21, "Black" if sel else "Bold")
-            d.text((x, y+k*23), ln, font=f, fill=Y if sel else WH, stroke_width=3, stroke_fill=(20, 22, 26))
+            d.text((x, y+k*23), ln, font=f, fill=(200, 30, 30) if sel else K, stroke_width=3, stroke_fill=(245, 246, 248))
 def boton(d, cx, cy, num, label, col, press=0.0, lit=False):
     r = 52
     if lit: d.ellipse([cx-r-9, cy-r-9, cx+r+9, cy+r+9], outline=(255, 170, 60), width=5)
     if press > 0: d.ellipse([cx-r, cy-r, cx+r, cy+r], fill=(0, 0, 0, int(110*press)))
-    f = AN(58); wt = d.textlength(num, font=f); d.text((cx-wt/2, cy-42), num, font=f, fill=WH, stroke_width=3, stroke_fill=(20, 22, 26))
-    f = IN(25, "Black"); wt = d.textlength(label, font=f); d.text((cx-wt/2, cy+r+13), label, font=f, fill=WH, stroke_width=3, stroke_fill=(20, 22, 26))
+    f = AN(58); wt = d.textlength(num, font=f); d.text((cx-wt/2, cy-42), num, font=f, fill=K if num == "2" else WH, stroke_width=3, stroke_fill=(245, 246, 248) if num == "2" else (20, 22, 26))
+    f = IN(25, "Black"); wt = d.textlength(label, font=f); d.text((cx-wt/2, cy+r+13), label, font=f, fill=K, stroke_width=3, stroke_fill=(245, 246, 248))
 def anillo(d, cx, cy, t, r=74):
     """señal de pulsación"""
     p = (t*1.6) % 1
@@ -157,7 +157,7 @@ def _aparato(t, st):
         press = st.get("soft_press", 0) if k == 0 else 0
         if press > 0.5: d.rounded_rectangle(b, 14, fill=(255, 214, 10))
         if lab:
-            f = IN(24, "Black"); wt = d.textlength(lab, font=f); d.text(((b[0]+b[2])/2-wt/2, b[1]+29), lab, font=f, fill=K if press > 0.5 else WH)
+            f = IN(24, "Black"); wt = d.textlength(lab, font=f); d.text(((b[0]+b[2])/2-wt/2, b[1]+29), lab, font=f, fill=K)
     knob(d, 884, 596, st.get("ang", 35))
     boton(d, *BK["1"], "1", "Selec. energ.", (70, 78, 90), st.get("press1", 0))
     boton(d, *BK["2"], "2", "Carga", (190, 140, 0), st.get("press2", 0))
