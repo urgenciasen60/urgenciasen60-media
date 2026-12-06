@@ -22,6 +22,12 @@ L={
  (R,[f'<div style="{A};font-size:420px;line-height:.9;color:{Y}">4</div>'+big("CAUTERIZA",230),txt("Nitrato de plata solo en el punto. Nunca los dos lados del tabique",62)],[(1,1.6),(2,2.8)]),
  (Y,[f'<div style="{A};font-size:420px;line-height:.9;color:{R}">5</div>'+big("TAPONA",260),txt("Si persiste o no ves el punto. Reabsorbible si toma antitrombóticos",62)],[(1,1.6),(2,2.8)]),
  fin("tecnica-epistaxis","tecnica-epistaxis","TÉCNICA 02")]),
+"cardio":("CARDIOVERSIÓN","urgenciasen60-tecnica-cardioversion-reel.mp4",[   # 6/12: gancho sin cifras, remite al vídeo y al carrusel
+ (K,[kicker("TÉCNICA 05")+sp(20)+big("CARDIOVERSIÓN",150,Y),big("¿HAS ACTIVADO<br>LA SINCRONÍA?",150)],[(2,3.2)]),
+ (Y,[kicker("ANTES DEL CHOQUE")+sp(30)+big("ACTIVA<br>SINCRONÍA",215,R),txt("Comprueba que hay una marca sobre cada onda R",62)],[(1,1.6),(2,3.0)]),
+ (W,[kicker("SEGURIDAD",G)+sp(30)+big("OXÍGENO<br>FUERA",230,R),txt("Y que nadie toque al paciente ni la camilla",62)],[(1,1.8),(2,3.0)]),
+ (R,[kicker("SI HAY QUE REPETIR")+sp(30)+big("¿SIGUE<br>SINCR?",230),txt("Compruébalo antes del siguiente choque",62,Y)],[(1,1.6),(2,3.0)]),
+ (K,[big("TÉCNICA 05",130,Y),f'<img src="file://{os.path.join(ROOT,"borradores","tecnica-cardioversion","urgenciasen60-tecnica-cardioversion-1.jpg")}" style="width:560px;display:block;box-shadow:0 24px 70px rgba(0,0,0,.6)">',txt("Vídeo y carrusel en el perfil",50)],[(3,6.0)])]),
 "pl":("PUNCIÓN LUMBAR","urgenciasen60-tecnica-puncion-lumbar-reel.mp4",[   # rehecho 25/11: solo técnica, gancho al vídeo y al carrusel
  (K,[kicker("TÉCNICA 01")+sp(20)+big("PUNCIÓN LUMBAR",215,Y),big("PASO A<br>PASO",190)],[(2,3.2)]),
  (Y,[kicker("POSICIÓN")+sp(30)+big("TODO EMPIEZA AQUÍ",200,R),txt("Decúbito lateral, en flexión, con la espalda en el borde",62)],[(1,1.6),(2,3.0)]),

@@ -82,39 +82,51 @@ def traza(d, box, t, sync, win=3.6, gain=150, base=0.66, col=GRN):
 SCR = (66, 478, 752, 1128); DY = 58
 def knob(d, cx, cy, ang):
     labs = [("Apagado", -150), ("Monitor", -92), ("Desfib.\nmanual", -30), ("DEA", 40), ("Marcap.", 140)]
-    d.ellipse([cx-66, cy-66, cx+66, cy+66], fill=(46, 50, 56), outline=(120, 126, 134), width=5)
     a = math.radians(ang-90)
-    d.line([(cx, cy), (cx+56*math.cos(a), cy+56*math.sin(a))], fill=Y, width=12)
-    d.ellipse([cx-16, cy-16, cx+16, cy+16], fill=(90, 96, 104))
-    pos = {"Apagado": (cx-118, cy-30), "Monitor": (cx-92, cy-108), "Desfib.\nmanual": (cx+36, cy-130), "DEA": (cx+78, cy+8), "Marcap.": (cx+30, cy+78)}
+    d.line([(cx, cy), (cx+44*math.cos(a), cy+44*math.sin(a))], fill=Y, width=12)
+    d.ellipse([cx-9, cy-9, cx+9, cy+9], fill=K)
+    pos = {"Apagado": (cx-122, cy-30), "Monitor": (cx-92, cy-112), "Desfib.\nmanual": (cx+36, cy-134), "DEA": (cx+82, cy+8), "Marcap.": (cx+30, cy+82)}
     for name, an in labs:
         sel = name.startswith("Desfib") and abs(ang-35) < 8
         for k, ln in enumerate(name.split("\n")):
             x, y = pos[name]; f = IN(21, "Black" if sel else "Bold")
-            d.text((x, y+k*23), ln, font=f, fill=Y if sel else (190, 196, 204))
+            d.text((x, y+k*23), ln, font=f, fill=Y if sel else WH, stroke_width=3, stroke_fill=(20, 22, 26))
 def boton(d, cx, cy, num, label, col, press=0.0, lit=False):
     r = 52
-    if lit: d.ellipse([cx-r-12, cy-r-12, cx+r+12, cy+r+12], outline=(255, 170, 60), width=6)
-    rr = r-6*press
-    d.ellipse([cx-rr, cy-rr, cx+rr, cy+rr], fill=col, outline=(215, 220, 226), width=4)
-    f = AN(58); wt = d.textlength(num, font=f); d.text((cx-wt/2, cy-42), num, font=f, fill=WH if col != Y else K)
-    f = IN(27, "Black"); wt = d.textlength(label, font=f); d.text((cx-wt/2, cy+r+14), label, font=f, fill=WH)
+    if lit: d.ellipse([cx-r-9, cy-r-9, cx+r+9, cy+r+9], outline=(255, 170, 60), width=5)
+    if press > 0: d.ellipse([cx-r, cy-r, cx+r, cy+r], fill=(0, 0, 0, int(110*press)))
+    f = AN(58); wt = d.textlength(num, font=f); d.text((cx-wt/2, cy-42), num, font=f, fill=WH, stroke_width=3, stroke_fill=(20, 22, 26))
+    f = IN(25, "Black"); wt = d.textlength(label, font=f); d.text((cx-wt/2, cy+r+13), label, font=f, fill=WH, stroke_width=3, stroke_fill=(20, 22, 26))
 def anillo(d, cx, cy, t, r=74):
     """señal de pulsación"""
     p = (t*1.6) % 1
     for k in (0, 0.5):
         q = (p+k) % 1; rr = r+34*q
         d.ellipse([cx-rr, cy-rr, cx+rr, cy+rr], outline=(255, 214, 10, int(255*(1-q))), width=8)
-BK = {"1": (906, 846), "2": (906, 1010), "3": (906, 1184)}
+BK = {"1": (906, 826), "2": (906, 978), "3": (906, 1130)}
 SOFT = [(66, 1148, 232, 1236), (240, 1148, 406, 1236), (414, 1148, 580, 1236), (588, 1148, 752, 1236)]
 
+_body = None
+def body():
+    global _body
+    if _body is None: _body = Image.open(f"{E}/defi_base.png").convert("RGBA")
+    return _body
+_glare = None
+def glare():
+    global _glare
+    if _glare is None:
+        a = np.zeros((H, W), np.float32); yy, xx = np.mgrid[0:H, 0:W]
+        u = (xx - SCR[0] + 0.55*(yy - SCR[1] - DY)) / 700.0
+        a = np.clip(1 - np.abs(u - 0.35)/0.28, 0, 1)*34
+        m = np.zeros((H, W), np.float32); m[SCR[1]+DY:SCR[3]+DY, SCR[0]:SCR[2]] = 1
+        _glare = Image.fromarray(np.dstack([np.full((H, W), 255), np.full((H, W), 255), np.full((H, W), 255), (a*m).astype(np.uint8)]).astype(np.uint8), "RGBA")
+    return _glare
 def aparato(t, st):
-    im = _aparato(t, st); out = Image.new("RGBA", (W, H), (0, 0, 0, 0)); out.paste(im, (0, DY)); return out
+    im = _aparato(t, st); out = body().copy(); lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); lay.paste(im, (0, DY))
+    out.alpha_composite(lay); out.alpha_composite(glare()); return out
 def _aparato(t, st):
     """st: dict(ang, sync, syncq, energy, charge, soft_press, press1, press2, press3, hr, soft_label, msg)"""
     im = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
-    d.rounded_rectangle([34, 440, 1046, 1292], 44, fill=(36, 40, 46), outline=(92, 98, 108), width=5)
-    d.rounded_rectangle([54, 466, 764, 1250], 18, fill=(4, 6, 8))
     x0, y0, x1, y1 = SCR
     d.rectangle([x0, y0, x1, y0+150], fill=(10, 14, 18))
     d.text((x0+16, y0+12), "Desfib. manual" if st.get("ang", 35) > 20 else "Monitor", font=IN(30, "Black"), fill=WH)
@@ -143,7 +155,7 @@ def _aparato(t, st):
     for k, b in enumerate(SOFT):
         lab = st.get("soft_label", "Activar sinc.") if k == 0 else ""
         press = st.get("soft_press", 0) if k == 0 else 0
-        d.rounded_rectangle(b, 14, fill=(255, 214, 10) if press > 0.5 else (58, 64, 72), outline=(130, 136, 146), width=3)
+        if press > 0.5: d.rounded_rectangle(b, 14, fill=(255, 214, 10))
         if lab:
             f = IN(24, "Black"); wt = d.textlength(lab, font=f); d.text(((b[0]+b[2])/2-wt/2, b[1]+29), lab, font=f, fill=K if press > 0.5 else WH)
     knob(d, 884, 596, st.get("ang", 35))
@@ -151,7 +163,7 @@ def _aparato(t, st):
     boton(d, *BK["2"], "2", "Carga", (190, 140, 0), st.get("press2", 0))
     boton(d, *BK["3"], "3", "Descarga", (200, 60, 20), st.get("press3", 0), lit=bool(ch is not None and ch >= 1))
     f = IN(22, "Medium"); t_ = "Equipo representado de forma genérica"
-    d.text((W/2-d.textlength(t_, font=f)/2, 1304), t_, font=f, fill=(150, 156, 164))
+    d.text((W/2-d.textlength(t_, font=f)/2, 1308), t_, font=f, fill=(150, 156, 164))
     return im
 
 # ---------------------------------------------------------------- rótulos comunes

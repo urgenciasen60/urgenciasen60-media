@@ -1,0 +1,17 @@
+¿Cuándo se cardioverte y cómo se hace bien? Indicaciones y técnica de la cardioversión sincronizada, según ERC 2025 y ESC 2024.
+
+Cuándo:
+1. Taquiarritmia con pulso e inestabilidad (shock, síncope, isquemia miocárdica o insuficiencia cardiaca) causada por la arritmia: cardioversión eléctrica sincronizada.
+2. FA inestable de inicio incierto: se cardioverte igual y se anticoagula cuanto antes.
+3. FA estable de más de 24 h o de inicio incierto: no cardiovertir sin anticoagulación adecuada o ETE.
+4. TV monomorfa estable con cardiopatía estructural: cardioversión eléctrica.
+5. Sin pulso no se sincroniza: se desfibrila.
+
+Cómo: monitoriza, prepara vía, aspirador y vía aérea, sedación si está consciente; parches anterolaterales; activa la sincronía y comprueba la marca sobre cada R; energía según el ritmo; oxígeno lejos, avisa y mantén pulsado hasta la descarga; reevalúa y confirma la sincronía antes de repetir. Tras la cardioversión de una FA, anticoagulación al menos 4 semanas, y de forma indefinida si hay riesgo embólico.
+
+Guárdalo para tu próxima guardia.
+
+Fuentes: Soar J, Böttiger BW, Carli P, et al. European Resuscitation Council Guidelines 2025 Adult Advanced Life Support. Resuscitation. 2025;215 Suppl 1:110769. doi:10.1016/j.resuscitation.2025.110769 · Van Gelder IC, Rienstra M, Bunting KV, et al. 2024 ESC Guidelines for the management of atrial fibrillation. Eur Heart J. 2024;45(36):3314-414. doi:10.1093/eurheartj/ehae176 · Manual del operador del Mindray BeneHeart D6.
+Contenido formativo para profesionales sanitarios. No sustituye el criterio clínico ni los protocolos de tu centro.
+
+#cardioversion #medicinadeurgencias #arritmias #MIR #enfermeria
