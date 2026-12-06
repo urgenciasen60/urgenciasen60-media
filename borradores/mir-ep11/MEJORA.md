@@ -35,4 +35,4 @@ diálisis urgente · indicaciones de hemodiálisis urgente · hiperpotasemia ref
 ## Sin hacer (falta decisión de Eduardo)
 - Tema de la encuesta o caja de preguntas.
 - Fecha y hora de la historia.
-- Imagen de portada: elegida (Naz A, et al. Cureus 2021, fig. 1, CC BY 4.0; K 8,5, QRS ancho y T picudas), pendiente de descargar. Mientras no esté, el generador hace la portada de texto.
+- Imagen de portada: elegida (Naz A, et al. Cureus 2021, fig. 1, CC BY 4.0; K 8,5, QRS ancho y T picudas). Puesta el 6/12 (captura del original desde el navegador del PC); crédito en el pie.

@@ -35,4 +35,4 @@ disección aórtica · disección tipo A · síndrome aórtico agudo · diferenc
 ## Sin hacer (falta decisión de Eduardo)
 - Tema de la encuesta o caja de preguntas.
 - Fecha y hora de la historia.
-- Imagen de portada: elegida (Eremia IA, et al. Life 2025, fig. 5, CC BY; angio-TC axial con flap), pendiente de descargar. Mientras no esté, el generador hace la portada de texto.
+- Imagen de portada: elegida (Eremia IA, et al. Life 2025, fig. 5, CC BY; angio-TC axial con flap). Puesta el 6/12 (captura del original desde el navegador del PC); crédito en el pie.
