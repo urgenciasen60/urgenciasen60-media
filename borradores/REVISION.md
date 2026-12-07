@@ -300,3 +300,170 @@ Portadas con imagen real CC BY descargada desde el PC con permiso de Eduardo (co
 - Trombectomía en anticoagulados, cotejado con el Protocolo de actuación en patología cerebrovascular, HUPM (Moya Molina, Rubio Esteban; Cádiz 2023, del Drive): alteplasa contraindicada si ACOD en las 48 h previas o INR > 1,7 con acenocumarol; la trombectomía solo excluye anticoagulación oral con INR > 3 (no cita los ACOD como exclusión). La diapositiva del caso 14 cuadra; sin cambios.
 
 - 08 (6/12, 00:30): portada cambiada de nuevo a la Rx con flecha de Jain R et al. (Tomography 2025, PMC12656181, CC BY 4.0), porque Eduardo no veía el neumotórax en la de Cureus. Paciente con FQ.
+
+
+## Ficha 16 (nueva) · Crisis convulsiva (`crisis-convulsiva/`), 7/12
+Detalle completo en `borradores/crisis-convulsiva/DUDAS.md`.
+
+# Ficha 16 · Crisis convulsiva (`crisis-convulsiva/`) · 7/12/2026
+
+## Fuentes leídas
+Leídas a texto completo (vía navegador de texto; los PDF se procesan por fragmentos, no siempre íntegros):
+1. García Morales I, Fernández Alonso C, Behzadi Koochani N, Serratosa Fernández JM, Gil-Nagel Rein A, Toledo M, et al. Documento de consenso para el tratamiento del paciente con crisis epiléptica urgente (SEEP-SEN-SEMES). Emergencias. 2020;32(5):353-62. PMID: 33006837 (sin DOI en PubMed).
+2. Alonso Avilés R, Fernández Alonso C, González Martínez F, Liñán López M; Grupo de Trabajo de NeuroSEMES. Management of status epilepticus in the emergency department: systematic review and clinical update. Emergencias. 2026;38(3):200-8. doi:10.55633/s3me/045.2026
+3. National Institute for Health and Care Excellence. Epilepsies in children, young people and adults (NG217). London: NICE; 2022. Capítulo 1 (diagnóstico y evaluación). https://www.nice.org.uk/guidance/ng217
+4. Brignole M, Moya A, de Lange FJ, Deharo JC, Elliott PM, Fanciulli A, et al. 2018 ESC Guidelines for the diagnosis and management of syncope. Eur Heart J. 2018;39(21):1883-948. doi:10.1093/eurheartj/ehy037 (tabla 10 y sección 7).
+5. Beghi E, Carpio A, Forsgren L, Hesdorffer DC, Malmgren K, Sander JW, et al. Recommendation for a definition of acute symptomatic seizure. Epilepsia. 2010;51(4):671-5. doi:10.1111/j.1528-1167.2009.02285.x
+6. ACEP Clinical Policies Committee. Clinical policy: critical issues in the evaluation and management of adult patients presenting to the emergency department with seizures. Ann Emerg Med. 2004;43(5):605-25. doi:10.1016/j.annemergmed.2004.01.017
+7. Smith MD, Sampson CS, Wall SP, Diercks DB. Clinical policy: critical issues in the management of adult patients presenting to the emergency department with seizures (ACEP 2024). Ann Emerg Med. 2024;84(1):e1-e12. doi:10.1016/j.annemergmed.2024.02.018 (solo trata el estado epiléptico; remite a 2014 para la primera crisis).
+8. Unidad de Epilepsia, Hospital del Mar. Epilepsia y conducción (resumen del Anexo IV del Reglamento General de Conductores).
+
+Leídas solo en resumen o en fuente secundaria (NO texto completo):
+9. Huff JS, Melnick ER, Tomaszewski CA, Thiessen MEW, Jagoda AS, Fesmire FM. Clinical policy: critical issues in the evaluation and management of adult patients presenting to the emergency department with seizures. Ann Emerg Med. 2014;63(4):437-47. doi:10.1016/j.annemergmed.2014.01.018 (recomendaciones nivel C leídas en resumen de MDedge).
+10. Mercadé Cerdá JM, Toledo Argani M, Mauri Llerda JA, López González FJ, Salas Puig X, Sancho Rieger J. Guía oficial de la Sociedad Española de Neurología de práctica clínica en epilepsia. Neurología. 2016;31(2):121-9. doi:10.1016/j.nrl.2013.12.008 (extracto de la edición inglesa; algoritmo de primera crisis en figura no legible).
+11. Krumholz A, Wiebe S, Gronseth GS, Gloss DS, Sanchez AM, Kabir AA, et al. Evidence-based guideline: management of an unprovoked first seizure in adults (AAN/AES). Neurology. 2015;84(16):1705-13. doi:10.1212/WNL.0000000000001487 (solo resumen; PMC no da el texto).
+12. Alonso Avilés R, Fernández Alonso C, Liñán López M, González Martínez F, Fuentes Ferrer ME, Gros Bañeres B. Pacientes dados de alta tras una crisis epiléptica: modelo de riesgo de evento adverso a 30 días (RACESUR). Emergencias. 2019;31(4):245-51. PMID: 31347804 (solo resumen).
+13. Harden CL, et al. Practice parameter: neuroimaging in the emergency patient presenting with seizure (AAN). Neurology. 2007;69(18):1772-80 (resumen de AFP 2008; criterios de TC urgente tomados del parámetro de 1996 citado en Kvam KA, et al. Neurohospitalist. 2019;9(2):71-8. doi:10.1177/1941874418808676).
+14. Orden PRE/2356/2010 (Anexo IV del Reglamento General de Conductores): no leída en el BOE, solo a través del resumen del Hospital del Mar.
+
+## Dudas para Eduardo
+- RACESUR, variable del tipo de crisis: el resumen original (2019) dice literalmente «crisis epiléptica no convulsiva generalizada tónico-clónica», contradictorio; el artículo de 2026 lo traduce como «ausencia de crisis generalizada tónico-clónica». He puesto «crisis que no fue tónico-clónica generalizada». ¿Lo confirmas con el texto original?
+- RACESUR: puntos de corte 0–1 / 2 / 3 y conductas (alta, seguimiento 48–72 h u observación, ingreso u observación prolongada) del artículo de 2026. El consenso 2020 habla de «RACESUR > 2» como alto riesgo. La escala se derivó en pacientes dados de alta (incluye epilepsia conocida), no solo en primeras crisis.
+- TC urgente: ni el consenso 2020 («individualizar TC») ni NICE dan criterios; la lista (focalidad nueva, no recupera, TCE, anticoagulado, fiebre o cefalea persistente, cáncer o inmunodepresión) es la del parámetro AAN de 1996 citada en fuentes secundarias. ¿Añadimos «crisis de inicio focal» y «> 40 años», que algunas versiones incluyen? [VERIFICAR DATO CLÍNICO]
+- «Primera crisis sin criterios: neuroimagen igualmente, en Urgencias o diferida si el seguimiento es fiable» es de ACEP 2004. En España se hace TC en el 85,6 % de las primeras crisis (registro ACESUR). ¿Lo dejamos así o «TC en Urgencias» sin matiz?
+- Inmunodeprimido: TC y luego punción lumbar (ACEP 2004). Lo quité de la diapositiva 4 por espacio; ¿lo quieres?
+- Umbrales de crisis provocada (ILAE 2010): glucemia < 36 mg/dl, Na < 115 mmol/l, Ca < 5 mg/dl, Mg < 0,8 mg/dl; la propia ILAE dice que son arbitrarios y la tabla original tiene erratas de unidades (Na figura en «mg/dl»). Se ha corregido a mmol/l. La hiperglucemia (> 450 mg/dl con cetoacidosis), urea y creatinina no se han incluido.
+- Benzodiacepina tras una crisis que ya ha cedido: ninguna guía leída lo dice con esas palabras; el consenso 2020 la reserva para crisis en acúmulos. ¿Te vale «sin benzodiacepina» en la diapositiva 5 y la ficha, o lo suavizamos a «benzodiacepina solo si se repite»?
+- Antiepiléptico tras primera crisis no provocada: guía SEN (nivel 1: no iniciar hasta una segunda crisis tónico-clónica de causa no determinada) y ACEP 2014 (nivel C). Con lesión cerebral previa: «puede iniciarse» (ACEP 2014, nivel C); he puesto «valóralo con Neurología».
+- Cifra del 21–45 % de recurrencia a 2 años (AAN/AES 2015, solo resumen): la quité de la diapositiva 5 por espacio; no está en ninguna diapositiva.
+- Diferencial síncope/crisis: cifras de la tabla 10 de la ESC 2018 (< 10 sacudidas en el síncope, 20–100 en la crisis; recuperación 10–30 s). «Ojos cerrados → psicógena» de la sección 7 (dicho para la pérdida de conciencia psicógena en general).
+- EEG: NICE pide hacerlo lo antes posible (ideal < 72 h) si se solicita; el consenso 2020 habla de vídeo-EEG urgente en el «código crisis». En la ficha solo pone «Neurología y EEG», sin plazo. ¿Plazo según tu hospital?
+- Conducción: grupo 1, 6 meses sin crisis tras primera crisis no provocada; también 6 meses con informe neurológico favorable si fue provocada. Grupo 2: 5 años sin crisis ni fármacos (no provocada) y 1 año con EEG (provocada). No leído en el BOE: comprobar que no haya cambios posteriores del Anexo IV. [VERIFICAR DATO CLÍNICO]
+- Pie: el CTA va antes de los hashtags (igual que TEP); si quieres que el pie termine literalmente con «Envíaselo a tu R1.», hay que mover los hashtags arriba.
+- Fuera de la ficha: crisis en la embarazada (eclampsia), epilepsia conocida con crisis habitual y niveles de fármaco, prolactina/CK/lactato.
+
+
+## Ficha 19 · HDA (`hda/`), 7/12
+Detalle completo en `borradores/hda/DUDAS.md`.
+
+# Ficha 19 · HDA — fuentes y dudas (7/12/2026)
+
+## Fuentes (Vancouver)
+1. García-Iglesias P, Botargues JM, Feu Caballé F, Villanueva Sánchez C, Calvet Calvo X, Brullet Benedi E, et al. Management of non variceal upper gastrointestinal bleeding: position statement of the Catalan Society of Gastroenterology. Gastroenterol Hepatol. 2017;40(5):363-74. doi:10.1016/j.gastrohep.2016.11.009 — LEÍDO COMPLETO (edición inglesa, elsevier.es; últimos ~12 000 caracteres, referencias, sin leer). Edición inglesa: doi:10.1016/j.gastre.2016.11.011.
+2. Gallach M, Calvet X, Lanas A, Feu F, Ponce J, Gisbert JP, et al. Guía práctica para el manejo de la hemorragia digestiva alta no varicosa. Emergencias. 2013;25:472-81. — LEÍDO COMPLETO (PDF). Sin DOI localizado; no está en PubMed. Solo como apoyo, no citado en ficha ni pie.
+3. Gralnek IM, Stanley AJ, Morris AJ, Camus M, Lau J, Lanas A, et al. Endoscopic diagnosis and management of nonvariceal upper gastrointestinal hemorrhage (NVUGIH): European Society of Gastrointestinal Endoscopy (ESGE) Guideline - Update 2021. Endoscopy. 2021;53(3):300-32. doi:10.1055/a-1369-5274 — LEÍDO COMPLETO (copia del repositorio de Leiden; Thieme bloquea el acceso automático).
+4. de Franchis R, Bosch J, Garcia-Tsao G, Reiberger T, Ripoll C; Baveno VII Faculty. Baveno VII - Renewing consensus in portal hypertension. J Hepatol. 2022;76(4):959-74. doi:10.1016/j.jhep.2021.12.022 — LEÍDO COMPLETO el capítulo 6 (hemorragia aguda por varices); el resto, revisado por encima (PMC11090185).
+5. European Association for the Study of the Liver. EASL Clinical Practice Guidelines for the management of patients with decompensated cirrhosis. J Hepatol. 2018;69(2):406-60. doi:10.1016/j.jhep.2018.03.024 — LEÍDA la sección de hemorragia por varices (dosis de vasoactivos y antibiótico); el resto del documento (ascitis, SHR, etc.) no.
+6. Gralnek IM, Camus Duboc M, Garcia-Pagan JC, et al. Endoscopic diagnosis and management of esophagogastric variceal hemorrhage: ESGE Guideline. Endoscopy. 2022;54(11):1094-120. doi:10.1055/a-1939-4887 — SOLO RESUMEN (texto completo bloqueado). Concuerda con Baveno VII/EASL; no se usa como fuente única de ningún dato.
+7. Gralnek IM, Morris J, Laursen SB, et al. Endoscopic diagnosis and management of peptic ulcer bleeding: ESGE Guideline - Update 2026. Endoscopy. 2026;58(8):899-924. doi:10.1055/a-2863-8314 — SOLO RESUMEN. No citado en ficha.
+No consultadas: ACG 2021 (Laine), consenso internacional 2019 (Barkun). No localicé documento AEG/SEPD ni AEEH más reciente sobre HDA; el documento español de referencia usado es el de la Societat Catalana de Digestologia (2017).
+
+AVISO: el DOI del encargo para la ESGE 2021 (10.1055/a-1496-8969) corresponde a la guía ESGE de hemorragia digestiva BAJA (Triantafyllou K, et al. Endoscopy 2021;53:850-68). El DOI correcto de la NVUGIH es 10.1055/a-1369-5274.
+
+## Discrepancias resueltas
+- Blatchford para el alta: guías españolas, 0 puntos (y avisan de que el corte de bajo riesgo varía 0-3 según estudios); ESGE 2021, ≤ 1. En diapositiva: «0-1» con nota «española 0; ESGE ≤ 1; con melenas (1 punto) se individualiza».
+- Transfusión con cardiopatía: ESGE, umbral ≤ 8 g/dl y objetivo ≥ 10; guías españolas, mantener 9-10 g/dl si cardiopatía y/o sangrado activo. En ficha: «umbral más alto»; en diapositiva 2, ESGE ≤ 8 con nota de la española y «se individualiza».
+- Endoscopia en inestable: Gallach 2013, 4-6 h tras estabilizar; ESGE 2021 desaconseja ≤ 6 h y ≤ 12 h; ESGE 2026 (resumen): no ≤ 6/≤ 12 h salvo inestabilidad pese a reanimación. En diapositiva: «inestable pese a reanimar, lo antes posible».
+- IBP previo: dosis 80 mg + 8 mg/h de la guía española (2017 y 2013); ESGE solo dice «dosis altas IV, considerar». La alternativa de dosis altas intermitentes (bolo IV /12 h) la recoge la ESGE para el postendoscopia, no antes; no va en diapositiva.
+
+## Dudas clínicas para Eduardo
+1. Gancho «Melenas, estable, Blatchford bajo: ¿a casa?»: con melenas el Blatchford mínimo es 1, alta solo según ESGE (la española exige 0). ¿Te parece bien o prefieres el gancho B del reel?
+2. Terlipresina: puse la pauta EASL 2018 (2 mg/4 h 48 h, luego 1 mg/4 h). No verifiqué el ajuste por peso (1/1,5/2 mg según < 50, 50-70, > 70 kg) [VERIFICAR DATO CLÍNICO]. ¿Pauta de tu hospital?
+3. Somatostatina: bolo 250 µg + 250 µg/h (hasta 500 µg/h) según EASL 2018. ¿Bolos repetidos en tu centro?
+4. Ceftriaxona: Baveno VII la indica «en cirrosis avanzada» y según resistencias; EASL, primera elección en cirrosis avanzada; ESGE 2022 (resumen), en todos con hepatopatía crónica avanzada. Puse «ceftriaxona 1 g/24 h» sin matiz Child. ¿Suficiente?
+5. ACOD: puse «revierte si es grave» sin nombrar antídotos. Idarucizumab para dabigatrán está verificado (ESGE 2021); andexanet no aparece en las fuentes leídas [VERIFICAR DATO CLÍNICO]. ¿Añadimos protocolo local?
+6. Reinicio: ACO hacia el día 7 (ESGE) o 7-15 días (española); P2Y12 en ≤ 5 días. No entró en la diapositiva por espacio. ¿Lo quieres en el pie?
+7. Urea < 6,5 mmol/l: en España se informa en mg/dl (≈ 39 mg/dl de urea). No lo puse en la diapositiva [VERIFICAR DATO CLÍNICO]: ¿añadimos la conversión?
+8. IOT antes de la endoscopia si bajo nivel de conciencia o hematemesis activa (Baveno VII, solo varices): no incluido. ¿Lo añadimos?
+
+
+## Ficha 20 · Agitación psicomotriz (`agitacion/`), 7/12
+Detalle completo en `borradores/agitacion/DUDAS.md`.
+
+# Ficha 20 · Agitación psicomotriz: fuentes y dudas para Eduardo (7/12/2026)
+
+## Fuentes
+Leídas completas:
+1. Vieta E, Garriga M, Cardete L, et al. Protocol for the management of psychiatric patients with psychomotor agitation. BMC Psychiatry. 2017;17(1):328. doi:10.1186/s12888-017-1490-0 (texto completo en PMC; protocolo español avalado por SEPB y CIBERSAM; de aquí salen las dosis orales e IM, la BARS, la desescalada y la vigilancia de la contención).
+2. Wilson MP, Pepper D, Currier GW, et al. The psychopharmacology of agitation: consensus statement of the American Association for Emergency Psychiatry Project BETA Psychopharmacology Workgroup. West J Emerg Med. 2012;13(1):26-34. doi:10.5811/westjem.2011.9.6866 (texto completo en PMC, salvo la tabla de dosis, que no venía en la versión extraída).
+3. American College of Emergency Physicians Clinical Policies Subcommittee on Severe Agitation; Thiessen MEW, Godwin SA, et al. Clinical policy: critical issues in the evaluation and management of adult out-of-hospital or emergency department patients presenting with severe agitation. Ann Emerg Med. 2024;83(1):e1-e30. doi:10.1016/j.annemergmed.2023.09.010 (PDF de ACEP leído hasta el 93 %; faltan los últimos apartados de referencias).
+4. National Institute for Health and Care Excellence. Violence and aggression: short-term management in mental health, health and community settings (NG10). London: NICE; 2015 (página de recomendaciones en la web de NICE).
+5. Fichas técnicas (CIMA, AEMPS), apartados 4.1-4.5: haloperidol 5 mg/ml solución inyectable (nº 58.345); olanzapina 10 mg polvo para solución inyectable (EMA/CIMA); midazolam 5 mg/ml solución inyectable (nº 68.903).
+6. Tabla de niveles de la BARS (1-7) comprobada en PMC7792138 (J Pediatr Pharmacol Ther. 2021;26(1):33-41. doi:10.5863/1551-6776-26.1.33).
+
+No leído completo:
+- Garriga M, Pacchiarotti I, Kasper S, et al. Assessment and management of agitation in psychiatry: expert consensus. World J Biol Psychiatry. 2016;17(2):86-128. doi:10.3109/15622975.2015.1132007. Solo resumen: el editor y el repositorio de la UB estaban bloqueados. El protocolo de Vieta 2017 lo adapta a España y es el que se ha usado. No se cita en el pie ni en la ficha.
+- No encontré un protocolo SEMES específico de agitación en abierto ni guía de la EPA; no se citan.
+
+## Dudas clínicas
+1. Combinación haloperidol 5 mg + midazolam 5 mg IM (diapositiva 5). Cada dosis está verificada por separado (protocolo español y ficha técnica), pero la combinación concreta no aparece así en las fuentes: ACEP avala «antipsicótico + midazolam» (droperidol o atípico) y «haloperidol ± lorazepam». La pongo porque en España no hay lorazepam IM [VERIFICAR DATO CLÍNICO: disponibilidad de lorazepam parenteral en España]. ¿La mantienes?
+2. Midazolam 5 mg IM para agitación está fuera de ficha técnica (indicado para sedación y premedicación; mayores de 60: 0,025-0,05 mg/kg IM). Va marcado «fuera de ficha técnica». ¿Lo dejamos?
+3. Anciano: la ficha técnica de haloperidol dice «la mitad de la dosis más baja de adulto, máx. 5 mg/día», sin cifra concreta para la agitación (en síndrome confusional del adulto, 1-10 mg IM, máx. 10 mg/día). No he puesto una cifra en mg; ¿quieres «0,5-1 mg» o «2,5 mg»? [VERIFICAR DATO CLÍNICO]. Olanzapina IM en mayores de 60: 2,5-5 mg (ficha técnica).
+4. Haloperidol IM: la ficha técnica recomienda ECG basal antes de la administración IM y lo contraindica con QT largo previo. En la agitación grave a veces no se puede hacer antes; NICE propone lorazepam si no hay ECG. He puesto «ECG; no si QT largo». ¿Matizas «en cuanto se pueda»?
+5. Intoxicación etílica: Project BETA prefiere haloperidol y evita benzodiacepinas; el protocolo español habla de «antipsicóticos» en general. Pongo haloperidol. ¿De acuerdo?
+6. Estimulantes (cocaína, anfetaminas): benzodiacepina primero (BETA y Vieta). No he incluido manejo de hipertermia ni del síndrome de delirium agitado grave (ACEP no lo aborda). ¿Merece una nota?
+7. Ketamina: ACEP la contempla (nivel C, consenso) cuando hay riesgo inmediato. No la he incluido por ser poco habitual en Urgencias españolas fuera de reanimación. ¿Quieres mencionarla?
+8. Droperidol: ACEP lo prefiere, pero en España su ficha técnica es solo IV para náuseas y vómitos. No lo incluyo.
+9. Contención: vigilancia cada 15 min las 2 primeras horas y después cada hora (Vieta 2017). Su protocolo pide 5 personas, cabecero a 30° y comunicar a la autoridad judicial. Lo he dejado como «comunícala según la normativa vigente». ¿Algún documento autonómico o del centro que prefieras citar?
+10. Tiamina en la abstinencia: en la tabla figura sin dosis (Vieta solo dice «vitamina B»). ¿Añadimos dosis?
+11. Parkinson: Vieta propone evitar haloperidol y considerar ziprasidona; he puesto «Atípico» en «Elige». [VERIFICAR DATO CLÍNICO: disponibilidad de ziprasidona IM en España.]
+
+
+## Ficha 21 · Neumonía (`neumonia/`), 7/12
+Detalle completo en `borradores/neumonia/DUDAS.md`.
+
+# Ficha 21 · Neumonía (NAC) · Fuentes y dudas para Eduardo (7/12/2026)
+
+## Fuentes (Vancouver)
+1. Menéndez R, Cilloniz C, España PP, Almirall J, Uranga A, Méndez R, et al. Neumonía adquirida en la comunidad. Normativa de la Sociedad Española de Neumología y Cirugía Torácica (SEPAR). Actualización 2020. Arch Bronconeumol. 2020;56(Supl 1):1-10. doi:10.1016/j.arbres.2020.01.014 — Leída en la web de la revista (texto completo HTML, a través de un lector automático; la tabla 1 de pautas salió desordenada en la extracción: conviene cotejarla con el PDF).
+2. Julián-Jiménez A, Adán Valero I, Beteta López A, Cano Martín LM, Fernández Rodríguez O, Rubio Díaz R, et al. Recomendaciones para la atención del paciente con neumonía adquirida en la comunidad en los Servicios de Urgencias. Rev Esp Quimioter. 2018;31(2):186-202. PMID: 29619807; PMCID: PMC6159381 (sin DOI en PubMed) — Leída completa (PMC). Base de escalas, PSI modificado, biomarcadores, pruebas y primera dosis en Urgencias.
+3. Martin-Loeches I, Torres A, Nagavci B, Aliberti S, Antonelli M, Bassetti M, et al. ERS/ESICM/ESCMID/ALAT guidelines for the management of severe community-acquired pneumonia. Intensive Care Med. 2023;49(6):615-32. doi:10.1007/s00134-023-07033-8 — Leída completa (PMC). Sin el material suplementario.
+4. Dequin PF, Meziani F, Quenot JP, Kamel T, Ricard JD, Badie J, et al. Hydrocortisone in severe community-acquired pneumonia. N Engl J Med. 2023;388(21):1931-41. doi:10.1056/NEJMoa2215145 — Solo resumen; criterios de exclusión (gripe, shock séptico) tomados de la revisión de Kaneko (ver 7), no del texto original.
+5. Jones BE, Ramirez JA, Oren E, Soni NJ, Sullivan LR, Restrepo MI, et al. Diagnosis and management of community-acquired pneumonia. An official American Thoracic Society clinical practice guideline. Am J Respir Crit Care Med. 2026;212(1):24-44. doi:10.1164/rccm.202507-1692ST — Leída parcialmente (unos 200 000 de 280 000 caracteres de la versión web): recomendaciones, comentarios, corticoides, duración y criterios de estabilidad. Falta el tramo final.
+6. Metlay JP, Waterer GW, Long AC, Anzueto A, Brozek J, Crothers K, et al. Diagnosis and treatment of adults with community-acquired pneumonia. An official clinical practice guideline of the American Thoracic Society and Infectious Diseases Society of America. Am J Respir Crit Care Med. 2019;200(7):e45-67. doi:10.1164/rccm.201908-1581ST — Leídas completas las recomendaciones 1-3, 5-9, 11, 12 y 15 (PMC); no el resto.
+7. Revisión de apoyo (no citada en el carrusel): Current corticosteroid therapeutic strategy for community-acquired pneumonia in adults: indications, dosage, and timing. J Intensive Care. 2025. doi:10.1186/s40560-025-00809-8 — Leída completa (PMC).
+8. NICE NG250 (Pneumonia: diagnosis and management, 2025) — Solo la página de recomendaciones; no citada. CURB-65 0-1 domicilio, 2 valorar, ≥ 3 ingreso; antibiótico en < 4 h; hidrocortisona iv como corticoide de elección (sin dosis en el texto leído).
+No consultadas: guía SEPAR posterior a 2020 (no encontré una actualización) ni una recomendación SEMES más reciente que la de 2018.
+
+## Decisiones tomadas y dudas
+1. **Hemocultivos y antigenurias.** El encargo decía «solo si grave» (ATS/IDSA 2019). SEMES 2018 y SEPAR 2020 los piden en todo paciente que ingresa. Seguí la española y lo dejé explícito en la nota de la diapositiva 5. ¿Te parece bien o prefieres «grave»?
+2. **Duración.** SEPAR 2020: mínimo 5 días, parar tras 48 h afebril (< 37,8 °C) con como mucho un signo de inestabilidad. ATS 2025: en la no grave estable, menos de 5 días (mínimo 3); en la grave, 5 o más. Puse «5 días si 48 h sin fiebre y estable» (española). SEMES 2018 aún habla de 7 días.
+3. **Azitromicina.** SEPAR 2020: 500 mg/24 h, 3 días; SEMES 2018: 5 días; ATS/IDSA 2019: 500 mg el primer día y luego 250 mg. Puse 3 días (SEPAR). ERS 2023 considera razonable 3-5 días en la NAC grave.
+4. **Ceftriaxona.** SEPAR 2020: 1-2 g/24 h en planta y UCI; SEMES 2018: 2 g/24 h en ambos. En la diapositiva 6 puse 1-2 g en planta y 2 g en UCI; en la ficha, 1-2 g para los dos. ¿Unificamos a 2 g en UCI también en la ficha?
+5. **Corticoide en NAC grave.** Discrepancia: ERS 2023 lo sugiere solo si hay shock (metilprednisolona 0,5 mg/kg/12 h 5 días); ATS 2025 lo sugiere en toda NAC grave salvo gripe, sin fijar fármaco ni dosis; la focused update SCCM/ESICM 2024 (Chaudhuri D, Crit Care Med 2024;52:e219-33; solo resumen) lo recomienda fuerte en NAC grave; CAPE COD usó hidrocortisona 200 mg/día iv y excluyó gripe y shock séptico; REMAP-CAP 2025 no mostró beneficio (dato de la revisión, no leído en original). SEPAR 2020 no se pronuncia. Por eso la ficha dice «valóralo; no en gripe» sin dosis. [VERIFICAR DATO CLÍNICO] si quieres poner hidrocortisona 200 mg/día en la ficha.
+6. **Levofloxacino.** Dosis española 500 mg/12 h 1-2 días y luego 500 mg/24 h (SEPAR y SEMES); ATS/IDSA usa 750 mg/24 h. Puse la española solo en la diapositiva 6 (alternativa). ERS 2023 prefiere macrólido frente a quinolona en la NAC grave.
+7. **Umbrales de biomarcadores.** PCT ≥ 1 ng/ml y lactato ≥ 2 mmol/l como criterio de ingreso salen del PSI modificado de SEMES (Julián-Jiménez); no aparecen en SEPAR ni ATS. ATS/IDSA 2019: no usar la PCT para decidir si empezar antibiótico.
+8. **«Lactato > 3, hiponatremia o hipoglucemia suman gravedad»** (SEMES citando ATS/IDSA 2007): lo quité de la diapositiva 4 por espacio. ¿Lo recuperamos?
+9. **SatO2 de corte.** Ingreso con SatO2 < 90 % o PaO2 < 60 (PSI modificado); gasometría si SatO2 ≤ 93 % o FR > 20 (SEMES). SEMES pone < 93 % como criterio de derivación desde Primaria. Comprueba que no confunda.
+10. **Mayores de 80 años.** Cillóniz C, et al. Arch Bronconeumol 2023;59:19-26 (doi:10.1016/j.arbres.2022.08.012; solo resumen): en ≥ 80 años con solo criterios menores, la planta puede ser aceptable. No lo incluí; podría servir para el reel «80 años, vive sola».
+11. **Pie.** Termina con el CTA y después los hashtags (mismo orden que el pie de TEP). Si el pie debe acabar literalmente en «Guárdalo para tu próxima guardia.», hay que mover los hashtags arriba. 2199 caracteres: al límite.
+
+
+## Ficha 22 · Hiponatremia (`hiponatremia/`), 7/12
+Detalle completo en `borradores/hiponatremia/DUDAS.md`.
+
+# Ficha 22 · Hiponatremia · Fuentes y dudas (7/12/2026)
+
+## Fuentes (Vancouver)
+1. Barajas Galindo DE, Ruiz-Sánchez JG, Fernández Martínez A, Runkle de la Vega I, Ferrer García JC, Ropero-Luis G, et al. Consensus document on the management of hyponatraemia of the Acqua Group of the Spanish Society of Endocrinology and Nutrition. Endocrinol Diabetes Nutr. 2023;70(Suppl 1):7-26. doi:10.1016/j.endien.2022.11.006 — Texto completo leído en elsevier.es (edición inglesa); la parte final de la sección de sobrecorrección llegó cortada. Fuente principal (española).
+2. Runkle I, Villabona C, Navarro A, Pose A, Formiga F, Tejedor A, et al. Tratamiento de la hiponatremia secundaria al síndrome de secreción inadecuada de la hormona antidiurética: algoritmo multidisciplinar. Nefrologia. 2014;34(4):439-50. doi:10.3265/Nefrologia.pre2014.Apr.12220 (también en Med Clin (Barc). 2013;141(11):507.e1-10. doi:10.1016/j.medcli.2013.09.002) — Texto completo leído (Nefrología); el diagrama del algoritmo 1 salió ilegible en la extracción, se usó la parte narrativa.
+3. Spasovski G, Vanholder R, Allolio B, Annane D, Ball S, Bichet D, et al. Clinical practice guideline on diagnosis and treatment of hyponatraemia. Eur J Endocrinol. 2014;170(3):G1-47. doi:10.1530/EJE-13-1020 — Leídos completos los apartados 5 (definiciones), 6 (diagnóstico) y 7 (tratamiento, incluida la sobrecorrección); no leídos los anexos ni toda la justificación.
+4. Baek SH, Jo YH, Ahn S, Medina-Liabres K, Oh YK, Lee JB, et al. Risk of overcorrection in rapid intermittent bolus vs slow continuous infusion therapies of hypertonic saline for patients with symptomatic hyponatremia: the SALSA randomized clinical trial. JAMA Intern Med. 2021;181(1):81-92. doi:10.1001/jamainternmed.2020.5519 — SOLO RESUMEN (PMC no da el texto completo). Se usa solo para la frase «bolos, no perfusión lenta: igual de seguros» (misma sobrecorrección, menos tratamiento de rebaja, más pacientes en objetivo a la hora). No se cita su pauta de bolos.
+5. Verbalis JG, et al. Am J Med. 2013;126(10 Suppl 1):S1-42. doi:10.1016/j.amjmed.2013.07.006 — No leído; no se usa.
+
+## Discrepancias anotadas (en la diapositiva va la española o el rango)
+- Bolo: europea 150 ml en 20 min, repetible 2 veces (hasta 3) o hasta +5 mmol/l; SEEN 100-150 ml en 10-20 min; Runkle 100 ml hasta 3 veces. Diapositiva: 150 ml en 20 min y nota con la SEEN (coincide con MIR 05, caso 9).
+- Objetivo: europea +5 mmol/l en la primera hora; SEEN +4-6 en las primeras 4-6 h; Runkle +6-8. En la diapositiva, +5 (europea, igual que MIR 05).
+- Techo: europea 10 en 24 h y 8 en cada 24 h siguiente; SEEN < 10 en 24 h y < 18 en 48 h, < 8 y < 16 con factores de riesgo (desnutrición, hipopotasemia, hepatopatía, alcohol, Na ≤ 120). La europea añade tiazidas y antidepresivos como factores. Va la SEEN.
+- Corrección por glucosa: SEEN 1,6 por cada 100 mg/dl por encima de 100 (y 4 por cada 100 por encima de 400); europea 2,4 por cada 5,5 mmol/l. Va el rango.
+- Sobrecorrección: europea, con experto, glucosado 10 ml/kg en 1 h y desmopresina 2 µg IV no antes de cada 8 h; SEEN glucosado al 5 % 3-4 ml/kg/h 4 h y desmopresina 1-3 µg IV o SC cada 8-12 h; Runkle 1-2 µg cada 6 h. Va 2 µg IV (cabe en las tres) y ambas pautas de glucosado.
+- Vómitos: grave en la europea, moderado en la SEEN (anotado en la diapositiva 3).
+
+## Dudas para Eduardo
+1. Portada «Sodio 118 y asintomático: sin hipertónico»: es correcta para la crónica sin síntomas moderados ni graves (europea 7.4), pero no dice «crónica». ¿Te vale o prefieres «Sodio 118 de días y sin síntomas»?
+2. Moderados: la europea propone un solo bolo de 150 ml; Runkle, perfusión de 0,5 ml/kg/h; la SEEN no da pauta. ¿Cuál usáis en el HUPM?
+3. Destino: solo está verificado «síntomas graves: entorno con monitorización clínica y bioquímica estrecha» (europea 7.1.1.4). ¿UCI, intermedios u observación en tu centro? No he puesto criterio de alta para la crónica leve asintomática [VERIFICAR DATO CLÍNICO].
+4. Controles: la SEEN pide sodio cada 2 h al principio; la europea, tras cada bolo y a las 6 y 12 h una vez mejora. En la diapositiva solo «sodio tras cada bolo». ¿Añadimos la frecuencia posterior?
+5. Desmopresina proactiva (pauta «clamp»): no aparece en las fuentes leídas; no se incluye.
+6. No he incluido la diuresis acuosa tras reponer volemia o retirar la tiazida como causa de sobrecorrección: no la he verificado en el texto leído [VERIFICAR DATO CLÍNICO]. ¿La añadimos al pie o al reel?
+7. «Tiazidas: retíralas» se apoya en MIR 05 y en la SEEN (fármaco causante); confirma que te parece bien formulado así.

@@ -1,0 +1,23 @@
+Sodio 118 y asintomático: sin hipertónico. Lo que decide el bolo son los síntomas y el tiempo de instauración, no la cifra.
+
+Hiponatremia en Urgencias, en 6 decisiones:
+1. Antes de tratar: con hiperglucemia, corrige el sodio; con osmolalidad normal, piensa en pseudohiponatremia.
+2. Mandan los síntomas (graves o moderados) y el tiempo: aguda si se instaura en menos de 48 h; si no lo sabes, trátala como crónica.
+3. Síntomas graves: salino al 3 % 150 ml en 20 min, con sodio tras cada bolo, hasta 3 bolos o +5 mmol/l.
+4. Techo: menos de 10 mmol/l en 24 h; menos de 8 si hay riesgo de mielinólisis (alcohol, desnutrición, hipopotasemia, hepatopatía, Na ≤ 120).
+5. Si te pasas: para el tratamiento activo y, con un experto, vuelve a bajar el sodio con desmopresina y agua libre.
+6. Causa con osmolalidad y sodio en orina, volemia y tiazidas. Síntomas graves: ingreso con monitorización estrecha.
+
+La Ficha 22 completa, en el carrusel.
+
+Fuentes:
+1. Barajas Galindo DE, Ruiz-Sánchez JG, Fernández Martínez A, et al. Consensus document on the management of hyponatraemia of the Acqua Group of the Spanish Society of Endocrinology and Nutrition. Endocrinol Diabetes Nutr. 2023;70(Suppl 1):7-26. doi:10.1016/j.endien.2022.11.006
+2. Runkle I, Villabona C, Navarro A, et al. Tratamiento de la hiponatremia secundaria al síndrome de secreción inadecuada de la hormona antidiurética: algoritmo multidisciplinar. Nefrologia. 2014;34(4):439-50. doi:10.3265/Nefrologia.pre2014.Apr.12220
+3. Spasovski G, Vanholder R, Allolio B, et al. Clinical practice guideline on diagnosis and treatment of hyponatraemia. Eur J Endocrinol. 2014;170(3):G1-47. doi:10.1530/EJE-13-1020
+4. Baek SH, Jo YH, Ahn S, et al. Risk of overcorrection in rapid intermittent bolus vs slow continuous infusion therapies of hypertonic saline for patients with symptomatic hyponatremia: the SALSA randomized clinical trial. JAMA Intern Med. 2021;181(1):81-92. doi:10.1001/jamainternmed.2020.5519
+
+Contenido formativo para profesionales sanitarios. No sustituye a los protocolos de tu centro ni al juicio clínico.
+
+Envíaselo a tu R1.
+
+#medicinadeurgencias #urgencias #MIR #residentes #hiponatremia

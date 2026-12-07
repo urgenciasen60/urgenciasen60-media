@@ -1,0 +1,23 @@
+Melenas, estable y Blatchford 0-1: la endoscopia puede ser ambulatoria. No toda hemorragia digestiva alta se endoscopia esta noche.
+
+HDA en Urgencias, en 6 decisiones:
+1. Estabiliza primero: dos vías gruesas y cristaloides. Sin sonda nasogástrica de rutina ni ácido tranexámico.
+2. Transfusión restrictiva: Hb ≤ 7 g/dl, objetivo 7-9 g/dl. Con cardiopatía, umbral más alto; se individualiza.
+3. Glasgow-Blatchford antes de la endoscopia: 0 (guía española) o ≤ 1 (ESGE), alta con endoscopia ambulatoria.
+4. IBP IV antes de la endoscopia (bolo 80 mg + 8 mg/h), sin que la retrase. Endoscopia en ≤ 24 h tras reanimar; inestable pese a reanimar, lo antes posible.
+5. ¿Cirrótico? Vasoactivo (terlipresina o somatostatina) y ceftriaxona 1 g/24 h desde la sospecha; endoscopia en ≤ 12 h.
+6. Anticoagulados: retira el anticoagulante; con AVK e inestabilidad, vitamina K IV + complejo protrombínico. La AAS en prevención secundaria no se suspende.
+
+La Ficha 19 completa, en el carrusel.
+
+Fuentes:
+1. García-Iglesias P, Botargues JM, Feu Caballé F, et al. Management of non variceal upper gastrointestinal bleeding: position statement of the Catalan Society of Gastroenterology. Gastroenterol Hepatol. 2017;40(5):363-74. doi:10.1016/j.gastrohep.2016.11.009
+2. Gralnek IM, Stanley AJ, Morris AJ, et al. Endoscopic diagnosis and management of nonvariceal upper gastrointestinal hemorrhage (NVUGIH): ESGE Guideline - Update 2021. Endoscopy. 2021;53(3):300-32. doi:10.1055/a-1369-5274
+3. de Franchis R, Bosch J, Garcia-Tsao G, et al. Baveno VII - Renewing consensus in portal hypertension. J Hepatol. 2022;76(4):959-74. doi:10.1016/j.jhep.2021.12.022
+4. European Association for the Study of the Liver. EASL Clinical Practice Guidelines for the management of patients with decompensated cirrhosis. J Hepatol. 2018;69(2):406-60. doi:10.1016/j.jhep.2018.03.024
+
+Contenido formativo para profesionales sanitarios. No sustituye a los protocolos de tu centro ni al juicio clínico.
+
+Guárdalo para tu próxima guardia.
+
+#medicinadeurgencias #urgencias #MIR #residentes #hemorragiadigestiva

@@ -48,15 +48,15 @@ El estilo es siempre el mismo (amarillo, negro y rojo; Anton e Inter; portada am
 | 14 | Vértigo periférico frente a central (HINTS) | Ficha | Ficha 13 (planning), pendiente de revisión |
 | 15 | SCACEST | Ficha | Ficha 14 (planning), pendiente de revisión |
 | 16 | Cetoacidosis diabética | Ficha | Ficha 15 (planning), pendiente de revisión |
-| 17 | Crisis epiléptica y estatus | Ficha | Ficha 16 (planning), pendiente de revisión |
+| 17 | Crisis epiléptica y estatus | Ficha | Ficha 16 rehecha como crisis convulsiva (primera crisis), pendiente de revisión (7/12); estado epiléptico aplazado por Eduardo (6/12) |
 | 18 | Infección urinaria y pielonefritis | Ficha | Ficha 17 (planning), pendiente de revisión (27/11) |
 | 19 | Tromboembolismo pulmonar | Ficha | Ficha 18 (planning), pendiente de revisión (4/12) |
-| 20 | Hemorragia digestiva alta | Ficha | |
+| 20 | Hemorragia digestiva alta | Ficha | Ficha 19, pendiente de revisión (7/12) |
 | 21 | Crisis hipertensiva frente a emergencia hipertensiva | Ficha | |
 | 22 | Gasometría en 5 pasos | Prueba | |
-| 23 | Agitación psicomotriz | Ficha | |
-| 24 | Neumonía: gravedad y destino | Ficha | |
-| 25 | Hiponatremia | Ficha | |
+| 23 | Agitación psicomotriz | Ficha | Ficha 20, pendiente de revisión (7/12) |
+| 24 | Neumonía: gravedad y destino | Ficha | Ficha 21, pendiente de revisión (7/12) |
+| 25 | Hiponatremia | Ficha | Ficha 22, pendiente de revisión (7/12) |
 | 26 | Shock: abordaje inicial | Ficha | |
 | 27 | Taquicardia supraventricular | Ficha | |
 | 28 | Bradicardia sintomática | Ficha | |

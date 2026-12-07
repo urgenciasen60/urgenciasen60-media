@@ -50,8 +50,13 @@ Ritmo de publicación: lunes, miércoles y viernes (Europe/Madrid), en Instagram
 | 16 | Estado epiléptico y primera crisis + reel | `borradores/estado-epileptico/` | **Aplazada (Eduardo, 6/12): el estado epiléptico se deja por ahora.** Antes va una ficha de la crisis convulsiva «normal» (primera crisis, diagnóstico diferencial y qué hacer en Urgencias): producir como ficha nueva a partir del contenido de este borrador, sin su parte de estado epiléptico. Sin reel de estado epiléptico | Planning: mié 23/12 (IG y TikTok 12:00) para la ficha de crisis convulsiva, si Eduardo la valida antes del vie 18/12 |
 | 17 | Pielonefritis e ITU febril (clasificación EAU 2025: localizada o sistémica) + reel | `borradores/pielonefritis/` | Pendiente de revisión (27/11) | Planning: mié 30/12 |
 | 18 | TEP: probabilidad, dímero D ajustado a la edad, gravedad y destino (7 diapos + reel de 24 s; CTA A «Envíaselo a tu R1»; gancho del reel: fórmula 1) | `borradores/tep/` | Pendiente de revisión (4/12) | Planning: lun 4/1/2027 (IG 12:00, TikTok 18:00, prueba de hora); reel mar 5/1 21:00 |
+| 16 (nueva) | Crisis convulsiva en Urgencias: primera crisis, crisis o síncope, provocada, TC, RACESUR y alta (7 diapos; sin estado epiléptico; CTA A; gancho de reel propuesto: fórmula 2; reel sin montar) | `borradores/crisis-convulsiva/` | Pendiente de revisión (7/12; encargo de Eduardo del 6/12) | Planning: mié 23/12 (IG y TT 12:00); OK antes del vie 18/12 |
+| 19 | Hemorragia digestiva alta: Hb 7, Glasgow-Blatchford, IBP, varices, anticoagulados (7 diapos; CTA B; gancho de reel: fórmula 1; reel sin montar) | `borradores/hda/` | Pendiente de revisión (7/12) | Planning: lun 4/1/2027 (IG 18:00, TT 12:00) |
+| 20 | Agitación psicomotriz: desescalada, causa orgánica, fármaco según escenario, dosis IM, contención (7 diapos; CTA A; gancho de reel: fórmula 2; reel sin montar) | `borradores/agitacion/` | Pendiente de revisión (7/12) | Planning: vie 8/1/2027 |
+| 21 | Neumonía adquirida en la comunidad: gravedad y destino (7 diapos; CTA B; gancho de reel: fórmula 1; reel sin montar) | `borradores/neumonia/` | Pendiente de revisión (7/12) | Planning: lun 11/1/2027 |
+| 22 | Hiponatremia: síntomas y tiempo, bolos de salino al 3 %, techo de corrección (7 diapos; CTA A; gancho de reel: fórmula 2; reel sin montar) | `borradores/hiponatremia/` | Pendiente de revisión (7/12) | Planning: mié 13/1/2027 |
 
-Próximo número libre: Ficha 19 (según `PLANNING.md`; borradores; al publicarse se renumeran por orden: la siguiente publicada tras la 09 será la 10), Técnica 03, Guía 03, Paper 02. Las dudas clínicas de cada borrador están en `borradores/REVISION.md`.
+Próximo número libre: Ficha 23 (según `PLANNING.md`; borradores; al publicarse se renumeran por orden: la siguiente publicada tras la 09 será la 10), Técnica 03, Guía 03, Paper 02. Las dudas clínicas de cada borrador están en `borradores/REVISION.md`.
 
 ## Aviso del 18/11/2026 (ejecución programada)
 - Ninguna pieza en estado «Aprobada» sin programar. Publicaciones cubiertas hasta el jue 26/11 (reel de hipoglucemia). **Desde el vie 27/11 no hay nada aprobado.**
@@ -75,10 +80,9 @@ Próximo número libre: Ficha 19 (según `PLANNING.md`; borradores; al publicars
 - Cubierto hasta el **mié 9/12** (MIR 06); después, solo la Guía 02 (dom 20/12) y su reel (dom 27/12). **Desde el jue 10/12 hasta el 19/12 no hay nada programado de esta cola** y Eduardo viaja del 9 al 13/12.
 - Con 15 piezas pendientes de revisión (16 con esta), esta semana se produce solo una: Ficha 18 (TEP), siguiente de la Fase A. Primera pieza con el CTA único (variante A) en imagen y pie.
 
-## Encargo de Eduardo para la ejecución del vie 11/12/2026 (pedido el 6/12)
-- **Primero:** la ficha nueva de crisis convulsiva «normal» (primera crisis, diagnóstico diferencial y qué hacer en Urgencias), según la fila de la Ficha 16. Sin la parte de estado epiléptico.
-- **Además, al menos otras 4 piezas nuevas** (5 en total como mínimo). Eduardo prefiere llevar mucho adelanto: desde ahora cada ejecución semanal produce al menos 5 piezas, aunque haya muchas pendientes de revisión.
-- Huecos del calendario sin pieza hecha (`claude/planning-diario-diciembre`): MIR 09, 10 y 11, Ficha 19 HDA y Paper 01. Siguientes de la Fase A tras el TEP: HDA, gasometría en 5 pasos, agitación psicomotriz y neumonía (la crisis hipertensiva ya la cubre la Ficha 08).
+## Encargo de Eduardo del 6/12/2026 (adelantado al lun 7/12 a petición suya)
+- Eduardo pidió la ficha nueva de crisis convulsiva «normal» (primera crisis, diagnóstico diferencial y qué hacer en Urgencias, sin estado epiléptico) y al menos otras 4 piezas. El 7/12 pidió adelantarlo y hacerlo ese mismo día: **queda hecho el 7/12** (ver filas de las Fichas 16 y 19-22).
+- La ejecución del vie 11/12 y las siguientes siguen la regla normal de la tarea (2 o 3 piezas), salvo que Eduardo pida otra cosa.
 
 **Planning vigente:** `PLANNING.md` (versión 5, 25/11/2026), copia en el proyecto (`planning-publicaciones`). Manda sobre cualquier plan anterior de este archivo.
 

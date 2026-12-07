@@ -1,0 +1,23 @@
+Al paciente agitado no hay que dormirlo: hay que calmarlo. Y antes de etiquetarlo como psiquiátrico, glucemia y saturación.
+
+Agitación psicomotriz en Urgencias, en 6 decisiones:
+1. Seguridad y desescalada verbal primero: entorno tranquilo, una sola voz, frases cortas.
+2. Busca causa orgánica: hipoglucemia, hipoxia, delirium, intoxicación o abstinencia, TCE. Si no puedes descartarla, asume que es orgánica.
+3. Si colabora, vía oral antes que la inyección.
+4. Fármaco según el escenario: benzodiacepina en estimulantes y abstinencia alcohólica; haloperidol en la intoxicación etílica; antipsicótico (a dosis baja si hay delirium) en delirium y psicosis.
+5. IM: haloperidol 5 mg (ECG, no si QT largo), olanzapina 10 mg (sin benzodiacepina parenteral en la hora siguiente) o midazolam 5 mg vigilando la ventilación. En el anciano, dosis más bajas.
+6. Contención mecánica solo como último recurso, explicando el motivo y con vigilancia estrecha.
+
+La Ficha 20 completa, en el carrusel.
+
+Fuentes:
+1. Vieta E, Garriga M, Cardete L, et al. Protocol for the management of psychiatric patients with psychomotor agitation. BMC Psychiatry. 2017;17(1):328. doi:10.1186/s12888-017-1490-0
+2. Wilson MP, Pepper D, Currier GW, et al. The psychopharmacology of agitation: consensus statement of the American Association for Emergency Psychiatry Project BETA Psychopharmacology Workgroup. West J Emerg Med. 2012;13(1):26-34. doi:10.5811/westjem.2011.9.6866
+3. National Institute for Health and Care Excellence. Violence and aggression: short-term management in mental health, health and community settings (NG10). London: NICE; 2015.
+4. American College of Emergency Physicians Clinical Policies Subcommittee on Severe Agitation; Thiessen MEW, Godwin SA, et al. Clinical policy: critical issues in the evaluation and management of adult out-of-hospital or emergency department patients presenting with severe agitation. Ann Emerg Med. 2024;83(1):e1-e30. doi:10.1016/j.annemergmed.2023.09.010
+
+Contenido formativo para profesionales sanitarios. No sustituye a los protocolos de tu centro ni al juicio clínico.
+
+Envíaselo a tu R1.
+
+#medicinadeurgencias #urgencias #MIR #residentes #agitacion

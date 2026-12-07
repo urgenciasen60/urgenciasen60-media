@@ -1,0 +1,24 @@
+CURB-65 de 0 o 1 no significa alta: con SatO2 < 90 %, derrame, sepsis o sin cuidador, la neumonía ingresa.
+
+NAC en Urgencias, en 6 decisiones:
+1. La escala apoya, no decide: CURB-65 0-1 o PSI I-II, domicilio posible; 2 o PSI III, observación o ingreso; 3 o más, planta y valorar UCI.
+2. Ingresa aunque la escala sea baja si hay hipoxemia, multilobar o derrame, sepsis, comorbilidad descompensada, PCT ≥ 1, lactato ≥ 2, intolerancia oral o falta de cuidador.
+3. UCI: 1 criterio mayor IDSA/ATS (ventilación mecánica o vasopresores) o 3 menores.
+4. Rx a todos. Si ingresa: hemocultivos y antigenurias; no retrasan el antibiótico.
+5. Primera dosis en Urgencias. Casa: amoxicilina + azitromicina. Planta o UCI: ceftriaxona + azitromicina.
+6. Cinco días si 48 h sin fiebre y estable. Corticoide: no en la no grave; en la grave, valóralo (no en gripe).
+
+La Ficha 21 completa, en el carrusel.
+
+Fuentes:
+1. Menéndez R, Cilloniz C, España PP, et al. Neumonía adquirida en la comunidad. Normativa de la Sociedad Española de Neumología y Cirugía Torácica (SEPAR). Actualización 2020. Arch Bronconeumol. 2020;56(Supl 1):1-10. doi:10.1016/j.arbres.2020.01.014
+2. Julián-Jiménez A, Adán Valero I, Beteta López A, et al. Recomendaciones para la atención del paciente con neumonía adquirida en la comunidad en los Servicios de Urgencias. Rev Esp Quimioter. 2018;31(2):186-202. PMID: 29619807
+3. Martin-Loeches I, Torres A, Nagavci B, et al. ERS/ESICM/ESCMID/ALAT guidelines for the management of severe community-acquired pneumonia. Intensive Care Med. 2023;49(6):615-32. doi:10.1007/s00134-023-07033-8
+4. Dequin PF, Meziani F, Quenot JP, et al. Hydrocortisone in severe community-acquired pneumonia. N Engl J Med. 2023;388(21):1931-41. doi:10.1056/NEJMoa2215145
+5. Jones BE, Ramirez JA, Oren E, et al. Diagnosis and management of community-acquired pneumonia. An official American Thoracic Society clinical practice guideline. Am J Respir Crit Care Med. 2026;212(1):24-44. doi:10.1164/rccm.202507-1692ST
+
+Contenido formativo para profesionales sanitarios. No sustituye a los protocolos de tu centro ni al juicio clínico.
+
+Guárdalo para tu próxima guardia.
+
+#medicinadeurgencias #urgencias #MIR #residentes #neumonia
