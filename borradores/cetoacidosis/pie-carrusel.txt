@@ -1,0 +1,19 @@
+En la cetoacidosis, antes de la insulina, mira el potasio: con K < 3,5 la insulina espera y primero repones.
+
+Cetoacidosis diabética en Urgencias, en 5 pasos:
+1. Diagnóstico D + K + A: glucemia ≥ 200 mg/dl o diabetes conocida, cetonemia ≥ 3 mmol/l y pH < 7,3 o bicarbonato < 18. Con iSGLT2 puede llegar con glucemia normal.
+2. Gravedad por pH, bicarbonato, cetonemia y consciencia. La grave va a UCI.
+3. Suero primero: salino o balanceado, 500-1000 ml/h las primeras 2-4 h; glucosado cuando la glucemia baja de 250.
+4. Potasio antes de empezar la insulina: por debajo de 3,5, la insulina espera.
+5. Insulina IV 0,1 U/kg/h, se baja a 0,05 con glucemia < 250 y se mantiene la basal. Resuelta con cetonemia < 0,6 y pH ≥ 7,3 o bicarbonato ≥ 18.
+
+Las cifras y la Ficha 15 completa, en el carrusel.
+
+Fuente:
+1. Umpierrez GE, Davis GM, ElSayed NA, Fadini GP, Galindo RJ, Hirsch IB, et al. Hyperglycemic crises in adults with diabetes: a consensus report. Diabetes Care. 2024;47(8):1257-75. doi:10.2337/dci24-0032
+
+Contenido formativo para profesionales sanitarios. No sustituye a los protocolos de tu centro ni al juicio clínico.
+
+Guárdalo para tu próxima guardia.
+
+#cetoacidosis #diabetes #urgencias #medicinadeurgencias #MIR

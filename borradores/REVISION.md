@@ -205,6 +205,7 @@ Dudas:
 - Discrepancias con JBDS: bicarbonato diagnóstico < 15 (JBDS) frente a < 18; 1 l en la primera hora (JBDS) frente a 500–1000 ml/h 2–4 h; potasio 40 mmol/l si 3,5–5,5 (JBDS) frente a 20–30 mmol/l si < 5. ¿Cuál usáis en vuestra urgencia?
 - Bicarbonato si pH < 7,0: el consenso da 100 mmol en 400 ml cada 2 h; no se ha puesto la dosis.
 - Pauta SC en la CAD leve-moderada: sin dosis en la fuente; no incluida.
+- 7/12 (Eduardo): se sigue ADA 2024 (no JBDS). Aplicado: portada «Mira el potasio antes de la insulina», consciencia moderada «alerta o somnoliento», bolo «IM o IV», balanceado «resuelve antes», CTA B. Pauta SC e ICU por desencadenante: no añadidas.
 
 ## Ficha 16 · Estado epiléptico (`estado-epileptico/`)
 Fuentes: García Morales I, et al. Documento de consenso para el tratamiento del paciente con crisis epiléptica urgente (SEEP-SEN-SEMES). Emergencias. 2020;32:353-62. Alonso Avilés R, et al. Manejo del estado epiléptico en urgencias. Emergencias. 2026;38:200-8. doi:10.55633/s3me/045.2026. Kapur J, et al. ESETT. N Engl J Med. 2019;381:2103-13. doi:10.1056/NEJMoa1905795. Orden PRE/2356/2010 (conducción).
