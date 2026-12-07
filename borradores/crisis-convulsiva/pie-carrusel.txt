@@ -1,12 +1,11 @@
 Primera crisis no provocada que ya ha cedido: no se empieza el antiepiléptico ni se da benzodiacepina. Se busca la causa.
 
-Crisis convulsiva en Urgencias, en 6 decisiones:
+Crisis convulsiva en Urgencias, en 5 decisiones:
 1. ¿Crisis o síncope? Desencadenante, mordedura en la punta y recuperación en segundos orientan a síncope. ECG a todos. Ojos cerrados: piensa en crisis psicógena.
 2. ¿Provocada? Glucemia, iones, alcohol (7–48 h tras la última toma), TCE o ictus en la primera semana, tóxicos. Se trata la causa.
-3. TC urgente si hay focalidad nueva, no recupera la conciencia, TCE, anticoagulación, fiebre o cefalea persistente, cáncer o inmunodepresión.
+3. Glucemia capilar, iones, función renal, ECG y test de embarazo. TC urgente si hay focalidad nueva, no recupera la conciencia, TCE, anticoagulación, fiebre o cefalea persistente, cáncer o inmunodepresión.
 4. Primera crisis no provocada y recuperada: sin antiepiléptico de entrada.
-5. RACESUR: 0–1 alta, 2 seguimiento en 48–72 h u observación, 3 ingreso u observación.
-6. Al alta: Neurología preferente, EEG y sin conducir en 6 meses (turismo).
+5. Destino con RACESUR: 0–1 alta, 2 seguimiento en 48–72 h u observación, 3 ingreso u observación. Al alta, Neurología preferente, EEG y sin conducir en 6 meses (turismo).
 
 Si dura 5 minutos o más es estado epiléptico: tendrá su propia ficha.
 
@@ -18,6 +17,8 @@ Fuentes:
 3. Mercadé Cerdá JM, et al. Guía oficial de la SEN de práctica clínica en epilepsia. Neurología. 2016;31(2):121-9. doi:10.1016/j.nrl.2013.12.008
 4. Brignole M, et al. 2018 ESC Guidelines for the diagnosis and management of syncope. Eur Heart J. 2018;39(21):1883-948. doi:10.1093/eurheartj/ehy037
 5. Beghi E, et al. Recommendation for a definition of acute symptomatic seizure. Epilepsia. 2010;51(4):671-5. doi:10.1111/j.1528-1167.2009.02285.x
+6. National Institute for Health and Care Excellence. Epilepsies in children, young people and adults (NG217). London: NICE; 2022.
+7. Huff JS, et al. Clinical policy: critical issues in the evaluation and management of adult patients presenting to the emergency department with seizures. Ann Emerg Med. 2014;63(4):437-47. doi:10.1016/j.annemergmed.2014.01.018
 
 Contenido formativo para profesionales sanitarios. No sustituye a los protocolos de tu centro ni al juicio clínico.
 

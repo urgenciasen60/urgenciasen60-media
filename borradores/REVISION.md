@@ -109,7 +109,7 @@ Dudas para Eduardo:
 
 Nota de diseño común: siguiendo `TEMARIO.md`, las franjas van por color de urgencia (ictus naranja, IC aguda roja, EPOC verde). Las fichas anteriores llevan todas la roja: ¿mantenemos el código de colores o volvemos a la roja para todas?
 
-**Decidido (Eduardo, 5/12):** franja roja en todas las fichas clínicas. Ficha 10 cambiada (carrusel y reel). Pendiente: Ficha 17 pielonefritis (sigue en verde, `tools/pielonefritis.py`): cambiarla a roja cuando se revise.
+**Decidido (Eduardo, 5/12):** franja roja en todas las fichas clínicas. Ficha 10 cambiada (carrusel y reel). 7/12: Eduardo lo reitera («roja en todas»); pasadas a rojo las Fichas 16 crisis convulsiva, 17 pielonefritis, 20 agitación y 21 neumonía. No usar código de colores por gravedad.
 
 ## Ficha 11 · Código ictus (`codigo-ictus/`)
 Fuentes (texto completo): Ministerio de Sanidad. Estrategia en Ictus del SNS. Actualización 2024 (activación, Rec. 5; tiempos, Rec. 6 y p. 74). Berge E, et al. ESO guidelines on intravenous thrombolysis for acute ischaemic stroke. Eur Stroke J. 2021;6(1):I-LXII. doi:10.1177/2396987321989865. Alamowitch S, et al. ESO expedited recommendation on tenecteplase. Eur Stroke J. 2023;8(1):8-54. doi:10.1177/23969873221150022. Turc G, et al. ESO-ESMINT guidelines on mechanical thrombectomy. J Neurointerv Surg. 2019. doi:10.1136/neurintsurg-2018-014569. Prabhakaran S, et al. 2026 Guideline for the Early Management of Patients With Acute Ischemic Stroke. Stroke. 2026;57(8):e316-e436. doi:10.1161/STR.0000000000000513. RACE: Pérez de la Ossa N, et al. Stroke. 2014;45(1):87-91. doi:10.1161/STROKEAHA.113.003071.
@@ -467,3 +467,10 @@ Detalle completo en `borradores/hiponatremia/DUDAS.md`.
 5. Desmopresina proactiva (pauta «clamp»): no aparece en las fuentes leídas; no se incluye.
 6. No he incluido la diuresis acuosa tras reponer volemia o retirar la tiazida como causa de sobrecorrección: no la he verificado en el texto leído [VERIFICAR DATO CLÍNICO]. ¿La añadimos al pie o al reel?
 7. «Tiazidas: retíralas» se apoya en MIR 05 y en la SEEN (fármaco causante); confirma que te parece bien formulado así.
+
+
+## Revisión 7/12 de las Fichas 16 (crisis convulsiva) y 17 (pielonefritis): decisiones de Eduardo
+Informe en el proyecto: `claude/revision-fichas-16-17.md`.
+- Ficha 17, tratamiento oral: primera opción ceftriaxona IV (una dosis) + cefalosporina oral; quinolona solo dirigida.
+- Ficha 17, urosepsis y BLEE: «revisa la guía del hospital». Guía antimicrobiana HUPM/San Carlos (guia.implemento.es, «Infecciones urinarias», leída en resumen, no literal): oral cefuroxima 500 mg/12 h o cefixima 400 mg/24 h, 7 días; ingreso ceftriaxona 1-2 g/24 h; riesgo de BLEE o sepsis: + amikacina 15 mg/kg/día o pip-tazo 4 g/8 h; shock: meropenem 1 g/8 h + vancomicina; alergia: aztreonam + amikacina; prostatitis 2 semanas con quinolona, 4 con otro; riesgo BLEE: contacto sanitario, antibiótico IV en 90 días, colonización. Cefpodoxima y ceftibuteno, retirados de la ficha (la guía no los cita).
+- Dudas que siguen: dosis de la guía HUPM sin cotejar con el texto literal; RACESUR y criterios de TC (Ficha 16) como estaban.

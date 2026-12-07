@@ -1,11 +1,11 @@
 """Ficha 20 · Agitación psicomotriz en Urgencias (borrador 7/12/2026).
 Fuentes: protocolo español (Vieta E, et al. BMC Psychiatry 2017, basado en el consenso de Garriga M, et al. 2016),
 Project BETA (Wilson MP, et al. West J Emerg Med 2012), NICE NG10 2015, ACEP 2023 (Ann Emerg Med 2024),
-fichas técnicas de haloperidol y olanzapina IM y midazolam (CIMA, AEMPS). Franja naranja.
+fichas técnicas de haloperidol y olanzapina IM y midazolam (CIMA, AEMPS). Franja roja (7/12).
 CTA de la prueba del 1/12: variante A («Envíaselo a tu R1»).
 python3 tools/agitacion.py <dir_salida>"""
 from _comun_2511 import *
-T="AGITACIÓN"; N=7; O="#F28C00"   # franja naranja
+T="AGITACIÓN"; N=7; O=R   # franja roja (decisión de Eduardo 5/12, reiterada 7/12)
 CTA="Envíaselo a tu R1 →"
 KW=dict(strip=O)
 pg=lambda *a,**k: page(*a,**KW,**k)

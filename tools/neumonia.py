@@ -1,11 +1,11 @@
 """Ficha 21 · Neumonía adquirida en la comunidad: gravedad y destino (borrador 7/12/2026).
 Fuentes: SEPAR 2020 (Menéndez R, Arch Bronconeumol: pautas y duración), SEMES/INFURG (Julián-Jiménez A, Rev Esp Quimioter 2018:
 escalas, PSI modificado, biomarcadores, pruebas), ERS/ESICM/ESCMID/ALAT 2023 (NAC grave), CAPE COD (Dequin PF, NEJM 2023),
-ATS 2025 (Jones BE: corticoides y duración) y ATS/IDSA 2019 (Metlay JP). Franja verde: frecuente.
+ATS 2025 (Jones BE: corticoides y duración) y ATS/IDSA 2019 (Metlay JP). Franja roja (7/12).
 CTA de la prueba del 1/12: variante B («Guárdalo para tu próxima guardia»).
 python3 tools/neumonia.py <dir_salida>"""
 from _comun_2511 import *
-T="NEUMONÍA"; N=7; V="#1E8C45"   # franja verde: frecuente
+T="NEUMONÍA"; N=7; V=R   # franja roja (decisión de Eduardo 5/12, reiterada 7/12)
 CTA="Guárdalo para tu próxima guardia →"
 KW=dict(strip=V)
 pg=lambda *a,**k: page(*a,**KW,**k)
