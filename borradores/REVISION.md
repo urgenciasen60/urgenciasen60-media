@@ -303,7 +303,7 @@ Portadas con imagen real CC BY descargada desde el PC con permiso de Eduardo (co
 
 
 ## Ficha 16 (nueva) · Crisis convulsiva (`crisis-convulsiva/`), 7/12
-Detalle completo en `borradores/crisis-convulsiva/DUDAS.md`.
+Detalle completo en `crisis-convulsiva/DUDAS.md`.
 
 # Ficha 16 · Crisis convulsiva (`crisis-convulsiva/`) · 7/12/2026
 

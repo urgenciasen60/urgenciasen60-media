@@ -50,7 +50,7 @@ OVL += [(png("p1", paso("1 · POSICIÓN Y COMPRESIÓN")), 0.2, 10.0), (png("p2",
         (png("p5", paso("5 · TAPONA")), 30.5, 50.0), (png("pm", paso("MATERIAL")), 10.0, 14.5),
         (png("m1", marca("tipo Merocel®")), 36.5, 41.0), (png("m2", marca("tipo Spongostan® · Surgicel®")), 41.0, 45.5),
         (png("m3", marca("tipo Rapid Rhino®")), 45.5, 50.0), (png("m4", marca("varillas tipo Argenpal®")), 24.5, 26.2)]
-FICHA = f"{REPO}/borradores/tecnica-epistaxis/urgenciasen60-tecnica-epistaxis-7.jpg"
+FICHA = f"{REPO}/tecnica-epistaxis/urgenciasen60-tecnica-epistaxis-7.jpg"
 # (tipo, fuente, inicio, fin, nº de fotogramas de la fuente)
 SEG = [("seq", f"{S}/f_postura/%03d.jpg", 0.0, 5.0, 150), ("seq", f"{S}/f_pinza/%03d.jpg", 5.0, 10.0, 150),
        ("anim", f"{M}/f_mesa/%03d.jpg", 10.0, 14.5, 18), ("seq", f"{S}/f_algodon/%03d.jpg", 14.5, 19.5, 150),

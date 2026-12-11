@@ -49,7 +49,7 @@ OVL += [(png("k_tit", key("EPISTAXIS")), 0, 4.5), (png("k_pos", key("POSICIÓN")
         (png("k_4", key("4 · CAUTERIZA")), 37.0, 43.5), (png("p_4", pill("Solo el punto · un solo lado")), 37.0, 43.5),
         (png("k_5", key("5 · TAPONA")), 43.5, 51.5), (png("p_5", pill("Paralelo al suelo de la fosa")), 43.5, 51.5),
         (png("k_orl", key("AVISA A ORL")), 51.5, 55.0)]
-FICHA = f"{REPO}/borradores/tecnica-epistaxis/urgenciasen60-tecnica-epistaxis-7.jpg"
+FICHA = f"{REPO}/tecnica-epistaxis/urgenciasen60-tecnica-epistaxis-7.jpg"
 SEG = [("anim", f"{E}/f_intro/%03d.jpg", 0, 4.5, 30), ("still", f"{E}/s_perfil.jpg", 4.5, 11.0, 0),
        ("anim", f"{E}/f_pinza/%03d.jpg", 11.0, 19.0, 30), ("anim", f"{E}/f_crayos/%03d.jpg", 19.0, 25.0, 30),
        ("anim", f"{E}/f_algodon/%03d.jpg", 25.0, 31.0, 30), ("anim", f"{E}/f_crinos/%03d.jpg", 31.0, 37.0, 30),
