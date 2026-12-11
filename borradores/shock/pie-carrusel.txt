@@ -1,0 +1,21 @@
+Tensión normal y en shock: piel moteada, poca diuresis o confusión con lactato > 2. La hipotensión no es requisito.
+
+Shock indiferenciado en Urgencias, en 5 decisiones:
+1. Reconócelo por las tres ventanas (piel, riñón, cerebro) y el lactato, no solo por la presión.
+2. ¿Qué tipo? Hipovolémico, distributivo, cardiogénico u obstructivo. Si no está claro, ecografía a pie de cama antes que nada invasivo.
+3. Fluidos con prueba: 500 ml en menos de 30 min y reevaluar. Cristaloide balanceado; en el TCE grave, salino. En sepsis, la guía española individualiza el volumen; la SSC propone al menos 30 ml/kg.
+4. Noradrenalina precoz, en la primera hora si no responde. Por vía periférica es válida al inicio: no esperes a la vía central. Objetivo inicial: PAM ≥ 65 mmHg.
+5. Trata la causa que no espera: descomprime, drena, reperfunde o adrenalina IM. Trauma sin TCE: PAS 80-90 hasta controlar el sangrado.
+
+La Ficha 23 completa, en el carrusel.
+
+Fuentes:
+1. Julián-Jiménez A, et al. Recomendaciones del GT-LATINFURG para la identificación y el manejo inicial del paciente con infección grave y sepsis en los servicios de urgencias. Emergencias. 2026;38:27-63. doi:10.55633/s3me/005.2026
+2. Cecconi M, De Backer D, Antonelli M, et al. Consensus on circulatory shock and hemodynamic monitoring. Task force of the European Society of Intensive Care Medicine. Intensive Care Med. 2014;40(12):1795-815. doi:10.1007/s00134-014-3525-z
+3. Rossaint R, Afshari A, Bouillon B, et al. The European guideline on management of major bleeding and coagulopathy following trauma: sixth edition. Crit Care. 2023;27(1):80. doi:10.1186/s13054-023-04327-7
+
+Contenido formativo para profesionales sanitarios. No sustituye a los protocolos de tu centro ni al juicio clínico.
+
+Guárdalo para tu próxima guardia.
+
+#medicinadeurgencias #urgencias #MIR #residentes #shock

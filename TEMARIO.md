@@ -52,13 +52,13 @@ El estilo es siempre el mismo (amarillo, negro y rojo; Anton e Inter; portada am
 | 18 | Infección urinaria y pielonefritis | Ficha | Ficha 17 (planning), pendiente de revisión (27/11) |
 | 19 | Tromboembolismo pulmonar | Ficha | Ficha 18 (planning), pendiente de revisión (4/12) |
 | 20 | Hemorragia digestiva alta | Ficha | Ficha 19, pendiente de revisión (7/12) |
-| 21 | Crisis hipertensiva frente a emergencia hipertensiva | Ficha | |
+| 21 | Crisis hipertensiva frente a emergencia hipertensiva | Ficha | Cubierto por la Ficha 08 (HTA, publicada 4/12) |
 | 22 | Gasometría en 5 pasos | Prueba | |
 | 23 | Agitación psicomotriz | Ficha | Ficha 20, pendiente de revisión (7/12) |
 | 24 | Neumonía: gravedad y destino | Ficha | Ficha 21, pendiente de revisión (7/12) |
 | 25 | Hiponatremia | Ficha | Ficha 22, pendiente de revisión (7/12) |
-| 26 | Shock: abordaje inicial | Ficha | |
-| 27 | Taquicardia supraventricular | Ficha | |
+| 26 | Shock: abordaje inicial | Ficha | Ficha 23, pendiente de revisión (11/12) |
+| 27 | Taquicardia supraventricular | Ficha | Ficha 24, pendiente de revisión (11/12) |
 | 28 | Bradicardia sintomática | Ficha | |
 | 29 | Secuencia de intubación rápida | Técnica | |
 | 30 | Traumatismo craneoencefálico: a quién hacer TC | Ficha | |

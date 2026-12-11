@@ -1,0 +1,22 @@
+TSV estable: antes de la adenosina, Valsalva modificada. Sopla 15 s, túmbalo y piernas arriba 15 s: convierte más del doble.
+
+Taquicardia supraventricular de QRS estrecho en Urgencias, en 5 decisiones:
+1. ¿Inestable? Shock, síncope, isquemia o insuficiencia cardiaca: cardioversión sincronizada (70-120 J) con sedación.
+2. Estable: ECG de 12 derivaciones en taquicardia y Valsalva modificada (40 mmHg 15 s semisentado, después tumbado con piernas a 45° 15 s).
+3. Adenosina si no revierte: 6 mg, luego 12 mg y valorar 18 mg, en bolo rápido con lavado y tira de ECG registrando. En asma grave, mejor verapamilo.
+4. Alternativas: verapamilo o diltiazem IV en 2 min, salvo hipotensión, FEVI < 40 %, sospecha de TV o preexcitación. Amiodarona y digoxina ya no figuran en la TSV de QRS estrecho.
+5. Al revertir, ECG en sinusal: busca la onda delta. Si se repite o hay preexcitación, a cardiología.
+
+La Ficha 24 completa, en el carrusel.
+
+Fuentes:
+1. Brugada J, Katritsis DG, Arbelo E, et al. 2019 ESC Guidelines for the management of patients with supraventricular tachycardia. Eur Heart J. 2020;41(5):655-720. doi:10.1093/eurheartj/ehz467
+2. Grupo de Trabajo de la SEC para la guía ESC 2019 sobre TSV. Comentarios a la guía ESC 2019 sobre el tratamiento de pacientes con taquicardia supraventricular. Rev Esp Cardiol. 2020;73(6):445-51. doi:10.1016/j.rec.2019.12.024
+3. Appelboam A, Reuben A, Mann C, et al. Postural modification to the standard Valsalva manoeuvre for emergency treatment of supraventricular tachycardias (REVERT): a randomised controlled trial. Lancet. 2015;386(10005):1747-53. doi:10.1016/S0140-6736(15)61485-4
+4. Soar J, Böttiger BW, Carli P, et al. European Resuscitation Council Guidelines 2025 Adult Advanced Life Support. Resuscitation. 2025;215 Suppl 1:110769. doi:10.1016/j.resuscitation.2025.110769
+
+Contenido formativo para profesionales sanitarios. No sustituye a los protocolos de tu centro ni al juicio clínico.
+
+Envíaselo a tu R1.
+
+#medicinadeurgencias #urgencias #MIR #residentes #arritmias

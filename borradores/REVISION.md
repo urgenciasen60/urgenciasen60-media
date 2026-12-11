@@ -474,3 +474,9 @@ Informe en el proyecto: `claude/revision-fichas-16-17.md`.
 - Ficha 17, tratamiento oral: primera opción ceftriaxona IV (una dosis) + cefalosporina oral; quinolona solo dirigida.
 - Ficha 17, urosepsis y BLEE: «revisa la guía del hospital». Guía antimicrobiana HUPM/San Carlos (guia.implemento.es, «Infecciones urinarias», leída en resumen, no literal): oral cefuroxima 500 mg/12 h o cefixima 400 mg/24 h, 7 días; ingreso ceftriaxona 1-2 g/24 h; riesgo de BLEE o sepsis: + amikacina 15 mg/kg/día o pip-tazo 4 g/8 h; shock: meropenem 1 g/8 h + vancomicina; alergia: aztreonam + amikacina; prostatitis 2 semanas con quinolona, 4 con otro; riesgo BLEE: contacto sanitario, antibiótico IV en 90 días, colonización. Cefpodoxima y ceftibuteno, retirados de la ficha (la guía no los cita).
 - Dudas que siguen: dosis de la guía HUPM sin cotejar con el texto literal; RACESUR y criterios de TC (Ficha 16) como estaban.
+
+## Ficha 23 · Shock indiferenciado (11/12/2026)
+Dudas en `borradores/shock/DUDAS.md`. Principal: volumen en sepsis (GT-LATINFURG individualiza frente a SSC ≥ 30 ml/kg; se muestran ambas, criterio del rango), sin dosis de noradrenalina, ventanas RUSH sin leer el original.
+
+## Ficha 24 · TSV de QRS estrecho (11/12/2026)
+Dudas en `borradores/tsv/DUDAS.md`. Principal: ERC 2025 no leído (energía 70-120 J como en la Técnica 05), adenosina hasta 18 mg (ESC 2019), REVERT solo abstract para las cifras.

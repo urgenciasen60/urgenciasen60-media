@@ -55,8 +55,10 @@ Ritmo de publicación: lunes, miércoles y viernes (Europe/Madrid), en Instagram
 | 20 | Agitación psicomotriz: desescalada, causa orgánica, fármaco según escenario, dosis IM, contención (7 diapos; CTA A; gancho de reel: fórmula 2; reel sin montar) | `borradores/agitacion/` | Pendiente de revisión (7/12); franja ya en rojo (7/12) | Planning: vie 8/1/2027 |
 | 21 | Neumonía adquirida en la comunidad: gravedad y destino (7 diapos; CTA B; gancho de reel: fórmula 1; reel sin montar) | `borradores/neumonia/` | Pendiente de revisión (7/12); franja ya en rojo (7/12) | Planning: lun 11/1/2027 |
 | 22 | Hiponatremia: síntomas y tiempo, bolos de salino al 3 %, techo de corrección (7 diapos; CTA A; gancho de reel: fórmula 2; reel sin montar) | `borradores/hiponatremia/` | Pendiente de revisión (7/12) | Planning: mié 13/1/2027 |
+| 23 | Shock indiferenciado: tres ventanas, lactato, tipo con eco, prueba de fluidos, noradrenalina periférica, causas que no esperan (7 diapos; CTA B; gancho de reel propuesto: fórmula 1; reel sin montar) | `borradores/shock/` | Pendiente de revisión (11/12) | Planning: vie 15/1/2027 |
+| 24 | TSV de QRS estrecho: inestable, Valsalva modificada, adenosina, alternativas, onda delta (7 diapos; CTA A; gancho de reel propuesto: fórmula 2; reel sin montar) | `borradores/tsv/` | Pendiente de revisión (11/12) | Planning: lun 18/1/2027 |
 
-Próximo número libre: Ficha 23 (según `PLANNING.md`; borradores; al publicarse se renumeran por orden: la siguiente publicada tras la 09 será la 10), Técnica 03, Guía 03, Paper 02. Las dudas clínicas de cada borrador están en `borradores/REVISION.md`.
+Próximo número libre: Ficha 25 (según `PLANNING.md`; borradores; al publicarse se renumeran por orden: la siguiente publicada tras la 09 será la 10), Técnica 06 (la paracentesis tiene notas en el proyecto), Guía 04 (la 03, pericarditis, está en su propio hilo), Paper 02. Las dudas clínicas de cada borrador están en `borradores/REVISION.md`.
 
 ## Aviso del 18/11/2026 (ejecución programada)
 - Ninguna pieza en estado «Aprobada» sin programar. Publicaciones cubiertas hasta el jue 26/11 (reel de hipoglucemia). **Desde el vie 27/11 no hay nada aprobado.**
@@ -83,6 +85,11 @@ Próximo número libre: Ficha 23 (según `PLANNING.md`; borradores; al publicars
 ## Encargo de Eduardo del 6/12/2026 (adelantado al lun 7/12 a petición suya)
 - Eduardo pidió la ficha nueva de crisis convulsiva «normal» (primera crisis, diagnóstico diferencial y qué hacer en Urgencias, sin estado epiléptico) y al menos otras 4 piezas. El 7/12 pidió adelantarlo y hacerlo ese mismo día: **queda hecho el 7/12** (ver filas de las Fichas 16 y 19-22).
 - La ejecución del vie 11/12 y las siguientes siguen la regla normal de la tarea (2 o 3 piezas), salvo que Eduardo pida otra cosa.
+
+## Aviso del 11/12/2026 (ejecución programada)
+- Movidas a la raíz y listas para programar (las programa el hilo de planning): Técnica 02 epistaxis (`tecnica-epistaxis/`), Ficha 16 crisis convulsiva (`crisis-convulsiva/`) y Ficha 17 pielonefritis (`pielonefritis/`).
+- Marcadas como publicadas: Fichas 08 (HTA) y 09 (EAP) con sus reels (Metricool), Ficha 10 ictus y su reel, MIR 05 y MIR 06 (Buffer, según el planning del proyecto). Síncope: programado en Buffer (vie 11/12 y reel sáb 12/12).
+- Producidas 2 fichas de la Fase A (16 piezas pendientes de revisión): 23 shock y 24 TSV. El tema 21 del temario (crisis frente a emergencia hipertensiva) ya lo cubre la Ficha 08; el 22 (gasometría) es de la familia Prueba, sin prototipo aprobado.
 
 **Planning vigente:** `PLANNING.md` (versión 5, 25/11/2026), copia en el proyecto (`planning-publicaciones`). Manda sobre cualquier plan anterior de este archivo.
 
