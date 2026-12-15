@@ -22,7 +22,7 @@ Versión 5 (25/11/2026). Cambio sobre la v4, decidido por Eduardo en el hilo de 
 | 30 nov–6 dic | ✔ **Guía 02 · SVA del adulto, ERC 2025** (carrusel de 11; reel recordatorio dom 13/12 12:00). **Martes 1/12: Ficha 07 · PPE al VIH** (historia 17:00 + carrusel 21:00; reel propuesto mié 2/12 12:00) | ✔ **Técnica 01** · Punción lumbar (vídeo 17:00 + carrusel 21:00; reel jue 3/12) | ✔ Ficha 08 · HTA en Urgencias | SVA: mié 25/11 (como muy tarde jue 26) · VIH: jue 26/11 (como muy tarde vie 27) |
 | 7–13 dic | ✔ Ficha 09 · IC aguda y EAP | Ficha 10 · Código ictus | Ficha 11 · Síncope | Todo antes del mar 8 (viaje 9-13) |
 | 14–20 dic | Ficha 12 · Agudización de EPOC | **Técnica 02** · Epistaxis (vídeo 17:00 + carrusel; render mar 15) | Ficha 13 · Vértigo (HINTS) | EPOC: mar 8 · Epistaxis: lun 14 · Vértigo: dom 13 |
-| 21–27 dic | Ficha 14 · SCACEST | Ficha 15 · Cetoacidosis diabética | Navidad | SCACEST: mié 16 · CAD: vie 18 |
+| 21–27 dic | Ficha 15 · Cetoacidosis diabética (movida 15/12; SCACEST salió vie 18) | Ficha 16 · Crisis convulsiva | Navidad | SCACEST: mié 16 · CAD: vie 18 |
 | 28 dic–3 ene | Ficha 16 · Crisis epiléptica y estatus | Ficha 17 · ITU y pielonefritis | Año Nuevo | Lun 28: mié 23 · Mié 30: vie 25 |
 | 4–10 ene | Ficha 18 · TEP | **Técnica 03** · Toracocentesis (vídeo 17:00 + carrusel; render mar 5) | Ficha 19 · Hemorragia digestiva alta | TEP: mié 30 · Toracocentesis: contenido antes del mar 29/12 · HDA: dom 3 |
 | 11–17 ene | Ficha 20 · Agitación psicomotriz | Ficha 21 · Neumonía: gravedad y destino | Ficha 22 · Hiponatremia | Lun 11: mié 6 · Mié 13: vie 8 · Vie 15: dom 10 |
