@@ -1,0 +1,21 @@
+35 lpm y mareado: ¿atropina o parches? Antes del fármaco, busca la causa. Y con BAV de QRS ancho, la atropina no sirve.
+
+Bradicardia sintomática en Urgencias, en 5 decisiones:
+1. ¿Inestable? Shock, síncope, isquemia o insuficiencia cardiaca. Monitor, vía y marcapasos externo al lado.
+2. La causa: fármacos (betabloqueante, calcioantagonista, digoxina), IAM inferior, potasio alto, hipoxia, hipotiroidismo. Fármacos e IAM explican más de 1 de cada 3.
+3. Atropina 0,5 mg IV cada 3-5 min hasta 3 mg (AHA: 1 mg). No en el BAV de alto grado con QRS ancho ni en el trasplante cardiaco.
+4. Si no responde: isoprenalina o adrenalina en perfusión y marcapasos transcutáneo como puente al transvenoso.
+5. Destino: Mobitz II, BAV avanzado o completo, ingreso monitorizado. BAV de primer grado o Mobitz I sin síntomas, alta.
+
+La Ficha 27 completa, en la última diapositiva.
+
+Fuentes:
+1. Glikson M, Nielsen JC, Kronborg MB, et al. Guía ESC 2021 sobre estimulación cardiaca y terapia de resincronización. Rev Esp Cardiol. 2022;75(5):430.e1-430.e86. doi:10.1016/j.recesp.2021.10.025
+2. Wigginton JG, Agarwal S, Bartos JA, et al. Part 9: Adult Advanced Life Support: 2025 American Heart Association Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care. Circulation. 2025;152(Suppl 2):S538-77. doi:10.1161/CIR.0000000000001376
+3. Soar J, Böttiger BW, Carli P, et al. European Resuscitation Council Guidelines 2025 Adult Advanced Life Support. Resuscitation. 2025;215 Suppl 1:110769. doi:10.1016/j.resuscitation.2025.110769
+
+Contenido formativo para profesionales sanitarios. No sustituye a los protocolos de tu centro ni al juicio clínico.
+
+Guárdalo para tu próxima guardia.
+
+#medicinadeurgencias #urgencias #MIR #residentes #arritmias

@@ -1,0 +1,19 @@
+Gasometría en 5 pasos. La cuenta que no te puedes saltar: corregir el anión gap por la albúmina, o el gap alto se esconde.
+
+Prueba 01, lectura sistemática:
+1. ¿Venosa o arterial? La venosa vale para pH y bicarbonato. Para la pO2 o un problema respiratorio, arterial. Venosa, siempre con pulsioximetría.
+2. Mira el pH: menos de 7,35, acidemia; más de 7,45, alcalemia.
+3. ¿Quién manda? Bicarbonato en el mismo sentido que el pH, metabólico; pCO2 en sentido contrario, respiratorio. ¿Compensa? En la acidosis metabólica, la pCO2 baja 1 mmHg por cada mEq/l de bicarbonato. Si no cuadra, trastorno mixto.
+4. Anión gap: Na − (Cl + HCO3), normal 10 ± 2. Suma 2,5 por cada g/dl de albúmina por debajo de 4.
+5. La causa: con gap alto, cetoacidosis, láctica, tóxicos o ERC avanzada; con gap normal, diarrea, salino en gran volumen o acidosis tubular. Gap alto sin causa clara: calcula el hiato osmolar.
+
+La ficha resumen, en la última diapositiva.
+
+Fuente:
+1. Alcázar Arroyo R, Albalate Ramón M, de Sequera Ortíz P. Alteraciones del metabolismo ácido-base. En: de Arriba G, Melilli E, Rivera Gorrín M, editores. Nefrología al día [Internet]. Sociedad Española de Nefrología; 2025 [actualizado 22 mar 2025]. ISSN 2659-2606. Disponible en: https://www.nefrologiaaldia.org/es-articulo-alteraciones-del-metabolismo-acido-base-673
+
+Contenido formativo para profesionales sanitarios. No sustituye a los protocolos de tu centro ni al juicio clínico.
+
+Envíaselo a tu R1.
+
+#gasometria #medicinadeurgencias #urgencias #MIR #residentes

@@ -481,3 +481,9 @@ Dudas en `borradores/shock/DUDAS.md`. Principal: volumen en sepsis (GT-LATINFURG
 
 ## Ficha 24 · TSV de QRS estrecho (11/12/2026)
 Dudas en `borradores/tsv/DUDAS.md`. Principal: ERC 2025 no leído (energía 70-120 J como en la Técnica 05), adenosina hasta 18 mg (ESC 2019), REVERT solo abstract para las cifras.
+
+## Ficha 27 · Bradicardia sintomática (18/12/2026)
+Dudas en `borradores/bradicardia/DUDAS.md`. Principal: **discrepancia de dosis de atropina** entre ERC/RCUK 2025 (0,5 mg) y AHA 2025 (1 mg), sin guía española propia (el CERCP adopta la ERC): se usa la europea y se muestra la de la AHA entre paréntesis; Eduardo decide. ERC 2025 no leído en texto completo (datos de RCUK 2025, derivado). Dopamina solo en AHA.
+
+## Prueba 01 · Gasometría en 5 pasos (18/12/2026)
+Dudas en `borradores/prueba-gasometria/DUDAS.md`. Principal: aprobar el prototipo de la familia Prueba; compensación de la acidosis metabólica 1 por 1 (Nefrología al día, SEN 2025) frente a 1,2 o Winter; referencia de albúmina de 4 g/dl sin cifra explícita en la fuente.

@@ -1,0 +1,20 @@
+"""Ficha 27 · Bradicardia sintomática en Urgencias (borrador 18/12/2026).
+Fuentes leídas: guía ESC 2021 de estimulación cardiaca, versión en español (Rev Esp Cardiol 2022;75(5):430.e1-e86, texto completo);
+AHA 2025 Part 9 Adult ALS (texto completo en cpr.heart.org) y su algoritmo de bradicardia;
+RCUK 2025 Adult ALS (texto completo; deriva de ERC 2025). ERC 2025 en texto completo: no accesible desde aquí.
+Franja roja. CTA de la prueba del 1/12: variante B («Guárdalo para tu próxima guardia»).
+python3 tools/bradicardia.py <dir_salida>"""
+from _comun_2511 import *
+T="BRADICARDIA"; N=7
+CTA="Guárdalo para tu próxima guardia →"
+nw=lambda t: f"<span style='white-space:nowrap'>{t}</span>"
+P=[
+page(1,N,T,big("35 LPM Y MAREADO",128)+big(f'<span style="color:{R}">¿ATROPINA O PARCHES?</span>',112)+'<div style="font-size:40px;font-weight:600;line-height:1.3;max-width:880px">Bradicardia sintomática: cuándo está inestable, la causa que hay que buscar antes del fármaco, cuándo la atropina no sirve, el puente al marcapasos y quién ingresa. Con ficha final.</div>',cover=True),
+page(2,N,T,kicker("1 · ¿HAY COMPROMISO?")+big("INESTABLE SI…",140)+rows(row("Shock",f"PAS {nw('&lt; 90')} e hipoperfusión"),row("Síncope","O conciencia alterada"),row("Isquemia","Dolor o ECG isquémico"),row("Insuficiencia cardiaca","Edema pulmonar"))+red("Monitor, vía y marcapasos externo al lado")+note("Bradicardia suele ser FC &lt; 50 lpm (AHA 2025). Sin signos de compromiso: ECG de 12 derivaciones, busca la causa y observa.")),
+page(3,N,T,kicker("2 · BUSCA LA CAUSA")+big("¿POR QUÉ VA LENTO?",108,K,True)+rows(row("Fármacos","Betabloqueante, calcioantagonista, digoxina"),row("Isquemia","IAM, sobre todo inferior"),row("Metabólica","K alto, Ca alto, acidosis"),row("Otras","Hipoxia, hipotiroidismo"))+red("Fármacos e IAM: más de 1 de cada 3 en Urgencias")+note("Si hay sospecha: K, Ca, pH, digoxinemia y TSH (ESC 2021). Betabloqueante o calcioantagonista: valora glucagón.")),
+page(4,N,T,kicker("3 · ATROPINA")+big("0,5 MG",170,R,True)+rows(row("Dosis","0,5 mg IV (AHA: 1 mg)"),row("Repetir","Cada 3-5 min"),row("Máximo","3 mg en total"))+red("No en BAV de alto grado con QRS ancho ni en el trasplante cardiaco")+note("QRS ancho: bloqueo infranodal, no responde y puede empeorar. Trasplante o lesión medular: aminofilina 100-200 mg IV lenta (ERC 2025).")),
+page(5,N,T,kicker("4 · SI NO RESPONDE")+big("PUENTE AL MARCAPASOS",112)+rows(row("Isoprenalina","Empieza a 5 µg/min"),row("Adrenalina","2-10 µg/min"),row("Dopamina (AHA)","5-20 µg/kg/min"),row("Transcutáneo","Mientras llega el transvenoso"))+red("Inestable y refractaria: marcapasos transvenoso precoz")+note("Transcutáneo con analgesia y sedación; confirma la captura en el pulso, no solo en el monitor. Sin marcapasos a mano, percusión con el puño (ERC 2025).")),
+page(6,N,T,kicker("5 · DESTINO")+big("¿ALTA O INGRESO?",124)+rows(row("Mobitz II, BAV avanzado o completo","Ingreso monitorizado"),row("BAV 1.er grado o Mobitz I sin síntomas","Alta"),row("Sinusal lenta sin síntomas","Alta: no es marcapasos"),row("Causa reversible","Tratar la causa"))+red("BAV completo sin causa reversible: marcapasos aunque no tenga síntomas")+note("Tras un IAM, se espera ≥ 5 días a que se resuelva el bloqueo antes del marcapasos definitivo (ESC 2021).")),
+page(7,N,T,ficha_body("BRADICARDIA","Sintomática",[("¿INESTABLE?","Shock, síncope, isquemia o IC",True),("CAUSA","Fármacos, IAM, K alto, hipoxia, hipotiroidismo"),("ATROPINA","0,5 mg IV cada 3-5 min, máx. 3 mg (AHA: 1 mg)",True),("NO ATROPINA","BAV alto grado con QRS ancho; trasplante"),("SI FALLA","Isoprenalina 5 µg/min o adrenalina 2-10 µg/min"),("MARCAPASOS","Transcutáneo de puente; transvenoso precoz"),("INGRESO","Mobitz II, BAV avanzado o completo"),("ALTA","BAV 1.er grado o Mobitz I sin síntomas")],"Glikson M, et al. (ESC) Rev Esp Cardiol 2022;75(5):430.e1-e86; Wigginton JG, et al. (AHA) Circulation 2025;152(Suppl 2):S538-77; Soar J, et al. (ERC) Resuscitation 2025;215 Suppl 1:110769",size=124,fs=30),ficha="27",cta=CTA),
+]
+render(P,sys.argv[1] if len(sys.argv)>1 else "out","bradicardia")

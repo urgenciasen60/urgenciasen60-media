@@ -1,0 +1,9 @@
+# Ficha 27 · Bradicardia sintomática: dudas para Eduardo (18/12/2026)
+1. **Atropina 0,5 mg (ERC/RCUK 2025) frente a 1 mg (AHA 2025)**, ambas cada 3-5 min hasta 3 mg. No hay guía española propia (el CERCP adopta la ERC). La ficha pone 0,5 mg y entre paréntesis «AHA: 1 mg». ¿Lo dejas así, pones el rango 0,5-1 mg o solo una?
+2. **ERC 2025 no leído en texto completo** (la web de la revista no es accesible desde aquí). Las dosis de isoprenalina (5 µg/min de inicio), adrenalina (2-10 µg/min), aminofilina (100-200 mg IV lenta), glucagón, «no atropina en trasplante ni en BAV de alto grado con QRS ancho» y la percusión con el puño vienen de RCUK 2025, que deriva de ERC 2025 (texto completo). [VERIFICAR DATO CLÍNICO contra ERC 2025]
+3. **Dopamina 5-20 µg/kg/min**: solo AHA 2025 (algoritmo). ERC/RCUK 2025 no la citan. ¿La mantenemos marcada «(AHA)» o la quitamos?
+4. **Criterios de «riesgo de asistolia»** (asistolia reciente, Mobitz II, BAV completo con QRS ancho, pausa > 3 s) de ERC 2015-2021: no aparecen en RCUK 2025, así que no los he puesto. ¿Los quieres?
+5. **Captura en el pulso, analgesia y sedación del transcutáneo**: práctica estándar; RCUK 2025 habla de sedación/analgesia en el paciente consciente durante la RCP, no del marcapasos. Sin cifras de mA ni de frecuencia. [VERIFICAR DATO CLÍNICO]
+6. **Destino**: «alta» en BAV de primer grado o Mobitz I asintomáticos y en la bradicardia sinusal asintomática se apoya en que la ESC 2021 no indica marcapasos (clase III en DNS asintomática); la guía no da criterios de alta desde Urgencias. «Ingreso monitorizado» en Mobitz II/BAV avanzado/completo se apoya en la indicación clase I de marcapasos con independencia de los síntomas. ¿De acuerdo?
+7. **«Más de 1 de cada 3»**: suma de fármacos (21 %) e IAM (14 %) en 277 pacientes con bradicardia en Urgencias citados por la ESC 2021 (sección 3.3).
+8. **Clave MIR**: tema preguntable (BAV, atropina en QRS ancho), pero sin diapositiva extra para no pasar de 7.
