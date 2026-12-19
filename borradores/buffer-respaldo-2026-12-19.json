@@ -1,0 +1,378 @@
+[
+  {
+    "id": "6b26f144ba690c34a1fc7856",
+    "status": "scheduled",
+    "allowedActions": [
+      "publishPostNow",
+      "updatePost",
+      "movePostToDraft",
+      "publishPostNext",
+      "updatePostSchedule",
+      "removePostScheduledTime",
+      "updatePostTags",
+      "addPostNote",
+      "duplicatePost",
+      "deletePost",
+      "updateShopGridLink",
+      "createPostRecurrence"
+    ],
+    "via": "buffer",
+    "text": "Pielonefritis en Urgencias: la quinolona ya no va de entrada. Urocultivo antes del antibiótico, a casa si tolera la vía oral y carbapenem solo en el shock.\n\nClasificación, pruebas, antibiótico y duración: la Ficha 17 completa está en el carrusel del perfil.\n\nFuentes: Bonkat G, et al. Eur Urol Open Sci. 2025. doi:10.1016/j.euros.2025.03.010. Kranz J, et al. Eur Urol. 2024;86(1):27-41. doi:10.1016/j.eururo.2024.03.035. Guía de tratamiento antimicrobiano HU Puerta del Mar y H. San Carlos.\n\nContenido formativo para profesionales sanitarios. No sustituye a los protocolos de tu centro.\n\nGuárdalo para tu próxima guardia.\n\n#medicinadeurgencias #urgencias #MIR #residentes #pielonefritis",
+    "dueAt": "2026-12-29T20:00:00.000Z",
+    "sentAt": null,
+    "createdAt": "2026-12-19T21:04:04.362Z",
+    "channelId": "6b0c8e7c8541f09ecbea0d47",
+    "channelService": "tiktok",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [
+      {
+        "__typename": "VideoAsset",
+        "id": "6b26f0f57d05501a253b9c99",
+        "type": "video",
+        "mimeType": "video/mp4",
+        "source": "https://buffer-media-uploads.s3.amazonaws.com/6b0ae54f65735054c07a3462/6b26f0f57d05501a253b9c99",
+        "thumbnail": "https://images.buffer.com/thumbnail/-pzTbaDEfB-LMGAe0F0IQPyAFeV4aC50SmmmVm4GdRk?url=https%3A%2F%2Fbuffer-media-uploads.s3.amazonaws.com%2F6b0ae54f65735054c07a3462%2F6b26f0f57d05501a253b9c99",
+        "video": {
+          "durationMs": 24500,
+          "containerFormat": null,
+          "videoCodec": "h264",
+          "frameRate": null,
+          "title": "Untitled Video",
+          "thumbnailOffset": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "6b26f143c7a6e541bdeca021",
+    "status": "scheduled",
+    "allowedActions": [
+      "publishPostNow",
+      "updatePost",
+      "movePostToDraft",
+      "publishPostNext",
+      "updatePostSchedule",
+      "removePostScheduledTime",
+      "updatePostTags",
+      "addPostNote",
+      "duplicatePost",
+      "deletePost",
+      "updateShopGridLink",
+      "createPostRecurrence"
+    ],
+    "via": "buffer",
+    "text": "Pielonefritis en Urgencias: la quinolona ya no va de entrada. Urocultivo antes del antibiótico, a casa si tolera la vía oral y carbapenem solo en el shock.\n\nClasificación, pruebas, antibiótico y duración: la Ficha 17 completa está en el carrusel del perfil.\n\nFuentes: Bonkat G, et al. Eur Urol Open Sci. 2025. doi:10.1016/j.euros.2025.03.010. Kranz J, et al. Eur Urol. 2024;86(1):27-41. doi:10.1016/j.eururo.2024.03.035. Guía de tratamiento antimicrobiano HU Puerta del Mar y H. San Carlos.\n\nContenido formativo para profesionales sanitarios. No sustituye a los protocolos de tu centro.\n\nGuárdalo para tu próxima guardia.\n\n#medicinadeurgencias #urgencias #MIR #residentes #pielonefritis",
+    "dueAt": "2026-12-29T20:00:00.000Z",
+    "sentAt": null,
+    "createdAt": "2026-12-19T21:04:03.878Z",
+    "channelId": "6b0c8e508541f09ecbea0c09",
+    "channelService": "instagram",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [
+      {
+        "__typename": "VideoAsset",
+        "id": "6b26f0f57d05501a253b9c99",
+        "type": "video",
+        "mimeType": "video/mp4",
+        "source": "https://buffer-media-uploads.s3.amazonaws.com/6b0ae54f65735054c07a3462/6b26f0f57d05501a253b9c99",
+        "thumbnail": "https://images.buffer.com/thumbnail/-pzTbaDEfB-LMGAe0F0IQPyAFeV4aC50SmmmVm4GdRk?url=https%3A%2F%2Fbuffer-media-uploads.s3.amazonaws.com%2F6b0ae54f65735054c07a3462%2F6b26f0f57d05501a253b9c99",
+        "video": {
+          "durationMs": 24500,
+          "containerFormat": null,
+          "videoCodec": "h264",
+          "frameRate": null,
+          "title": "Untitled Video",
+          "thumbnailOffset": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "6b26f3eac7a6e541bdeda468",
+    "status": "scheduled",
+    "allowedActions": [
+      "publishPostNow",
+      "updatePost",
+      "movePostToDraft",
+      "publishPostNext",
+      "updatePostSchedule",
+      "removePostScheduledTime",
+      "updatePostTags",
+      "addPostNote",
+      "duplicatePost",
+      "deletePost",
+      "updateShopGridLink",
+      "createPostRecurrence"
+    ],
+    "via": "buffer",
+    "text": "Las 12 uvas de la guardia: doce cosas que solo entiende quien despide el año en Urgencias.\n\nLas campanadas con retraso en el móvil de alguien, el turrón del control que nadie sabe quién trajo y escribir 2026 en el primer informe de 2027.\n\nFeliz 2027 a todos los que esta noche estáis dentro: médicos, enfermería, TCAE, celadores, técnicos, admisión, seguridad y limpieza.\n\nEtiqueta a tu compañero de Nochevieja.\n\n#medicinadeurgencias #guardia #nochevieja #residentes #urgencias",
+    "dueAt": "2026-12-31T17:00:00.000Z",
+    "sentAt": null,
+    "createdAt": "2026-12-19T21:15:22.066Z",
+    "channelId": "6b0c8e7c8541f09ecbea0d47",
+    "channelService": "tiktok",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [
+      {
+        "__typename": "ImageAsset",
+        "id": "6b26f3c43bc763acbf47a0ba",
+        "type": "image",
+        "mimeType": "image/jpeg",
+        "source": "https://buffer-media-uploads.s3.amazonaws.com/6b0ae54f65735054c07a3462/6b26f3c43bc763acbf47a0ba",
+        "thumbnail": "https://buffer-media-uploads.s3.amazonaws.com/6b0ae54f65735054c07a3462/6b26f3c43bc763acbf47a0ba",
+        "image": {
+          "width": 1080,
+          "height": 1350,
+          "altText": "",
+          "isAnimated": false,
+          "animatedThumbnail": null,
+          "userTags": null
+        }
+      },
+      {
+        "__typename": "ImageAsset",
+        "id": "6b26f3c59006684a26b2d634",
+        "type": "image",
+        "mimeType": "image/jpeg",
+        "source": "https://buffer-media-uploads.s3.amazonaws.com/6b0ae54f65735054c07a3462/6b26f3c59006684a26b2d634",
+        "thumbnail": "https://buffer-media-uploads.s3.amazonaws.com/6b0ae54f65735054c07a3462/6b26f3c59006684a26b2d634",
+        "image": {
+          "width": 1080,
+          "height": 1350,
+          "altText": "",
+          "isAnimated": false,
+          "animatedThumbnail": null,
+          "userTags": null
+        }
+      },
+      {
+        "__typename": "ImageAsset",
+        "id": "6b26f3c5cbd811272167676b",
+        "type": "image",
+        "mimeType": "image/jpeg",
+        "source": "https://buffer-media-uploads.s3.amazonaws.com/6b0ae54f65735054c07a3462/6b26f3c5cbd811272167676b",
+        "thumbnail": "https://buffer-media-uploads.s3.amazonaws.com/6b0ae54f65735054c07a3462/6b26f3c5cbd811272167676b",
+        "image": {
+          "width": 1080,
+          "height": 1350,
+          "altText": "",
+          "isAnimated": false,
+          "animatedThumbnail": null,
+          "userTags": null
+        }
+      },
+      {
+        "__typename": "ImageAsset",
+        "id": "6b26f3c653e02395497b9d1d",
+        "type": "image",
+        "mimeType": "image/jpeg",
+        "source": "https://buffer-media-uploads.s3.amazonaws.com/6b0ae54f65735054c07a3462/6b26f3c653e02395497b9d1d",
+        "thumbnail": "https://buffer-media-uploads.s3.amazonaws.com/6b0ae54f65735054c07a3462/6b26f3c653e02395497b9d1d",
+        "image": {
+          "width": 1080,
+          "height": 1350,
+          "altText": "",
+          "isAnimated": false,
+          "animatedThumbnail": null,
+          "userTags": null
+        }
+      },
+      {
+        "__typename": "ImageAsset",
+        "id": "6b26f3c77d05501a253b9efd",
+        "type": "image",
+        "mimeType": "image/jpeg",
+        "source": "https://buffer-media-uploads.s3.amazonaws.com/6b0ae54f65735054c07a3462/6b26f3c77d05501a253b9efd",
+        "thumbnail": "https://buffer-media-uploads.s3.amazonaws.com/6b0ae54f65735054c07a3462/6b26f3c77d05501a253b9efd",
+        "image": {
+          "width": 1080,
+          "height": 1350,
+          "altText": "",
+          "isAnimated": false,
+          "animatedThumbnail": null,
+          "userTags": null
+        }
+      },
+      {
+        "__typename": "ImageAsset",
+        "id": "6b26f3c89006684a26b2d637",
+        "type": "image",
+        "mimeType": "image/jpeg",
+        "source": "https://buffer-media-uploads.s3.amazonaws.com/6b0ae54f65735054c07a3462/6b26f3c89006684a26b2d637",
+        "thumbnail": "https://buffer-media-uploads.s3.amazonaws.com/6b0ae54f65735054c07a3462/6b26f3c89006684a26b2d637",
+        "image": {
+          "width": 1080,
+          "height": 1350,
+          "altText": "",
+          "isAnimated": false,
+          "animatedThumbnail": null,
+          "userTags": null
+        }
+      },
+      {
+        "__typename": "ImageAsset",
+        "id": "6b26f3c84068b6b35bd32b52",
+        "type": "image",
+        "mimeType": "image/jpeg",
+        "source": "https://buffer-media-uploads.s3.amazonaws.com/6b0ae54f65735054c07a3462/6b26f3c84068b6b35bd32b52",
+        "thumbnail": "https://buffer-media-uploads.s3.amazonaws.com/6b0ae54f65735054c07a3462/6b26f3c84068b6b35bd32b52",
+        "image": {
+          "width": 1080,
+          "height": 1350,
+          "altText": "",
+          "isAnimated": false,
+          "animatedThumbnail": null,
+          "userTags": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "6b26f3e9c7a6e541bdeda37b",
+    "status": "scheduled",
+    "allowedActions": [
+      "publishPostNow",
+      "updatePost",
+      "movePostToDraft",
+      "publishPostNext",
+      "updatePostSchedule",
+      "removePostScheduledTime",
+      "updatePostTags",
+      "addPostNote",
+      "duplicatePost",
+      "deletePost",
+      "updateShopGridLink",
+      "createPostRecurrence"
+    ],
+    "via": "buffer",
+    "text": "Las 12 uvas de la guardia: doce cosas que solo entiende quien despide el año en Urgencias.\n\nLas campanadas con retraso en el móvil de alguien, el turrón del control que nadie sabe quién trajo y escribir 2026 en el primer informe de 2027.\n\nFeliz 2027 a todos los que esta noche estáis dentro: médicos, enfermería, TCAE, celadores, técnicos, admisión, seguridad y limpieza.\n\nEtiqueta a tu compañero de Nochevieja.\n\n#medicinadeurgencias #guardia #nochevieja #residentes #urgencias",
+    "dueAt": "2026-12-31T17:00:00.000Z",
+    "sentAt": null,
+    "createdAt": "2026-12-19T21:15:21.696Z",
+    "channelId": "6b0c8e508541f09ecbea0c09",
+    "channelService": "instagram",
+    "shareMode": "customScheduled",
+    "tags": [],
+    "error": null,
+    "assets": [
+      {
+        "__typename": "ImageAsset",
+        "id": "6b26f3c43bc763acbf47a0ba",
+        "type": "image",
+        "mimeType": "image/jpeg",
+        "source": "https://buffer-media-uploads.s3.amazonaws.com/6b0ae54f65735054c07a3462/6b26f3c43bc763acbf47a0ba",
+        "thumbnail": "https://buffer-media-uploads.s3.amazonaws.com/6b0ae54f65735054c07a3462/6b26f3c43bc763acbf47a0ba",
+        "image": {
+          "width": 1080,
+          "height": 1350,
+          "altText": "",
+          "isAnimated": false,
+          "animatedThumbnail": null,
+          "userTags": null
+        }
+      },
+      {
+        "__typename": "ImageAsset",
+        "id": "6b26f3c59006684a26b2d634",
+        "type": "image",
+        "mimeType": "image/jpeg",
+        "source": "https://buffer-media-uploads.s3.amazonaws.com/6b0ae54f65735054c07a3462/6b26f3c59006684a26b2d634",
+        "thumbnail": "https://buffer-media-uploads.s3.amazonaws.com/6b0ae54f65735054c07a3462/6b26f3c59006684a26b2d634",
+        "image": {
+          "width": 1080,
+          "height": 1350,
+          "altText": "",
+          "isAnimated": false,
+          "animatedThumbnail": null,
+          "userTags": null
+        }
+      },
+      {
+        "__typename": "ImageAsset",
+        "id": "6b26f3c5cbd811272167676b",
+        "type": "image",
+        "mimeType": "image/jpeg",
+        "source": "https://buffer-media-uploads.s3.amazonaws.com/6b0ae54f65735054c07a3462/6b26f3c5cbd811272167676b",
+        "thumbnail": "https://buffer-media-uploads.s3.amazonaws.com/6b0ae54f65735054c07a3462/6b26f3c5cbd811272167676b",
+        "image": {
+          "width": 1080,
+          "height": 1350,
+          "altText": "",
+          "isAnimated": false,
+          "animatedThumbnail": null,
+          "userTags": null
+        }
+      },
+      {
+        "__typename": "ImageAsset",
+        "id": "6b26f3c653e02395497b9d1d",
+        "type": "image",
+        "mimeType": "image/jpeg",
+        "source": "https://buffer-media-uploads.s3.amazonaws.com/6b0ae54f65735054c07a3462/6b26f3c653e02395497b9d1d",
+        "thumbnail": "https://buffer-media-uploads.s3.amazonaws.com/6b0ae54f65735054c07a3462/6b26f3c653e02395497b9d1d",
+        "image": {
+          "width": 1080,
+          "height": 1350,
+          "altText": "",
+          "isAnimated": false,
+          "animatedThumbnail": null,
+          "userTags": null
+        }
+      },
+      {
+        "__typename": "ImageAsset",
+        "id": "6b26f3c77d05501a253b9efd",
+        "type": "image",
+        "mimeType": "image/jpeg",
+        "source": "https://buffer-media-uploads.s3.amazonaws.com/6b0ae54f65735054c07a3462/6b26f3c77d05501a253b9efd",
+        "thumbnail": "https://buffer-media-uploads.s3.amazonaws.com/6b0ae54f65735054c07a3462/6b26f3c77d05501a253b9efd",
+        "image": {
+          "width": 1080,
+          "height": 1350,
+          "altText": "",
+          "isAnimated": false,
+          "animatedThumbnail": null,
+          "userTags": null
+        }
+      },
+      {
+        "__typename": "ImageAsset",
+        "id": "6b26f3c89006684a26b2d637",
+        "type": "image",
+        "mimeType": "image/jpeg",
+        "source": "https://buffer-media-uploads.s3.amazonaws.com/6b0ae54f65735054c07a3462/6b26f3c89006684a26b2d637",
+        "thumbnail": "https://buffer-media-uploads.s3.amazonaws.com/6b0ae54f65735054c07a3462/6b26f3c89006684a26b2d637",
+        "image": {
+          "width": 1080,
+          "height": 1350,
+          "altText": "",
+          "isAnimated": false,
+          "animatedThumbnail": null,
+          "userTags": null
+        }
+      },
+      {
+        "__typename": "ImageAsset",
+        "id": "6b26f3c84068b6b35bd32b52",
+        "type": "image",
+        "mimeType": "image/jpeg",
+        "source": "https://buffer-media-uploads.s3.amazonaws.com/6b0ae54f65735054c07a3462/6b26f3c84068b6b35bd32b52",
+        "thumbnail": "https://buffer-media-uploads.s3.amazonaws.com/6b0ae54f65735054c07a3462/6b26f3c84068b6b35bd32b52",
+        "image": {
+          "width": 1080,
+          "height": 1350,
+          "altText": "",
+          "isAnimated": false,
+          "animatedThumbnail": null,
+          "userTags": null
+        }
+      }
+    ]
+  }
+]
