@@ -141,3 +141,10 @@ Próximo número libre (18/12): **Ficha 28** (la 25 es la sepsis y la 26 la FA; 
 
 **Regla de reels (22/11, Eduardo):** el reel es un gancho a la publicación, no un resumen de datos. Explica de qué va la pieza, sin dosis ni cifras sueltas, y remite al carrusel o a la ficha («elige el antibiótico según el foco» en vez de «ceftriaxona»). Aplica a todos los reels nuevos.
 **Locución (22/11, Eduardo):** qSOFA se lee «quicksofa»; SIRS, tal cual; UCI se escribe «uci» en minúscula en el texto de locución (en mayúsculas Piper la deletrea).
+
+## Programación 19/12 (hilo de planning, Buffer; IG y TikTok)
+- Ficha 15 CAD: carrusel lun 21/12 (IG 12:00, TT 18:00); reel mar 22/12 21:00. **Programada.**
+- Ficha 16 crisis convulsiva: carrusel mié 23/12 12:00; reel sáb 26/12 21:00 (el 24 es especial de Nochebuena). **Programada.** El pie del carrusel pasó de 2373 a 1975 caracteres (límite 2200): se quitaron las fuentes 6 (NICE NG217) y 7 (Huff, Ann Emerg Med 2014). Siguen en `pie-carrusel.txt`; si quieres que vuelvan, hay que acortar otra parte.
+- Ficha 17 pielonefritis: carrusel lun 28/12 18:00; reel mar 29/12 21:00. **Programada.**
+- Técnica 02 epistaxis: vídeo 60 s dom 27/12 17:00 (IG reel y TikTok); carrusel dom 27/12 21:00. **Programada.** Falta su reel (`pie-reel.txt`): dom 3/1 12:00 según planning.
+- Buffer: 8 de 10 por canal ocupados. Especiales de Navidad, MIR 09 y MIR 10 siguen sin material en el repo.
