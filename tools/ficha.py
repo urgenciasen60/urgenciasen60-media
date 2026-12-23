@@ -49,3 +49,6 @@ def render(pages,outdir,slug):
     sheet=Image.new("RGB",(cols*550+10,rows_*685+10),"#888888")
     for i,f in enumerate(out): sheet.paste(Image.open(f).resize((540,675)),(10+(i%cols)*550,10+(i//cols)*685))
     sheet.save(os.path.join(outdir,"_sheet.png")); return out
+
+if os.environ.get("ESTILO27"):   # línea visual 2027 (tools/estilo27.py): rehace una ficha sin tocar su texto
+    from estilo27 import *

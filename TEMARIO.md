@@ -63,7 +63,7 @@ El estilo es siempre el mismo (amarillo, negro y rojo; Anton e Inter; portada am
 | 29 | Secuencia de intubación rápida | Técnica | |
 | 30 | Traumatismo craneoencefálico: a quién hacer TC | Ficha | |
 | 31 | Ecografía pulmonar: líneas A y B | Prueba | |
-| 32 | Pancreatitis aguda | Ficha | |
+| 32 | Pancreatitis aguda | Ficha | Ficha 28, pendiente de revisión (23/12) |
 | 33 | Dolor abdominal: banderas rojas | Ficha | |
 | 34 | Analgesia escalonada | Fármaco | |
 | 35 | Hemorragia en el paciente anticoagulado y reversión | Ficha | |

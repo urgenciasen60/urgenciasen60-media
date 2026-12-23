@@ -61,8 +61,20 @@ Ritmo de publicación: lunes, miércoles y viernes (Europe/Madrid), en Instagram
 | 27 | Bradicardia sintomática: inestable, causa, atropina (y cuándo no), puente al marcapasos, destino según el bloqueo (7 diapos; CTA B; gancho de reel propuesto: fórmula 1; reel sin montar) | `borradores/bradicardia/` | Pendiente de revisión (18/12) | Sin fecha en el planning (propuesta: después de la Ficha 26, lun 25/1/2027 o siguiente) |
 | Prueba 01 | Gasometría en 5 pasos: venosa o arterial, pH, compensación, anión gap corregido por albúmina, causa e hiato osmolar (prototipo de la familia Prueba, franja morada; 7 diapos; CTA A; gancho de reel propuesto: fórmula 2; reel sin montar) | `borradores/prueba-gasometria/` | Pendiente de revisión (18/12); falta aprobar el prototipo de familia | Sin fecha (propuesta: domingo especial libre, p. ej. dom 24/1/2027) |
 | 24 | TSV de QRS estrecho: inestable, Valsalva modificada, adenosina, alternativas, onda delta (7 diapos; CTA A; gancho de reel propuesto: fórmula 2; reel sin montar) | `borradores/tsv/` | Pendiente de revisión (11/12) | Planning: lun 18/1/2027 |
+| Ficha 25 (nueva versión) | Sepsis: lactato alto y tensión normal, a quién no dar el alta (GT-LATINFURG 2026; CTA A) | `borradores/sepsis27/` | Pendiente de revisión (23/12). Sustituye a `sepsis/` | Planning: mié 20/1/2027 |
+| Ficha 26 (nueva versión) | Fibrilación auricular: causa, inestabilidad, 24 h, frecuencia, anticoagulación (CTA B) | `borradores/fa27/` | Pendiente de revisión (23/12). Sustituye a `borradores/fibrilacion-auricular/`. Decidir 24 h frente a 48 h | Planning: vie 22/1/2027 |
+| 28 | Pancreatitis aguda (iLATAM-AP 2026, WATERFALL; CTA A) | `borradores/pancreatitis/` | Pendiente de revisión (23/12) | Propuesta: vie 29/1/2027 |
+| Paper 01 | PRESC1SE-MI: troponina 0/1 h frente a 0/3 h, con el metaanálisis de noviembre (CTA A) | `borradores/paper-presc1se/` | Pendiente de revisión (23/12); leer antes la corrección de Lancet 2026;408:1940 | Planning: dom 3/1/2027 21:00 |
+| Paper 02 | ASPIRED: ECG de 14 días en el síncope sin explicar (CTA B) | `borradores/paper-aspired/` | Pendiente de revisión (23/12) | Propuesta: dom 31/1/2027 |
+| Guía 03 | Pericarditis y miocarditis, ESC 2025 (10 diapositivas; CTA B) | `borradores/guia-03-pericarditis/` | Pendiente de revisión (23/12). **Bloqueada**: falta cotejar los criterios de alto riesgo con la tabla 7 original | Planning: dom 24/1/2027 21:00 |
+| MIR 13 | Cuenta atrás MIR · Ep. 13: Invaginación y deshidratación del lactante (solo carrusel) | `borradores/mir-ep13/` | Pendiente de revisión (23/12). Portada de texto, sin imagen real | Planning: sáb 9/1 10:00. CTA B |
+| MIR 14 | Cuenta atrás MIR · Ep. 14: Ectópico roto y eclampsia (solo carrusel) | `borradores/mir-ep14/` | Pendiente de revisión (23/12). Portada de texto, sin imagen real | Planning: mar 12/1 10:00. CTA A |
+| MIR 15 | Cuenta atrás MIR · Ep. 15: Taponamiento y síncope de alto riesgo (solo carrusel) | `borradores/mir-ep15/` | Pendiente de revisión (23/12). Portada de texto, sin imagen real | Planning: jue 14/1 10:00. CTA B |
+| MIR 16 | Cuenta atrás MIR · Ep. 16: TEP y edema agudo de pulmón (solo carrusel) | `borradores/mir-ep16/` | Pendiente de revisión (23/12). Portada de texto, sin imagen real | Planning: sáb 16/1 10:00. CTA A |
+| MIR 17 | Cuenta atrás MIR · Ep. 17: Meningococemia y neutropenia febril (solo carrusel) | `borradores/mir-ep17/` | Pendiente de revisión (23/12). Portada de texto, sin imagen real | Planning: mar 19/1 10:00. CTA B |
+| MIR 18 | Cuenta atrás MIR · Ep. 18: Anafilaxia y FV refractaria (último) (solo carrusel) | `borradores/mir-ep18/` | Pendiente de revisión (23/12). Portada de texto, sin imagen real | Planning: jue 21/1 10:00. CTA A |
 
-Próximo número libre (18/12): **Ficha 28** (la 25 es la sepsis y la 26 la FA; corregido el 18/12), **Prueba 02**, Técnica 06 (la paracentesis tiene notas en el proyecto), Guía 04 (la 03, pericarditis, está en su propio hilo), Paper 02. Las dudas clínicas de cada borrador están en `borradores/REVISION.md`.
+Próximo número libre (23/12): **Ficha 29** (la 25 es la sepsis y la 26 la FA; corregido el 18/12), **Prueba 02**, Técnica 06 (la paracentesis tiene notas en el proyecto), Guía 04, Paper 03. Las dudas clínicas de cada borrador están en `borradores/REVISION.md`.
 
 ## Aviso del 18/11/2026 (ejecución programada)
 - Ninguna pieza en estado «Aprobada» sin programar. Publicaciones cubiertas hasta el jue 26/11 (reel de hipoglucemia). **Desde el vie 27/11 no hay nada aprobado.**
@@ -100,6 +112,14 @@ Próximo número libre (18/12): **Ficha 28** (la 25 es la sepsis y la 26 la FA; 
 - Marcadas como publicadas (Buffer y Metricool, solo lectura): MIR 07, Ficha 11 y su reel, reel de la Guía 01, Ficha 12 EPOC y su reel, Ficha 13 vértigo y su reel, MIR 08. Programadas: Ficha 14 SCACEST (hoy y reel sáb 19/12, Buffer) y Guía 02 (dom 20/12 y reel dom 27/12, Metricool).
 - Producidas 2 piezas (16 pendientes de revisión, por eso 2 y no 3): Ficha 27 bradicardia (Fase A, tema 28) y Prueba 01 gasometría (tema 22, prototipo de la familia Prueba).
 - Sin OK y con fecha encima: especiales del 24 y 25/12 (OK hasta el sáb 19/12), MIR 09 (mar 22/12), MIR 10 (sáb 26/12), MIR 11 (mar 29/12) y Ficha 18 TEP (mié 30/12).
+
+## Producción extra del 23/12/2026 (pedida por Eduardo la noche del 22 al 23)
+- Nuevas: MIR 13-18, Paper 01 y 02, Guía 03, Fichas 25 y 26 rehechas, Ficha 28. Cada carpeta lleva `pie-carrusel.txt`, `MEJORA.md` y `DUDAS.md`. Ningún reel montado. **Nada programado.**
+- **Línea visual 2027, nivel 1 (`tools/estilo27.py`), pendiente de OK.** Todo lo nuevo va en ella. Las Fichas 19-24 y 27 y la Prueba 01 tienen las dos versiones: la actual en su carpeta y la nueva en `estilo27/`. Comparativa: `borradores/comparativa-estilo27.jpg`. Para rehacer cualquier ficha: `ESTILO27=1 python3 tools/<tema>.py <salida>`.
+- Ficha 19 HDA: actualizada a la ESGE 2026 solo en `estilo27/`; las JPG de la carpeta son las de 2021 (ver `borradores/hda/NOTA-2026-12-23.md`).
+- Ficha 18 TEP: dos avisos por la guía AHA/ACC 2026 (`borradores/tep/NOTA-2026-12-23.md`).
+- PDF de Reyes con las Fichas 01-10, cuatro alternativas: `borradores/pdf-reyes/` (`tools/pdf_reyes.py` y `tools/pdf_reyes_datos.py`).
+- Los casos MIR ya son 36: el PDF completo de la serie se puede montar cuando se validen.
 
 **Planning vigente:** `PLANNING.md` (versión 5, 25/11/2026), copia en el proyecto (`planning-publicaciones`). Manda sobre cualquier plan anterior de este archivo.
 

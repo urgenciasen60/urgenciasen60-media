@@ -1,0 +1,15 @@
+Adelantar la segunda troponina a la hora es seguro. Lo que no hace es vaciar la sala de espera: 309 minutos con una pauta y 309 con la otra.
+
+PRESC1SE-MI comparó el algoritmo 0/1 h con el 0/3 h en 67.624 consultas de 19 hospitales. En el mismo número de Lancet, un metaanálisis con los cinco ensayos disponibles (110.933 consultas) llega a algo parecido, con un intervalo mucho más ancho.
+
+En el carrusel: los números, los límites y qué hacer si tu hospital todavía espera tres horas.
+
+Fuentes:
+1. Boeddinghaus J, et al. Safety and efficacy of the 0/1 h pathway for myocardial infarction in the emergency department. Lancet. 2026;408(10567):1941-52. doi:10.1016/S0140-6736(26)01654-5
+2. Boeddinghaus J, et al. Performance of 0/1 h versus 0/3 h pathways: individual participant data meta-analysis. Lancet. 2026;408(10567):1953-68. doi:10.1016/S0140-6736(26)01767-8
+
+Contenido formativo para profesionales sanitarios. No sustituye a los protocolos de tu centro ni al juicio clínico.
+
+Envíaselo a tu R1.
+
+#medicinadeurgencias #urgencias #residentes #dolortoracico #cardiologia
