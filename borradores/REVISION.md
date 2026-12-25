@@ -487,3 +487,9 @@ Dudas en `borradores/bradicardia/DUDAS.md`. Principal: **discrepancia de dosis d
 
 ## Prueba 01 · Gasometría en 5 pasos (18/12/2026)
 Dudas en `borradores/prueba-gasometria/DUDAS.md`. Principal: aprobar el prototipo de la familia Prueba; compensación de la acidosis metabólica 1 por 1 (Nefrología al día, SEN 2025) frente a 1,2 o Winter; referencia de albúmina de 4 g/dl sin cifra explícita en la fuente.
+
+## Ficha 29 · TCE leve: a quién hacer TC (25/12/2026)
+Dudas en `borradores/tce-leve/DUDAS.md`. Principal: **discrepancia entre guías en el anticoagulado con GCS 15**: el consenso español (SEMES y otras, 2024) admite GFAP + UCH-L1 con factores de riesgo; NICE 2023 dice valorar TC en < 8 h y ACEP 2023 no acepta reglas clínicas para descartarla. Observación tras TC normal: rango (ACEP sin observación sistemática; consenso español 6-24 h). Regla canadiense contrastada con la tabla de ACEP, original de Stiell solo en resumen.
+
+## Técnica 06 · Paracentesis (25/12/2026)
+Dudas en `borradores/tecnica-paracentesis/DUDAS.md`. Principal: si la albúmina (8 g/l si > 5 l, BSG/BASL 2021) va en una técnica; «2 cm» del trayecto en Z sin fuente de guía; sin guía española de la técnica en texto completo. El vídeo v2 del 7/12 no está en el repositorio: hay que renderizarlo de nuevo.

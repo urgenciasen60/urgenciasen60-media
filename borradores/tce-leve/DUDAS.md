@@ -1,0 +1,8 @@
+# Ficha 29 · TCE leve · Dudas para Eduardo (25/12/2026)
+1. **Biomarcadores en el anticoagulado.** El consenso español (SEMES y otras, 2024) incluye la anticoagulación entre los factores de riesgo con los que se piden GFAP + UCH-L1 en GCS 15; NICE 2023 dice «valorar TC en < 8 h» y ACEP 2023 no admite reglas clínicas para descartar la TC en anticoagulados (no habla de biomarcadores en ellos). La diapositiva 4 dice «Ninguna regla clínica descarta la TC» y la 5 aplica los biomarcadores a «GCS 15 con factores de riesgo». ¿Qué hacéis en tu servicio con el anticoagulado en GCS 15: TC directa o biomarcadores?
+2. **Observación tras TC normal**: muestro el rango (alta directa en ACEP; 6-24 h en el consenso español) e «individualiza». ¿Te vale?
+3. **Mecanismo peligroso**: uso «caída de > 1 m o de 5 escalones» (NICE y regla canadiense, 3 pies). El consenso español dice «caída desde altura superior a la propia». [VERIFICAR DATO CLÍNICO] con el texto original de Stiell (solo he leído su resumen; los ítems coinciden con la tabla 1 de ACEP).
+4. **Vómitos y edad**: el resumen de Stiell dice «> 2 episodios» y «> 65 años»; la tabla de ACEP, «más de una vez» y «> 64 años». Pongo «2 o más vómitos» y «65 años o más» (coincide con el consenso español).
+5. El consenso español no da DOI; lo cito con revista, año, volumen y páginas.
+6. Sin «CLAVE MIR»: la regla canadiense podría preguntarse, pero no la he visto en exámenes recientes. ¿La añado?
+7. Puntos de corte de GFAP/UCH-L1 (35 y 400 pg/ml en el protocolo SEMES citado en Emergencias 2026;38:233-40): no los pongo porque dependen de la plataforma del laboratorio.

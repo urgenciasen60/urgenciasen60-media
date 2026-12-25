@@ -61,7 +61,7 @@ El estilo es siempre el mismo (amarillo, negro y rojo; Anton e Inter; portada am
 | 27 | Taquicardia supraventricular | Ficha | Ficha 24, pendiente de revisión (11/12) |
 | 28 | Bradicardia sintomática | Ficha | Ficha 27, pendiente de revisión (18/12) |
 | 29 | Secuencia de intubación rápida | Técnica | |
-| 30 | Traumatismo craneoencefálico: a quién hacer TC | Ficha | |
+| 30 | Traumatismo craneoencefálico: a quién hacer TC | Ficha | Ficha 29, pendiente de revisión (25/12) |
 | 31 | Ecografía pulmonar: líneas A y B | Prueba | |
 | 32 | Pancreatitis aguda | Ficha | Ficha 28, pendiente de revisión (23/12) |
 | 33 | Dolor abdominal: banderas rojas | Ficha | |
@@ -83,7 +83,7 @@ El estilo es siempre el mismo (amarillo, negro y rojo; Anton e Inter; portada am
 | 49 | Síndrome confusional agudo | Ficha | |
 | 50 | Parada cardiorrespiratoria: ritmos y algoritmo | Ficha | |
 | 51 | ECG en el síndrome coronario agudo: patrones que no hay que perder | Prueba | |
-| 52 | Paracentesis | Técnica | |
+| 52 | Paracentesis | Técnica | Técnica 06, carrusel pendiente de revisión (25/12); vídeo por renderizar |
 | 53 | Luxación de hombro: reducción | Técnica | |
 | 54 | Heridas, suturas y profilaxis antitetánica | Técnica | |
 | 55 | Lumbalgia: banderas rojas y cauda equina | Ficha | |

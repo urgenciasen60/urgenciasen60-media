@@ -32,7 +32,7 @@ def papel(op=1,c="17,17,17"):
     return f'background-image:linear-gradient(rgba({c},{.10*op}) 2px,transparent 2px),linear-gradient(90deg,rgba({c},{.10*op}) 2px,transparent 2px),linear-gradient(rgba({c},{.045*op}) 1px,transparent 1px),linear-gradient(90deg,rgba({c},{.045*op}) 1px,transparent 1px);background-size:90px 90px,90px 90px,18px 18px,18px 18px;'
 def _norm(t):
     """MAYÚSCULAS con seguimiento -> frase normal, respetando siglas y números."""
-    SIG={"IM","IV","UCI","ECG","EEG","TC","PL","TEP","SCA","EAP","VMNI","IBP","IDSA/ATS","PSI","CURB-65","MIR","II","FA","TV","FV","SVA","ERC","ESC","AG","HDA","TSV","ST","PH","IC","CVE","AAS","ACO","ACOD","ACV","HTA","EPOC","RCP","PCR","CPRE","AINE","TAC","PA","K","PRESC1SE-MI","ASPIRED"}
+    SIG={"IM","IV","UCI","ECG","EEG","TC","PL","TEP","SCA","EAP","VMNI","IBP","IDSA/ATS","PSI","CURB-65","MIR","II","FA","TV","FV","SVA","ERC","ESC","AG","HDA","TSV","ST","PH","IC","CVE","AAS","ACO","ACOD","ACV","HTA","EPOC","RCP","PCR","CPRE","AINE","TAC","PA","K","PRESC1SE-MI","ASPIRED","TCE","GCS","AVK","HBPM","GFAP","UCH-L1","LCR","NICE","EIAS","ACEP"}
     out=[]
     for i,w in enumerate(re.split(r'(\s+)',t)):
         if re.match(r'&\w+;$',w): out.append(w); continue   # entidades HTML: no tocar
