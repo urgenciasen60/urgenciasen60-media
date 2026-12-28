@@ -405,30 +405,18 @@ KW  - libro: 04 Punción lumbar: ¿sí o no?
 ER  - 
 
 TY  - JOUR
+AU  - de Gans, J
 AU  - van de Beek, D
-AU  - Cabellos, C
-AU  - Dzupova, O
-AU  - Esposito, S
-AU  - Klein, M
-AU  - Kloek, A T
-AU  - Leib, S L
-AU  - Mourvillier, B
-AU  - Ostergaard, C
-AU  - Pagliano, P
-AU  - Pfister, H W
-AU  - Read, R C
-AU  - Sipahi, O Resat
-AU  - Brouwer, M C
-AU  - ESCMID Study Group for Infections of the Brain (ESGIB)
-TI  - ESCMID guideline: diagnosis and treatment of acute bacterial meningitis.
-JO  - Clin Microbiol Infect
-T2  - Clinical microbiology and infection : the official publication of the European Society of Clinical Microbiology and Infectious Diseases
-PY  - 2016
-VL  - 22 Suppl 3
-SP  - S37
-EP  - 62
-AN  - 27062097
-DO  - 10.1016/j.cmi.2016.01.007
+TI  - Dexamethasone in adults with bacterial meningitis.
+JO  - N Engl J Med
+T2  - The New England journal of medicine
+PY  - 2002
+VL  - 347
+IS  - 20
+SP  - 1549
+EP  - 56
+AN  - 12432041
+DO  - 10.1056/NEJMoa021334
 KW  - libro: 04 Punción lumbar: ¿sí o no?
 ER  - 
 
@@ -444,6 +432,23 @@ SP  - S132
 EP  - S149
 AN  - 41358894
 DO  - 10.2337/dc26-S006
+KW  - libro: 05 Hipoglucemia
+ER  - 
+
+TY  - JOUR
+AU  - Glatstein, M
+AU  - Scolnik, D
+AU  - Bentur, Y
+TI  - Octreotide for the treatment of sulfonylurea poisoning.
+JO  - Clin Toxicol (Phila)
+T2  - Clinical toxicology (Philadelphia, Pa.)
+PY  - 2012
+VL  - 50
+IS  - 9
+SP  - 795
+EP  - 804
+AN  - 23046209
+DO  - 10.3109/15563650.2012.734626
 KW  - libro: 05 Hipoglucemia
 ER  - 
 
@@ -667,34 +672,6 @@ KW  - libro: 08 Hipertensión en Urgencias
 ER  - 
 
 TY  - JOUR
-AU  - van den Born, Bert-Jan H
-AU  - Lip, Gregory Y H
-AU  - Brguljan-Hitij, Jana
-AU  - Cremer, Antoine
-AU  - Segura, Julian
-AU  - Morales, Enrique
-AU  - Mahfoud, Felix
-AU  - Amraoui, Fouad
-AU  - Persu, Alexandre
-AU  - Kahan, Thomas
-AU  - Agabiti Rosei, Enrico
-AU  - de Simone, Giovanni
-AU  - Gosse, Philippe
-AU  - Williams, Bryan
-TI  - ESC Council on hypertension position document on the management of hypertensive emergencies.
-JO  - Eur Heart J Cardiovasc Pharmacother
-T2  - European heart journal. Cardiovascular pharmacotherapy
-PY  - 2019
-VL  - 5
-IS  - 1
-SP  - 37
-EP  - 46
-AN  - 30165588
-DO  - 10.1093/ehjcvp/pvy032
-KW  - libro: 08 Hipertensión en Urgencias
-ER  - 
-
-TY  - JOUR
 AU  - Køber, Lars
 AU  - Adamo, Marianna
 AU  - Ruwald, Anne-Christine
@@ -770,46 +747,6 @@ SP  - 6839
 EP  - 6857
 AN  - 42906949
 DO  - 10.1093/eurheartj/ehag744
-KW  - libro: 09 Edema agudo de pulmón e insuficiencia cardiaca
-ER  - 
-
-TY  - JOUR
-AU  - Wussler, Desiree
-AU  - Kozhuharov, Nikola
-AU  - Sabti, Zaid
-AU  - Walter, Joan
-AU  - Strebel, Ivo
-AU  - Scholl, Letizia
-AU  - Miró, Oscar
-AU  - Rossello, Xavier
-AU  - Martín-Sánchez, Francisco Javier
-AU  - Pocock, Stuart J
-AU  - Nowak, Albina
-AU  - Badertscher, Patrick
-AU  - Twerenbold, Raphael
-AU  - Wildi, Karin
-AU  - Puelacher, Christian
-AU  - du Fay de Lavallaz, Jeanne
-AU  - Shrestha, Samyut
-AU  - Strauch, Olivia
-AU  - Flores, Dayana
-AU  - Nestelberger, Thomas
-AU  - Boeddinghaus, Jasper
-AU  - Schumacher, Carmela
-AU  - Goudev, Assen
-AU  - Pfister, Otmar
-AU  - Breidthardt, Tobias
-AU  - Mueller, Christian
-TI  - External Validation of the MEESSI Acute Heart Failure Risk Score: A Cohort Study.
-JO  - Ann Intern Med
-T2  - Annals of internal medicine
-PY  - 2019
-VL  - 170
-IS  - 4
-SP  - 248
-EP  - 256
-AN  - 30690646
-DO  - 10.7326/m18-1967
 KW  - libro: 09 Edema agudo de pulmón e insuficiencia cardiaca
 ER  - 
 
@@ -1329,6 +1266,102 @@ EP  - 1275
 AN  - 39052901
 DO  - 10.2337/dci24-0032
 KW  - libro: 15 Cetoacidosis diabética
+ER  - 
+
+TY  - JOUR
+AU  - Wussler, Desiree
+AU  - Kozhuharov, Nikola
+AU  - Sabti, Zaid
+AU  - Walter, Joan
+AU  - Strebel, Ivo
+AU  - Scholl, Letizia
+AU  - Miró, Oscar
+AU  - Rossello, Xavier
+AU  - Martín-Sánchez, Francisco Javier
+AU  - Pocock, Stuart J
+AU  - Nowak, Albina
+AU  - Badertscher, Patrick
+AU  - Twerenbold, Raphael
+AU  - Wildi, Karin
+AU  - Puelacher, Christian
+AU  - du Fay de Lavallaz, Jeanne
+AU  - Shrestha, Samyut
+AU  - Strauch, Olivia
+AU  - Flores, Dayana
+AU  - Nestelberger, Thomas
+AU  - Boeddinghaus, Jasper
+AU  - Schumacher, Carmela
+AU  - Goudev, Assen
+AU  - Pfister, Otmar
+AU  - Breidthardt, Tobias
+AU  - Mueller, Christian
+TI  - External Validation of the MEESSI Acute Heart Failure Risk Score: A Cohort Study.
+JO  - Ann Intern Med
+T2  - Annals of internal medicine
+PY  - 2019
+VL  - 170
+IS  - 4
+SP  - 248
+EP  - 256
+AN  - 30690646
+DO  - 10.7326/m18-1967
+KW  - canal
+ER  - 
+
+TY  - JOUR
+AU  - van de Beek, D
+AU  - Cabellos, C
+AU  - Dzupova, O
+AU  - Esposito, S
+AU  - Klein, M
+AU  - Kloek, A T
+AU  - Leib, S L
+AU  - Mourvillier, B
+AU  - Ostergaard, C
+AU  - Pagliano, P
+AU  - Pfister, H W
+AU  - Read, R C
+AU  - Sipahi, O Resat
+AU  - Brouwer, M C
+AU  - ESCMID Study Group for Infections of the Brain (ESGIB)
+TI  - ESCMID guideline: diagnosis and treatment of acute bacterial meningitis.
+JO  - Clin Microbiol Infect
+T2  - Clinical microbiology and infection : the official publication of the European Society of Clinical Microbiology and Infectious Diseases
+PY  - 2016
+VL  - 22 Suppl 3
+SP  - S37
+EP  - 62
+AN  - 27062097
+DO  - 10.1016/j.cmi.2016.01.007
+KW  - canal
+ER  - 
+
+TY  - JOUR
+AU  - van den Born, Bert-Jan H
+AU  - Lip, Gregory Y H
+AU  - Brguljan-Hitij, Jana
+AU  - Cremer, Antoine
+AU  - Segura, Julian
+AU  - Morales, Enrique
+AU  - Mahfoud, Felix
+AU  - Amraoui, Fouad
+AU  - Persu, Alexandre
+AU  - Kahan, Thomas
+AU  - Agabiti Rosei, Enrico
+AU  - de Simone, Giovanni
+AU  - Gosse, Philippe
+AU  - Williams, Bryan
+TI  - ESC Council on hypertension position document on the management of hypertensive emergencies.
+JO  - Eur Heart J Cardiovasc Pharmacother
+T2  - European heart journal. Cardiovascular pharmacotherapy
+PY  - 2019
+VL  - 5
+IS  - 1
+SP  - 37
+EP  - 46
+AN  - 30165588
+DO  - 10.1093/ehjcvp/pvy032
+KW  - canal
 ER  - 
 
 TY  - JOUR

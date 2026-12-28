@@ -274,5 +274,15 @@ REFS={
   "corto": "Singapore Med J 2026",
   "cita": "Ong JM, Teo KSH, Thong CZY, See KC. Acute community-acquired bacterial meningitis in adults: approach and management. Singapore Med J. 2026;67(10):652-7. doi:10.4103/singaporemedj.SMJ-2025-098",
   "doi": "10.4103/singaporemedj.SMJ-2025-098"
+ },
+ "degans": {
+  "corto": "de Gans, NEJM 2002",
+  "cita": "de Gans J, van de Beek D; European Dexamethasone in Adulthood Bacterial Meningitis Study Investigators. Dexamethasone in adults with bacterial meningitis. N Engl J Med. 2002;347(20):1549-56. doi:10.1056/NEJMoa021334",
+  "doi": "10.1056/NEJMoa021334"
+ },
+ "glatstein": {
+  "corto": "Glatstein, Clin Toxicol 2012",
+  "cita": "Glatstein M, Scolnik D, Bentur Y. Octreotide for the treatment of sulfonylurea poisoning. Clin Toxicol (Phila). 2012;50(9):795-804. doi:10.3109/15563650.2012.734626",
+  "doi": "10.3109/15563650.2012.734626"
  }
 }

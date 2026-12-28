@@ -9,7 +9,7 @@ OUT=os.path.abspath(sys.argv[1]); os.makedirs(OUT,exist_ok=True); QUE=sys.argv[2
 def m(t):
     t=re.sub(r'([<>≥≤±]) (\d)',"\\1\u00a0\\2",t)
     t=html.escape(t,quote=False); t=re.sub(r'\*\*(.+?)\*\*',r'<b>\1</b>',t); t=re.sub(r'(?<!\*)\*([^*]+?)\*',r'<i>\1</i>',t)
-    t=re.sub(r'(\d) (mg|ml|µg|UI|U|mmol|mEq|min|h|s|kg|g|l|%|cmH₂O|mmHg|años|días|puls|copias)\b',"\\1\u00a0\\2",t); t=re.sub(r'(\d) %',"\\1\u00a0%",t); t=re.sub(r'([<>≥≤±]) (\d)',"\\1\u00a0\\2",t)
+    t=re.sub(r'(\d) (mg|ml|µg|UI|U|mmol|mEq|min|h|s|kg|g|l|%|cmH₂O|mmHg|años|días|d|puls|copias)\b',"\\1\u00a0\\2",t); t=re.sub(r'(\d) %',"\\1\u00a0%",t); t=re.sub(r'([<>≥≤±]) (\d)',"\\1\u00a0\\2",t)
     t=re.sub(r'(?<![\w./])(\d[\d.,]*-\d[\d.,]*\d|\d-\d)(?![\w/])(\u00a0\S+)?',r'<span style="white-space:nowrap">\1\2</span>',t) if 'http' not in t else t
     return t.replace("†","" if FINAL else f'<sup style="color:{R};font-weight:700;font-size:.75em;line-height:0">†</sup>')
 def lee(n):
