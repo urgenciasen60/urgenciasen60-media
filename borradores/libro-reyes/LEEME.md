@@ -10,6 +10,7 @@
 3. SCACEST, ICP entre 12 y 48 h: no estaba en la ficha; marcada †.
 4. Código ictus: el despertar se cuenta desde que se le vio bien (ficha); la ESO usa el punto medio del sueño (†).
 5. HTA (cotejada el 28/12 con la ESC 2024): en el embarazo la emergencia empieza en 160/110 mantenida 15 min; magnesio 4 g y 1 g/h; feocromocitoma, fentolamina o labetalol. La Ficha 08 no recoge el umbral del embarazo.
+6. Punción lumbar (ESCMID 2016, leída el 28/12): dexametasona tardía hasta 4 h tras el antibiótico (otras fuentes, 12 h); ampicilina desde los 50 años y también con diabetes o cáncer; se añade la profilaxis de contactos. La ESCMID pide TC solo con GCS < 10; el libro mantiene < 15 (IDSA) y explica la diferencia.
 
 ## Cotejado el 28/12
-El intermedio no tiene ya ninguna †. Fuentes: ESC 2024, fichas técnicas AEMPS (labetalol, dexketoprofeno, esmolol), de Gans 2002, Glatstein 2012, Ong 2026. La ESCMID 2016 y la posición ESC 2019 no se han leído y no se citan en el libro.
+El intermedio no tiene ya ninguna †. Fuentes: ESC 2024, fichas técnicas AEMPS (labetalol, dexketoprofeno, esmolol), de Gans 2002, Glatstein 2012, Ong 2026. ESCMID 2016 (PDF completo). La posición ESC 2019 no se ha leído y no se cita en el libro.

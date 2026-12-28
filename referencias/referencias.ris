@@ -421,6 +421,34 @@ KW  - libro: 04 Punción lumbar: ¿sí o no?
 ER  - 
 
 TY  - JOUR
+AU  - van de Beek, D
+AU  - Cabellos, C
+AU  - Dzupova, O
+AU  - Esposito, S
+AU  - Klein, M
+AU  - Kloek, A T
+AU  - Leib, S L
+AU  - Mourvillier, B
+AU  - Ostergaard, C
+AU  - Pagliano, P
+AU  - Pfister, H W
+AU  - Read, R C
+AU  - Sipahi, O Resat
+AU  - Brouwer, M C
+AU  - ESCMID Study Group for Infections of the Brain (ESGIB)
+TI  - ESCMID guideline: diagnosis and treatment of acute bacterial meningitis.
+JO  - Clin Microbiol Infect
+T2  - Clinical microbiology and infection : the official publication of the European Society of Clinical Microbiology and Infectious Diseases
+PY  - 2016
+VL  - 22 Suppl 3
+SP  - S37
+EP  - 62
+AN  - 27062097
+DO  - 10.1016/j.cmi.2016.01.007
+KW  - libro: 04 Punción lumbar: ¿sí o no?
+ER  - 
+
+TY  - JOUR
 AU  - American Diabetes Association Professional Practice Committee for Diabetes*
 TI  - 6. Glycemic Goals, Hypoglycemia, and Hyperglycemic Crises: Standards of Care in Diabetes-2026.
 JO  - Diabetes Care
@@ -1305,34 +1333,6 @@ SP  - 248
 EP  - 256
 AN  - 30690646
 DO  - 10.7326/m18-1967
-KW  - canal
-ER  - 
-
-TY  - JOUR
-AU  - van de Beek, D
-AU  - Cabellos, C
-AU  - Dzupova, O
-AU  - Esposito, S
-AU  - Klein, M
-AU  - Kloek, A T
-AU  - Leib, S L
-AU  - Mourvillier, B
-AU  - Ostergaard, C
-AU  - Pagliano, P
-AU  - Pfister, H W
-AU  - Read, R C
-AU  - Sipahi, O Resat
-AU  - Brouwer, M C
-AU  - ESCMID Study Group for Infections of the Brain (ESGIB)
-TI  - ESCMID guideline: diagnosis and treatment of acute bacterial meningitis.
-JO  - Clin Microbiol Infect
-T2  - Clinical microbiology and infection : the official publication of the European Society of Clinical Microbiology and Infectious Diseases
-PY  - 2016
-VL  - 22 Suppl 3
-SP  - S37
-EP  - 62
-AN  - 27062097
-DO  - 10.1016/j.cmi.2016.01.007
 KW  - canal
 ER  - 
 
