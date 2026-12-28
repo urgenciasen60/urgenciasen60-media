@@ -121,6 +121,7 @@ Próximo número libre (25/12): **Ficha 30**, **Prueba 02**, **Técnica 07**, Gu
 - Ficha 19 HDA: actualizada a la ESGE 2026 solo en `estilo27/`; las JPG de la carpeta son las de 2021 (ver `borradores/hda/NOTA-2026-12-23.md`).
 - Ficha 18 TEP: dos avisos por la guía AHA/ACC 2026 (`borradores/tep/NOTA-2026-12-23.md`).
 - PDF de Reyes con las Fichas 01-10, cuatro alternativas: `borradores/pdf-reyes/` (`tools/pdf_reyes.py` y `tools/pdf_reyes_datos.py`).
+- **28/12: libro (86 pág.) y algoritmos en tres niveles con las Fichas 01-15**, en `borradores/libro-reyes/`; referencias en `referencias/`. Pendientes de OK y de cotejar los datos con †.
 - Los casos MIR ya son 36: el PDF completo de la serie se puede montar cuando se validen.
 
 ## Aviso del 25/12/2026 (ejecución programada)
