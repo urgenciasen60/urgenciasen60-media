@@ -269,5 +269,10 @@ REFS={
   "corto": "AMF 2019",
   "cita": "García García E, González Compta X. Vértigo. AMF. 2019;15(4):184-91. [Comprobar título exacto]",
   "doi": ""
+ },
+ "singmed": {
+  "corto": "Singapore Med J 2026",
+  "cita": "Ong JM, Teo KSH, Thong CZY, See KC. Acute community-acquired bacterial meningitis in adults: approach and management. Singapore Med J. 2026;67(10):652-7. doi:10.4103/singaporemedj.SMJ-2025-098",
+  "doi": "10.4103/singaporemedj.SMJ-2025-098"
  }
 }
