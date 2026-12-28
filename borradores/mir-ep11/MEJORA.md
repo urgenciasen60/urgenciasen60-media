@@ -1,5 +1,5 @@
 # MIR 11 · Diálisis urgente y lisis tumoral · Checklist «Mejora por pieza» (6/12/2026)
-Carrusel y guion sin validar; reel sin montar.
+OK de Eduardo (28/12/2026) al carrusel y al guion. Reel montado (26 s).
 
 ## Ganchos de portada
 1. K 7,2 Y ANÚRICO: ¿DIÁLISIS YA? (propuesto; con ECG real de hiperpotasemia)

@@ -1,4 +1,4 @@
-## Episodio 11 · Diálisis urgente y lisis tumoral · PENDIENTE DE VALIDAR (borrador 6/12/2026)
+## Episodio 11 · Diálisis urgente y lisis tumoral · VALIDADO por Eduardo el 28/12/2026
 Publicación prevista (planning diario v2): mar 29/12 10:00 (carrusel, IG y TikTok). «CASOS 21-22 · EP. 11» · «Faltan 25 días». CTA B. Remite a la Ficha 02 (hiperpotasemia). Reel sin producir hasta el OK. Casos de elaboración propia; autorrevisión, sin revisor clínico independiente.
 Temas MIR de referencia (no copiados): 25-130 diálisis urgente, 25-140 lisis tumoral.
 

@@ -1,5 +1,5 @@
 # MIR 12 · Disección aórtica e isquemia arterial aguda · Checklist «Mejora por pieza» (6/12/2026)
-Carrusel y guion sin validar; reel sin montar.
+OK de Eduardo (28/12/2026) al carrusel y al guion. Reel montado (26 s).
 
 ## Ganchos de portada
 1. TA DISTINTA EN CADA BRAZO: ¿CÓDIGO INFARTO? (propuesto; con angio-TC real)

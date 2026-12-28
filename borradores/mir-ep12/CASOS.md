@@ -1,4 +1,4 @@
-## Episodio 12 · Disección aórtica e isquemia arterial aguda · PENDIENTE DE VALIDAR (borrador 6/12/2026)
+## Episodio 12 · Disección aórtica e isquemia arterial aguda · VALIDADO por Eduardo el 28/12/2026
 Publicación prevista (planning diario v2): jue 7/1 10:00 (carrusel, IG y TikTok). «CASOS 23-24 · EP. 12» · «Faltan 16 días». CTA A. Sin ficha a la que remitir. Reel sin producir hasta el OK. Casos de elaboración propia; autorrevisión.
 Temas MIR de referencia (no copiados): 25-103 disección aórtica, 25-191 imagen aórtica, 26-82 isquemia arterial aguda.
 
