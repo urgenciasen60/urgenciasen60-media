@@ -3,7 +3,7 @@ Fuentes: Boeddinghaus J, et al. Lancet 2026;408:1941-52 (PDF completo leído por
 Global 0/1 h Consortium. Lancet 2026;408:1953-68 (leído solo el resumen de PubMed el 23/12)."""
 import os,sys; sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 from estilo27 import *
-T="PAPER 01"; N=7; KW=dict(fam="PAPER"); CTA="Envíaselo a tu R1"
+T="PAPER 01"; N=7; KW=dict(fam="PAPER"); CTA="Guárdalo para tu próxima guardia"
 sub=lambda t: f'<div style="font-size:40px;font-weight:500;line-height:1.3">{t}</div>'
 P=[
 page(1,N,T,big("TROPONINA A LA HORA",150,W)+big("MISMA SEGURIDAD, MISMA ESPERA",92,Y)+sub("67.624 consultas por dolor torácico en 19 hospitales. Qué pasó al cambiar el 0/3 h por el 0/1 h."),cover=True,**KW),
