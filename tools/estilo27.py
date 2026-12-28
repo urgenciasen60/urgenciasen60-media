@@ -84,7 +84,7 @@ def page(n,total,tema,body,cover=False,ficha=None,strip=None,fam="FICHA",dark=Fa
     der=re.sub(r'\s*→','',cta) if cta else (sig or SIG.get(n) or ("Guárdalo" if ficha else "Sigue"))
     return f'''<!doctype html><html lang="es"><head><meta charset="utf-8"><style>{CSS}</style></head><body>
 <div class="pg" style="width:1080px;height:1350px;display:flex;flex-direction:column;background-color:{bg};{fondo}color:{fg};font-family:Barlow,sans-serif;overflow:hidden">
-<div style="height:14px;background:{K if cover else acento}"></div>
+<div style="height:14px;background:{K if cover and esp else acento}"></div>
 <div style="display:flex;justify-content:space-between;align-items:center;padding:34px 76px 0 76px">
 <div style="font-size:34px;font-weight:600">Urgencias en 60 <span style="opacity:.55;font-weight:400">/</span> <b>{izq}</b></div>{crono(n/total,104,fg=fg,rojo=(Y if cover and esp else acento if esp else R))}</div>
 <div class="cuerpo" style="flex:1;min-height:0;display:flex;flex-direction:column;justify-content:{"flex-end" if cover else "flex-start"};gap:34px;padding:{"0 76px 70px" if cover else "52px 76px 0" if not ficha else "30px 76px 0"}">{body}</div>
