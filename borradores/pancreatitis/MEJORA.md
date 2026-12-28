@@ -1,4 +1,4 @@
-# Ficha 28 · Pancreatitis aguda (propuesta: vie 29/1) · Mejora por pieza (23/12/2026)
+# Ficha 18 · Pancreatitis aguda (mié 30/12) · Mejora por pieza (23/12/2026)
 Carrusel sin validar. Reel sin montar: falta el OK al carrusel y a este guion.
 
 ## Ganchos de portada
@@ -17,7 +17,7 @@ Carrusel sin validar. Reel sin montar: falta el OK al carrusel y a este guion.
 3. 7-11 s: «Ritmo moderado y reevaluar»
 4. 11-15 s: «Que coma pronto. Que no le duela»
 5. 15-19 s: «Antibiótico, solo si hay infección»
-6. 19-24 s: «La pauta, en la Ficha 28» + CTA
+6. 19-24 s: «La pauta, en la Ficha 18» + CTA
 
 ## Términos de búsqueda
 pancreatitis aguda tratamiento · fluidoterapia pancreatitis · WATERFALL · BISAP · lipasa · pancreatitis urgencias · CPRE urgente · Ringer lactato pancreatitis
