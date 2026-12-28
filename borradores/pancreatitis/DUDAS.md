@@ -8,4 +8,4 @@
 - Metamizol: añadido, con su evidencia señalada (Peiró 2008, ECA piloto, n = 16; no figura en iLATAM-AP). Uso habitual en España: encuesta de 209 médicos, doi:10.1016/j.gastrohep.2023.05.006.
 - «BISAP 0-2 y estable: planta»: se mantiene.
 - Colecistectomía en el mismo ingreso: fuera, no es de Urgencias.
-Falta su OK final para programar.
+Nota de la diapo 5 reducida a la agranulocitosis. **OK final de Eduardo el 28/12/2026 (22:58).**
