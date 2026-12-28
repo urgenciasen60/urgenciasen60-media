@@ -37,6 +37,13 @@ En noviembre, el 78 % de quien abre un reel se fue antes de los 3 s.
 - **Carrusel**: sigue siendo la pieza principal. Los carruseles de TikTok (modo fotos) rinden más que los vídeos, en nuestra cuenta y en el nicho (en @mirmedic, 3,4 veces más). Todo carrusel se publica también en TikTok.
 - **Orden de producción (Eduardo, 5/12/2026):** no se produce ningún reel hasta que Eduardo confirme la ficha o el carrusel. Primero diapositivas, ficha final y pie; con el OK, el reel. Vale para piezas nuevas y revisiones.
 - **Reel**: el primer segundo sigue el punto 2, cada plano dura 4 s o menos y cada escena lleva un solo mensaje. El cierre remite a la ficha y lleva el CTA del punto 5. Objetivo: que más del 35 % pase de los 3 s.
+- **Estilo de los reels desde el 28/12/2026 (Eduardo): «El monitor».** Todo reel que se monte a partir de hoy usa esta plantilla; la de texto sobre fondo de color (`tools/reel.py`) deja de usarse para piezas nuevas.
+  - Modelo: `borradores/monitor-prototipo/mon.py`. Monitor simulado con constantes en movimiento, pitido, alarma y cronómetro; unos 15 s; cuatro fases: gancho, decisión, solución y cierre que remite a la ficha con el CTA del punto 5.
+  - Siempre con el rótulo «SIMULACIÓN». Sin dosis. Las constantes tienen que ser coherentes con la ficha y Eduardo las ve en el guion antes de montar el reel.
+  - Se mantienen la orden de producción (primero el OK de la ficha), los 340 px libres arriba, la fuente en el pie y la marca abajo.
+  - Los reels ya programados el 28/12 salen como están: pielonefritis (29/12), MIR 11 (30/12) y MIR 12 (8/1). El de la Técnica 02 (3/1) también, porque ya está validado. El de TEP se rehace con el monitor cuando la ficha tenga el OK.
+  - Series MIR, guías, papers y técnicas: mismo estilo (fondo, tipografía, sonido y cronómetro). Si la pieza tiene una imagen real (ECG, TC, radiografía), ocupa la pantalla en lugar de las constantes. El vídeo de técnica de 60 s no cambia.
+  - Revisión tras los 5 primeros reels: comparar el abandono antes de 3 s con la mediana anterior (77 %) y llevar el dato a Eduardo.
 - **Serie MIR**:
   - en vídeo, la imagen (ECG, radiografía o TC) a pantalla completa desde el primer segundo, con la pregunta encima, nunca solo texto;
   - en carrusel, la imagen va en la portada.

@@ -131,6 +131,11 @@ Próximo número libre (25/12): **Ficha 30**, **Prueba 02**, **Técnica 07**, Gu
 
 **Planning vigente:** `PLANNING.md` (versión 5, 25/11/2026), copia en el proyecto (`planning-publicaciones`). Manda sobre cualquier plan anterior de este archivo.
 
+## Decisiones de Eduardo del 28/12/2026
+- **Reels:** desde hoy, todos los que se monten llevan el estilo «El monitor» (reglas en `GUIA_PUBLICACIONES.md`, punto 4). Sustituye a la plantilla del 17/11 descrita abajo. Los ya programados no se tocan.
+- **Colaboraciones:** todavía no. Ningún hilo las propone ni contacta con otras cuentas hasta que él lo diga.
+- **PDF de Reyes:** por enlace directo, sin pedir comentario ni enviar mensajes. Historia del mié 6/1 a las 13:00 (06b) con sticker de enlace. Falta que elija versión (A, B, C o D en `borradores/pdf-reyes/`).
+
 ## Reels
 - **21/11 (Eduardo):** en la cuadrícula del perfil Instagram recorta los reels a 3:4 (quita unos 240 px arriba y abajo) y se cortaba la primera palabra. Desde ahora el contenido del reel empieza a 340 px del borde superior (`tools/reel.py`), dentro de la zona visible en la cuadrícula. Rehechos con este ajuste los reels ya programados de PL (mar 24), MIR Ep. 01 (lun 23), hipoglucemia (jue 26) y HTA (sáb 5/12).
 **Orden (Eduardo, 5/12/2026): no se produce ningún reel hasta que la ficha o el carrusel esté confirmado por él.** Cada carrusel aprobado tendrá un reel del mismo tema (unos 20 s; título arriba y marca abajo; un color de fondo por escena; varios elementos entran a la vez; golpe de zoom, transición deslizante y barra de progreso; ficha al final) que se publica al día siguiente: martes, jueves y sábado. Se generan con `tools/reel.py` (modelo: `tools/reel_anafilaxia.py`). Plantilla aprobada por Eduardo el 17/11/2026: intensidad suave (valores por defecto de `build`), unos 26 s, un color de fondo por escena, ficha al final. El reel reutiliza el contenido ya aprobado del carrusel, así que no necesita revisión clínica aparte: genera y programa el reel de cada carrusel aprobado para el día siguiente a las 21:00 (Instagram tipo REEL y TikTok).
