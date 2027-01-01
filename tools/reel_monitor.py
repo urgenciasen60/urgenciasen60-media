@@ -1,6 +1,8 @@
 """Reel «El monitor» (plantilla aprobada por Eduardo el 28/12/2026). Basado en borradores/monitor-prototipo/mon.py.
-python3 tools/reel_monitor.py <caso> <salida.mp4>     casos: pancreatitis, hda
+python3 tools/reel_monitor.py <caso> <salida.mp4>     casos: pancreatitis, hda, epistaxis, mir12, paper01
 Cambios frente al prototipo: contenido desde y=340, constantes por caso, alarma sonora suave, TA no invasiva opcional.
+1/1/2027: «clip» (imagen real o escena del propio canal a la izquierda y constantes a la derecha), «reloj» (tiempo en Urgencias en la fila grande),
+«cab» (color de la cabecera) y «calma» (sin alarma sonora ni parpadeo).
 Siempre «SIMULACIÓN» y sin dosis. Necesita cairocffi, numpy, ffmpeg y las fuentes Anton (tools/fonts, convertida a ttf) e Inter."""
 import cairocffi as c, numpy as np, subprocess, wave, math, sys, os, tempfile
 W,H,F,D=1080,1920,30,15
@@ -17,7 +19,26 @@ CASOS={
   alarma="TA BAJA",luego="TA SUBIENDO",
   gancho=("VOMITA SANGRE, EN SHOCK","HB NORMAL. ¿ESPERAS?"),A="REPITO LA HEMOGLOBINA",B="REANIMO SIN ESPERAR",
   sol="B · NO ESPERES",porque="Una Hb normal no descarta una pérdida grave",cta=("GUÁRDALO PARA TU","PRÓXIMA GUARDIA"),fin="Ficha 19 completa, en el perfil"),
+ # Técnica 02: la escena sale del reel aprobado el 6/12 (git show 77ce94a:tecnica-epistaxis/…-reel.mp4), sin sus rótulos
+ "epistaxis":dict(hr=lin(98,104,92),sp=lambda t:98,fr=None,ta=None,clip="epistaxis",
+  der=(("SpO2",lambda t:"98",C),("TA",lambda t:f"{round(lin(142,146,134)(t))}/{round(lin(84,86,80)(t))}",WH)),
+  alarma="SANGRADO NASAL",luego="POSTURA CORRECTA",
+  gancho=("SANGRA LA NARIZ","¿CABEZA HACIA ATRÁS?"),A="CABEZA HACIA ATRÁS",B="INCLINADO HACIA DELANTE",
+  sol="B · HACIA DELANTE",porque="Que no trague sangre. Y pinza en la parte blanda",cta=("GUÁRDALO PARA TU","PRÓXIMA GUARDIA"),fin="Técnica 02 completa, en el perfil"),
+ # MIR 12: tensiones del caso 23; tras la respuesta, hacia el objetivo de la solución (PAS < 120, FC <= 60)
+ "mir12":dict(hr=lin(96,102,60),sp=lambda t:97,fr=None,ta=None,clip="mir12",nota="TC real de otro paciente · Eremia 2025, CC BY",
+  der=(("TA BRAZO DERECHO",lambda t:f"{round(lin(168,168,116)(t))}/{round(lin(96,96,68)(t))}",WH),
+       ("TA BRAZO IZQUIERDO",lambda t:f"{round(lin(132,132,98)(t))}/{round(lin(80,80,60)(t))}",WH)),
+  alarma="TA DISTINTA",luego="BAJANDO TA Y FC",
+  gancho=("TA DISTINTA EN CADA BRAZO","¿CÓDIGO INFARTO?"),A="CÓDIGO INFARTO",B="BETABLOQUEANTE Y CIRUGÍA",
+  sol="B · QUIRÓFANO",porque="Disección tipo A: control de la tensión y cirugía urgente",cta=("GUÁRDALO PARA TU","PRÓXIMA GUARDIA"),fin="Este caso y la pierna fría, en el carrusel"),
+ # Paper 01: el reloj termina en 5:09 (309 min, mediana de las dos ramas)
+ "paper01":dict(hr=lin(82,84,80),sp=lambda t:98,fr=None,ta=None,reloj=lin(40,309,309),calma=True,cab=(.588,.165,.961),
+  alarma="DOLOR TORÁCICO",luego="MISMA ESPERA CON LAS DOS",
+  gancho=("TROPONINA A LA HORA","¿SALE ANTES?"),A="SÍ, SALE ANTES",B="NO, ESPERA LO MISMO",
+  sol="B · ESPERA LO MISMO",porque="No inferior en seguridad, pero no más rápida",cta=("GUÁRDALO PARA TU","PRÓXIMA GUARDIA"),fin="Paper 01 completo, en el perfil"),
 }
+RAIZ=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 q_=CASOS[sys.argv[1]]; out=os.path.abspath(sys.argv[2]); tmp=tempfile.mkdtemp()
 hr,sp=q_["hr"],q_["sp"]; frv=q_["fr"] or (lambda t:26)
 N=int((D+4)*400);tt=np.arange(N)/400-3;ph=np.cumsum([hr(max(x,0))/60/400 for x in tt])
@@ -49,23 +70,48 @@ def trace(sig,t,y,h,col,x0=40,x1=690,span=3.6):
     k2=max(1,int(span*400/w)+1);seg=sig[max(0,k-k2):k+1];v=y-seg[np.argmax(np.abs(seg))]*h
     (x.line_to if on else x.move_to)(x0+i,v);on=True
   x.stroke()
+def surf(args,w,h,n=None):   # fotogramas BGRA de ffmpeg -> superficies cairo
+  b=subprocess.run(['ffmpeg','-v','error',*args,'-pix_fmt','bgra','-f','rawvideo','-'],capture_output=True,check=True).stdout
+  L=w*h*4;return [c.ImageSurface.create_for_data(bytearray(b[i:i+L]),c.FORMAT_RGB24,w,h,w*4) for i in range(0,len(b),L)]
+CW,CH=700,530;clip=None
+if q_.get("clip")=="mir12":
+  im=surf(['-i',f'{RAIZ}/borradores/mir-ep12/assets/tc_diseccion.jpg','-vf',f'scale=-2:{CH}:flags=lanczos,crop={CW}:{CH}'],CW,CH);clip=lambda t:im[0]
+elif q_.get("clip")=="epistaxis":
+  src=os.environ.get('CLIP_EPISTAXIS',f'{RAIZ}/tecnica-epistaxis/escena-postura.mp4')
+  i1=surf(['-i',src,'-t','0.5','-vf',f'fps={F},crop=742:562:262:438,scale={CW}:{CH}:flags=lanczos'],CW,CH)
+  i2=surf(['-ss','3.5','-i',src,'-t','1.4','-vf',f'fps={F},crop=686:520:0:480,scale={CW}:{CH}:flags=lanczos'],CW,CH)
+  clip=lambda t:i1[min(len(i1)-1,int(t*F))] if t<T2 else i2[min(len(i2)-1,int((t-T2)*F*.5))]
 def ease(a):a=max(0,min(1,a));return 1-(1-a)**3
 v_=f'{tmp}/v.mp4'
 ff=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','bgra','-s',f'{W}x{H}','-r',str(F),'-i','-','-c:v','libx264','-preset','medium','-crf','18','-pix_fmt','yuv420p','-movflags','+faststart',v_],stdin=subprocess.PIPE)
 O=-60   # desplazamiento de la zona de texto respecto al prototipo
 for n in range(F*D):
-  t=n/F;al=t<T2;bl=(t*2.2)%1<.5
+  t=n/F;al=t<T2;bl=(t*2.2)%1<.5 and not q_.get('calma')
   x.set_source_rgb(.02,.025,.03);x.paint()
   x.set_source_rgba(1,1,1,.035);x.set_line_width(1)
   for gx in range(0,W,60):x.move_to(gx,414);x.line_to(gx,1120)
   for gy in range(420,1121,60):x.move_to(0,gy);x.line_to(W,gy)
   x.stroke()
-  x.set_source_rgb(*((R if bl else (.35,.03,.04)) if al else (.05,.35,.17)));x.rectangle(0,340,W,74);x.fill()
+  x.set_source_rgb(*(q_.get('cab') or ((R if bl else (.35,.03,.04)) if al else (.05,.35,.17))));x.rectangle(0,340,W,74);x.fill()
   T(q_["alarma"] if al else q_["luego"],40,394,44,WH,'Inter',b=True)
   T('SIMULACIÓN',1040,392,30,WH,'Inter','r',.85,True)
   ac=(R if bl else WH) if al else C
-  trace(ecg,t,590,115,G);T('FC',720,470,32,G,'Inter',b=True);T(str(round(hr(t))),1040,600,140,G,al='r')
-  if q_["ta"]:
+  if clip:
+    trace(ecg,t,540,92,G);T('FC',720,462,30,G,'Inter',b=True);T(str(round(hr(t))),1040,555,120,G,al='r')
+  else:
+    trace(ecg,t,590,115,G);T('FC',720,470,32,G,'Inter',b=True);T(str(round(hr(t))),1040,600,140,G,al='r')
+  if clip:
+    seps=(1120,);x.save();rr(40,578,CW,CH,14);x.clip();x.set_source_surface(clip(t),40,578);x.paint();x.restore()
+    if q_.get("nota"):
+      x.set_source_rgba(0,0,0,.7);x.rectangle(40,578+CH-38,CW,38);x.fill();T(q_["nota"],56,578+CH-12,24,WH,'Inter')
+    for i,(k,val,col) in enumerate(q_["der"]):
+      yy=640+i*265;T(k,764,yy,30,col,'Inter',b=True,mx=276);T(val(t),764,yy+125,118,(R if bl else col) if al and len(q_["der"])==2 and k.startswith('TA B') else col,mx=276)
+  elif q_.get("reloj"):
+    seps=(645,840,1120);V=(.76,.55,1)
+    trace(ple,t,800,100,C);T('SpO2',720,690,32,C,'Inter',b=True);T(str(round(sp(t))),1040,810,125,C,al='r')
+    T('TIEMPO EN',40,900,36,V,'Inter',b=True);T('URGENCIAS',40,944,36,V,'Inter',b=True);T('h:min',40,1070,32,(.6,.63,.66),'Inter',b=True)
+    m_=round(q_["reloj"](t));T(f'{m_//60}:{m_%60:02d}',1040,1075,220,V,al='r')
+  elif q_["ta"]:
     seps=(645,840,1120)
     trace(ple,t,800,100,C);T('SpO2',720,690,32,C,'Inter',b=True);T(str(round(sp(t))),1040,810,125,C,al='r')
     a,b=(round(z(t)) for z in q_["ta"]);col=(R if bl else WH) if al else WH
@@ -105,7 +151,7 @@ def tono(b,fr,dur,v):
   if k+m<len(A):A[k:k+m]+=v*np.sin(2*np.pi*fr*u)*np.minimum(1,np.minimum(u/.004,(dur-u)/.012))
 for b in beats:
   if 0<=b<D-.1:tono(b,880*2**((sp(b)-97)/12*.55),.07,.32)
-for i in range(4):
+for i in range(0 if q_.get('calma') else 4):
   for j in range(3):tono(.35+i*2.4+j*.16,620,.1,.12)   # alarma suave, solo hasta la respuesta
 w=wave.open(f'{tmp}/a.wav','wb');w.setnchannels(1);w.setsampwidth(2);w.setframerate(sr);w.writeframes((np.clip(A,-1,1)*32767).astype('<i2').tobytes());w.close()
 subprocess.run(['ffmpeg','-v','error','-y','-i',v_,'-i',f'{tmp}/a.wav','-c:v','copy','-c:a','aac','-b:a','160k','-shortest','-movflags','+faststart',out],check=True)
