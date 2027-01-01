@@ -11,13 +11,12 @@ Carrusel sin validar. Reel sin montar: falta el OK al carrusel y a este guion.
 2. Morfina de rutina en el edema de pulmón. Ya no (fórmula 2)
 3. Dos disneas bruscas, dos caminos (fórmula 3)
 
-## Guion del reel (unos 24 s, sin voz, ningún plano de más de 4 s)
-1. 0-3 s: «Pierna hinchada y disnea. ¿Dímero D?»
-2. 3-7 s: «Operada hace poco. Pulmones limpios»
-3. 7-11 s: «¿Dímero, angio-TC, fibrinólisis o casa?»
-4. 11-15 s: «Si la probabilidad es alta, imagen directa»
-5. 15-19 s: «Otro que se ahoga: crepitantes y tensión alta»
-6. 19-24 s: «No es el mismo camino. En el carrusel» + CTA
+## Guion del reel (formato «El monitor», 15 s, sin voz; 1/1/2027, falta OK)
+FC 112, SpO2 91, TA 128/76 (caso 31). La TC real entra solo en la solución, para no dar la respuesta. Cabecera: «SpO2 BAJA» y después «TEP CONFIRMADO».
+1. 0-2,4 s: «GEMELO HINCHADO Y DISNEA» / «¿DÍMERO D?»
+2. 2,4-9,5 s: DECIDE. A «DÍMERO D» · B «ANGIO-TC DIRECTA»
+3. 9,5-12,4 s: «B · ANGIO-TC DIRECTA» / «Con probabilidad alta, el dímero D no descarta»
+4. 12,4-15 s: «GUÁRDALO PARA TU PRÓXIMA GUARDIA» / «Este caso y un edema de pulmón, en el carrusel»
 
 ## Términos de búsqueda
 TEP dímero D · escala de Wells · angio-TC pulmonar · TEP MIR · edema agudo de pulmón · VMNI edema pulmonar · nitroglicerina EAP · disnea brusca

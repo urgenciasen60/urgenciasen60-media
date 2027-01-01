@@ -11,13 +11,12 @@ Carrusel sin validar. Reel sin montar: falta el OK al carrusel y a este guion.
 2. Diurético por las yugulares llenas. Nunca aquí (fórmula 2)
 3. Tres causas de shock con yugulares llenas (fórmula 3)
 
-## Guion del reel (unos 24 s, sin voz, ningún plano de más de 4 s)
-1. 0-3 s: «Yugulares llenas e hipotensión. ¿Diurético?»
-2. 3-7 s: ECG con alternancia (imagen real, si se consigue)
-3. 7-11 s: «¿Diurético, tubo, drenaje o nitro?»
-4. 11-15 s: «El corazón no se llena: hay que drenar»
-5. 15-19 s: «Y un síncope sentado, sin avisos»
-6. 19-24 s: «¿Quién ingresa? En el carrusel» + CTA
+## Guion del reel (formato «El monitor», 15 s, sin voz; 1/1/2027, falta OK)
+Izquierda, ECG real de la portada; derecha, TA y SpO2. TA 82/60 y FC 128 (caso 29). Cabecera: «TA BAJA» y después «TA SUBIENDO».
+1. 0-2,4 s: «YUGULARES LLENAS Y TA BAJA» / «¿DIURÉTICO?»
+2. 2,4-9,5 s: DECIDE. A «FUROSEMIDA» · B «DRENAR EL PERICARDIO»
+3. 9,5-12,4 s: «B · HAY QUE DRENAR» / «El corazón no se llena: el diurético lo vacía más»
+4. 12,4-15 s: «GUÁRDALO PARA TU PRÓXIMA GUARDIA» / «Este caso y un síncope, en el carrusel»
 
 ## Términos de búsqueda
 taponamiento cardiaco · tríada de Beck · alternancia eléctrica · pulso paradójico · pericardiocentesis · síncope alto riesgo · criterios de ingreso síncope · bloqueo de rama izquierda síncope

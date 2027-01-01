@@ -1,4 +1,5 @@
-# MIR 16 · TEP y edema agudo de pulmón (casos 31-32, sáb 16/1) · Dudas para Eduardo (23/12/2026)
-1. La preferencia por HBPM frente a heparina sódica viene del resumen oficial de la guía AHA/ACC 2026, no del texto completo. La ESC 2019 mantenía la sódica en el TEP inestable.
-2. Esto toca a la Ficha 18 (mié 30/12): ver `borradores/tep/NOTA-2026-12-23.md`.
-3. Portada de texto: la imagen real está por conseguir. PMC pidió un CAPTCHA esta noche y no se tocó. Una angio-TC con TEP en silla de montar iría bien.
+# MIR 16 · TEP y edema agudo de pulmón (casos 31-32, sáb 16/1) · Estado 1/1/2027
+Correcciones aprobadas por Eduardo el 1/1 y aplicadas. Falta su OK final al carrusel y al guion del reel.
+1. HBPM antes que heparina sódica: cerrada. Cotejado con la guía AHA/ACC 2026 al preparar la Guía 03 (clase 1 en C1-E1).
+2. Quitada la remisión a la «Ficha 18 (TEP)»: la 18 es pancreatitis. La Guía 03 de TEP sale el 24/1, después del examen.
+3. Portada: Dodge y Kang, Cureus 2026, fig. 3. La página del artículo indica CC-BY 4.0 (vista el 1/1/2027).
