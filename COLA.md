@@ -149,7 +149,7 @@ Próximo número libre (1/1/2027): **Ficha 31**, **Prueba 02**, **Técnica 07**,
 ## Decisiones de Eduardo del 01/01/2027
 - **Reels aprobados sin publicar, todos en estilo «El monitor».** Rehechos el 1/1 con `tools/reel_monitor.py`: epistaxis (`epistaxis`, dom 3/1 12:00), MIR 12 (`mir12`, vie 8/1 21:00) y Paper 01 (`paper01`, sin programar; pie nuevo en `borradores/paper-presc1se/pie-reel.txt`). Sustituyen a los antiguos en Metricool y Buffer. Pancreatitis y HDA ya cumplían. No volver a generar estos tres con `reel_mir_11_12.py` ni `reel_paper_presc1se.py`.
 - **PDF de Reyes:** `borradores/libro-reyes/Algoritmos 2 - Intermedio.pdf` (15 temas). Falta ajustar la página del asma a la GEMA 6.0 antes de publicar el enlace. Historia 06b rehecha: «15 algoritmos de urgencias, en un PDF».
-- **CTA:** los pies de los seis envíos ya programados (reel Ficha 18, MIR 12 y su reel) pasan a «Guárdalo para tu próxima guardia». Los archivos del repositorio llevan también el CTA nuevo dentro de la imagen y del vídeo; **los subidos a Buffer, no**: pendiente de OK para sustituirlos.
+- **CTA:** los pies de los seis envíos ya programados (reel Ficha 18, MIR 12 y su reel) pasan a «Guárdalo para tu próxima guardia». Los archivos del repositorio llevan también el CTA nuevo dentro de la imagen y del vídeo; sustituidos también en Buffer el 1/1 con el OK de Eduardo: vídeo de pancreatitis (6b379c5c6e8ec2f4b15385fc) y diapositiva 7 del MIR 12 (6b379c5e8396a525d2ace747), IG y TikTok, sin cambiar fechas.
 - **Guía 03 = TEP (AHA/ACC 2026).** La pericarditis queda para más adelante, sin fecha.
 - **Asma:** manda la GEMA por encima de SEMES. La vigente es la **GEMA 6.0 (25/11/2026)**; la Ficha 03 se hizo con la 5.5.
 
