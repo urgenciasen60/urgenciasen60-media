@@ -15,7 +15,7 @@ FICHAS = [
  ("01a-primer-paciente", "Vie 1/1", "12:00", "PREGUNTAS", "Texto: «Mi primer paciente del año fue…»", "Por la tarde, comparte 3-4 respuestas sin datos identificables sobre la plantilla 01b (ver paso 6)."),
  ("05a-carta-reyes", "Mar 5/1", "12:00", "PREGUNTAS", "Texto: «Queridos Reyes, os pido…»", "Guarda las mejores para la plantilla 06a del día 6."),
  ("05b-encuesta-reyes", "Mar 5/1", "19:00", "ENCUESTA", "Opciones: «Una noche tranquila» / «Un adjunto que me lo explique todo»", ""),
- ("06b-regalo-pdf", "Mié 6/1", "13:00", "ENLACE", "Enlace al PDF de las 10 fichas (te lo paso cuando esté montado)", "Solo si el PDF está listo y aprobado."),
+ ("06b-regalo-pdf", "Mié 6/1", "13:00", "ENLACE", "Enlace al PDF de los 15 algoritmos (te lo paso cuando esté cerrado)", "Solo si el PDF está listo y aprobado."),
 ]
 PLANTILLAS = [("01b-plantilla-respuestas", "Vie 1/1", "21:00"), ("06a-plantilla-trajeron", "Mié 6/1", "11:00")]
 

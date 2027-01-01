@@ -23,6 +23,6 @@ Historias en `historias/`: la versión limpia se publica; la `_guia` marca dónd
 | mar 5 | 12:00 | Historia 05a «Carta a los Reyes del residente» | Preguntas | |
 | mar 5 | 19:00 | Historia 05b encuesta Reyes | Encuesta | |
 | mié 6 | 11:00 | Historia 06a plantilla «Lo que pedisteis» | — | Respuestas del día 5 |
-| mié 6 | 13:00 | Historia 06b regalo PDF | Enlace o palabra clave | Solo si la entrega está lista |
+| mié 6 | 13:00 | Historia 06b regalo PDF | Enlace | PDF de 15 algoritmos; solo con el enlace comprobado |
 
 Pendiente de Eduardo: OK clínico a la diapositiva 7 del carrusel de Nochebuena («EN LA GUARDIA»), feed sí/no el 25 y el 1 (aquí: solo historias), cómo se publican las historias con sticker (en la app o programadas sin sticker) y la mecánica del PDF.

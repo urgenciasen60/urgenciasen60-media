@@ -50,7 +50,7 @@ E["12"] = episodio("EP. 12", 16, "23", "24", "TA DISTINTA EN CADA BRAZO", "¿CÓ
   ("CONTROL INICIAL","Betabloqueante IV (labetalol o esmolol): PAS &lt; 120 mmHg y FC ≤ 60 lpm, con buena analgesia. Angio-TC de cuello a pelvis."),
   ("ISQUEMIA AGUDA (RUTHERFORD)","I: viable. IIa: hipoestesia solo en los dedos, sin déficit motor. IIb: más allá de los dedos o debilidad: revascularizar ya. III: parálisis y sin Doppler: irreversible.")],
  "<b>Las 6 P:</b> dolor, palidez, ausencia de pulso, frialdad, parestesias y parálisis. Rara vez aparecen las seis.",
- "Fuentes: Mazzolai L, et al. Guía ESC 2024 de enfermedad arterial periférica y aórtica; Björck M, et al. Guía ESVS 2020 de isquemia aguda de las extremidades.", cta="Envíaselo a tu R1",
+ "Fuentes: Mazzolai L, et al. Guía ESC 2024 de enfermedad arterial periférica y aórtica; Björck M, et al. Guía ESVS 2020 de isquemia aguda de las extremidades.", cta="Guárdalo para tu próxima guardia",
  portada=("borradores/mir-ep12/assets/tc_diseccion.jpg", "Imagen real de disección tipo A (otro paciente): Eremia IA, et al. Life 2025 · CC BY · recortada", "TA DISTINTA EN CADA BRAZO", "¿CÓDIGO INFARTO?"))
 
 if __name__ == "__main__":

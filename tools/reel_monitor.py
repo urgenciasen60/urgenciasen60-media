@@ -12,7 +12,7 @@ CASOS={
  "pancreatitis":dict(hr=lin(102,112,104),sp=lin(95,89.6,94),fr=lin(22,28,23),ta=None,
   alarma="SpO2 BAJANDO",luego="SpO2 SUBIENDO",
   gancho=("PANCREATITIS","¿SUERO A CHORRO?"),A="SUERO A CHORRO",B="RITMO MODERADO",
-  sol="B · RITMO MODERADO",porque="Más suero encharca y no mejora nada",cta=("ENVÍASELO A TU R1",),fin="Ficha 18 completa, en el perfil"),
+  sol="B · RITMO MODERADO",porque="Más suero encharca y no mejora nada",cta=("GUÁRDALO PARA TU","PRÓXIMA GUARDIA"),fin="Ficha 18 completa, en el perfil"),
  "hda":dict(hr=lin(118,134,116),sp=lambda t:97,fr=None,ta=(lin(92,76,98),lin(54,42,60)),
   alarma="TA BAJA",luego="TA SUBIENDO",
   gancho=("VOMITA SANGRE, EN SHOCK","HB NORMAL. ¿ESPERAS?"),A="REPITO LA HEMOGLOBINA",B="REANIMO SIN ESPERAR",

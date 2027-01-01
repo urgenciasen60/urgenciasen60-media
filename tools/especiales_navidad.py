@@ -85,7 +85,7 @@ HISTORIAS = [
  ("05b-encuesta-reyes", W, [h_kick("SI SOLO PUDIERAS PEDIR UNO"), h_big("¿QUÉ PIDES A LOS REYES PARA TU PRÓXIMA GUARDIA?", 118)], (360, "STICKER ENCUESTA<br>«Una noche tranquila» / «Un adjunto que me lo explique todo»"), None),
  # ---------- mié 6/1 Reyes ----------
  ("06a-plantilla-trajeron", R, [h_kick("6 DE ENERO"), h_big("LO QUE PEDISTEIS A LOS REYES", 140)], (760, "AQUÍ, 3-4 RESPUESTAS<br>de la caja del día 5"), None),
- ("06b-regalo-pdf", K, [h_kick("NUESTRO REGALO DE REYES", Y), h_big("LAS 10 PRIMERAS FICHAS, EN UN PDF", 150, W), h_txt("Para llevarlas en el móvil a la guardia.", 54, Y, 700)], (260, "SOLO SI ESTÁ LISTA LA ENTREGA<br>Sticker enlace o «Comenta FICHAS»"), None),
+ ("06b-regalo-pdf", K, [h_kick("NUESTRO REGALO DE REYES", Y), h_big("15 ALGORITMOS DE URGENCIAS, EN UN PDF", 150, W), h_txt("Uno por página, para llevarlos en el móvil a la guardia.", 54, Y, 700)], (260, "STICKER ENLACE<br>«Descárgalo aquí»"), None),
 ]
 
 def carrusel_nochebuena():

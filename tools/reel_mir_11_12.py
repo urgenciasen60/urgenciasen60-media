@@ -1,6 +1,6 @@
 """Reels de Cuenta atrás MIR, episodios 11 y 12 (28/12/2026), según GUIA_PUBLICACIONES: imagen real a pantalla
 desde el primer segundo, gancho ≤ 3 s, planos ≤ 4 s, sin voz, CTA único igual que el carrusel.
-MIR 11: fórmula 1 (decisión), CTA B. MIR 12: fórmula 2 («no con esta aorta»), CTA A.
+MIR 11: fórmula 1 (decisión), CTA B. MIR 12: fórmula 2 («no con esta aorta»), CTA B (28/12).
 python3 tools/reel_mir_11_12.py <11|12> <dir_salida> [frames]"""
 import os, sys, subprocess; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from reel import *
@@ -27,7 +27,7 @@ E = {
  PIENSA,
  (Y, [kicker("RESPUESTA") + sp(24) + big("B · QUIRÓFANO", 150, R), txt("Tipo A: control de la tensión y cirugía urgente", 60)], [(1, 1.4), (2, 3.0)]),
  (R, [big("¿Y LA PIERNA FRÍA?", 140), txt("El otro caso: ¿Doppler mañana o revascularizar ya?", 60, Y)], [(2, 3.0)]),
- fin("12", "Envíaselo a tu R1")],
+ fin("12", "Guárdalo para tu próxima guardia")],
 }
 ep = sys.argv[1]; out = os.path.abspath(sys.argv[2])
 if len(sys.argv) > 3: print(build(E[ep], "MIR", out, "x.mp4", frames_only=True)); sys.exit()

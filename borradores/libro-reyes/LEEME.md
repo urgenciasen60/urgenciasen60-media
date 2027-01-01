@@ -1,8 +1,10 @@
-# Libro y algoritmos de Reyes, 15 temas (28/12/2026). Pendiente de OK de Eduardo
+# Libro y algoritmos de Reyes, 15 temas (28/12/2026). Intermedio elegido para Reyes (OK de Eduardo, 1/1/2027)
 - `Algoritmos 1 - Basico.pdf`, `2 - Intermedio`, `3 - Avanzado` (A4) y `Libro de consulta.pdf` (A5).
 - Texto: `tools/libro/NN.md`. Generador: `python3 tools/libro_reyes.py <carpeta>`. `FINAL=1` quita las marcas †: solo cuando estén cotejadas.
 - Referencias: `referencias/referencias.xlsx` y `.ris` (`python3 tools/referencias.py`). Al citar una fuente nueva, añadirla a `tools/libro/refs.py` o con su DOI en el pie; los metadatos salen de `referencias/pubmed.json`.
 - † = dato que no se ha leído en la fuente original. Lista completa en la hoja «Datos por cotejar».
+
+**Bloqueo antes de publicar:** la página del asma usa la GEMA 5.5 y SEMES 2026. La GEMA 6.0 (25/11/2026) mantiene SaO₂ > 92 %, pero cambia la clasificación (no grave, grave, muy grave; corte en 92 %) y valora el alta a la hora. Visto solo en extractos: falta el PDF.
 
 ## Diferencias con las fichas publicadas
 1. Hiperpotasemia: la UKKA (julio de 2026) usa 30 ml de gluconato cálcico en 10 min; la ficha, 10 ml en 2-3 min. El libro mantiene la ficha y cita la otra.
