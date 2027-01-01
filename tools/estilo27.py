@@ -108,7 +108,7 @@ def _nb(h):
     return "".join(p)
 AJUSTE='''(max)=>{const c=document.querySelector('.cuerpo');const w=document.createElement('div');w.style.cssText='display:flex;flex-direction:column;gap:'+getComputedStyle(c).gap;while(c.firstChild)w.appendChild(c.firstChild);c.appendChild(w);
 const cs=getComputedStyle(c);const H=c.clientHeight-parseFloat(cs.paddingTop)-parseFloat(cs.paddingBottom)-26,L=c.clientWidth-parseFloat(cs.paddingLeft)*2;
-let z=max;for(;z>.6;z-=.01){w.style.zoom=z;const r=w.getBoundingClientRect();let ov=false;for(const x of w.querySelectorAll('*')){if(x.getBoundingClientRect().right>76+L+4){ov=true;break}}if(r.height<=H&&!ov)break}return z}'''
+let z=max;for(;z>.6;z-=.01){w.style.zoom=z;const r=w.getBoundingClientRect();let ov=false;for(const x of w.querySelectorAll('*')){if(!x.closest('.sangra')&&x.getBoundingClientRect().right>76+L+4){ov=true;break}}if(r.height<=H&&!ov)break}return z}'''
 JS='''()=>{const e=[];const c=document.querySelector('.cuerpo');const C=c.getBoundingClientRect();
 for(const x of c.querySelectorAll('*')){const r=x.getBoundingClientRect();if(!r.width)continue;if(r.right>1080-40||r.left<40)e.push('ancho:'+x.textContent.slice(0,40));if(r.bottom>C.bottom+2||r.top<C.top-2)e.push('alto:'+x.textContent.slice(0,40))}return [...new Set(e)].slice(0,4)}'''
 def render(pages,outdir,slug,q=92):
@@ -147,7 +147,7 @@ def mpage(n,total,body,right,foot,verde=False,cover=False):
 <div style="height:92px;background:{K};color:{W};display:flex;justify-content:space-between;align-items:center;padding:0 76px;font-size:34px;font-weight:700"><div style="color:{Y}">@urgenciasen60</div><div class="sig">{foot}</div></div></div></body></html>'''
 def episodio(ep,dias,h1,h2,tema,casos,clave_t,clave,extra,fuentes,cta,portada=None):
     c=[2*int(ep)-1,2*int(ep)]; P=[]; img=""
-    if portada and os.path.exists(portada[0]): img=f'<div style="margin:0 -30px"><img src="file://{portada[0]}" style="width:100%;display:block"><div style="font-size:20px;opacity:.8;margin-top:6px">{portada[1]}</div></div>'
+    if portada and os.path.exists(portada[0]): img=f'<div class="sangra" style="margin:0 -30px"><img src="file://{portada[0]}" style="width:100%;display:block"><div style="font-size:25px;opacity:.9;margin:8px 30px 0">{portada[1]}</div></div>'
     P.append(mpage(1,7,f'''<div style="font-family:Kalam;font-weight:700;font-size:58px;color:{Y};transform:rotate(-3deg);transform-origin:left">faltan {dias} días</div>{img}
 <div class="big" style="{A};font-size:{96 if img else 128}px">{h1}</div><div class="big" style="{A};font-size:{74 if img else 92}px;color:{Y}">{h2}</div><div style="font-size:40px;font-weight:500">{tema}</div>''',f"Casos {c[0]} y {c[1]}","Decide antes de pasar",True,True))
     def caso(k,x,n):
