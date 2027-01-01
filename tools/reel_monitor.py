@@ -1,5 +1,5 @@
 """Reel «El monitor» (plantilla aprobada por Eduardo el 28/12/2026). Basado en borradores/monitor-prototipo/mon.py.
-python3 tools/reel_monitor.py <caso> <salida.mp4>     casos: pancreatitis, hda, epistaxis, mir12, paper01
+python3 tools/reel_monitor.py <caso> <salida.mp4>     casos: pancreatitis, hda, epistaxis, mir12, paper01, tep
 Cambios frente al prototipo: contenido desde y=340, constantes por caso, alarma sonora suave, TA no invasiva opcional.
 1/1/2027: «clip» (imagen real o escena del propio canal a la izquierda y constantes a la derecha), «reloj» (tiempo en Urgencias en la fila grande),
 «cab» (color de la cabecera) y «calma» (sin alarma sonora ni parpadeo).
@@ -37,6 +37,11 @@ CASOS={
   alarma="DOLOR TORÁCICO",luego="MISMA ESPERA CON LAS DOS",
   gancho=("TROPONINA A LA HORA","¿SALE ANTES?"),A="SÍ, SALE ANTES",B="NO, ESPERA LO MISMO",
   sol="B · ESPERA LO MISMO",porque="No inferior en seguridad, pero no más rápida",cta=("GUÁRDALO PARA TU","PRÓXIMA GUARDIA"),fin="Paper 01 completo, en el perfil"),
+ # Guía 03: la TA se mantiene normal (ta_ok: nunca en rojo); el aviso está en la cabecera
+ "tep":dict(hr=lin(112,124,112),sp=lin(93,90,94),fr=None,ta=(lambda t:108,lambda t:70),ta_ok=True,
+  alarma="LACTATO ALTO, NO ORINA",luego="TEP CATEGORÍA D2",
+  gancho=("TEP CON TENSIÓN NORMAL","¿ESTÁ ESTABLE?"),A="SÍ, ESTÁ ESTABLE",B="NO, ESTÁ EN SHOCK",
+  sol="B · SHOCK NORMOTENSIVO",porque="La tensión aguanta, los órganos no",cta=("GUÁRDALO PARA TU","PRÓXIMA GUARDIA"),fin="Guía 03 completa, en el perfil"),
 }
 RAIZ=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 q_=CASOS[sys.argv[1]]; out=os.path.abspath(sys.argv[2]); tmp=tempfile.mkdtemp()
@@ -114,7 +119,7 @@ for n in range(F*D):
   elif q_["ta"]:
     seps=(645,840,1120)
     trace(ple,t,800,100,C);T('SpO2',720,690,32,C,'Inter',b=True);T(str(round(sp(t))),1040,810,125,C,al='r')
-    a,b=(round(z(t)) for z in q_["ta"]);col=(R if bl else WH) if al else WH
+    a,b=(round(z(t)) for z in q_["ta"]);col=(R if bl else WH) if al and not q_.get("ta_ok") else WH
     T('TA',40,900,40,WH,'Inter',b=True);T('mmHg',40,1070,32,(.6,.63,.66),'Inter',b=True)
     T(f'{a}/{b}',1040,1075,220,col,al='r')
   else:
