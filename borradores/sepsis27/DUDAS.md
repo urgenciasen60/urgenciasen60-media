@@ -3,3 +3,7 @@
 2. La diapositiva 3 (betabloqueado, hipertenso, anciano) es razonamiento clínico, no lista de la guía.
 3. Fascitis «quirófano sin esperar a la TC si es evidente»: criterio quirúrgico general, sin cita en estas fuentes.
 4. Volumen: van el enfoque español (individualizar) y la referencia SSC (30 ml/kg), igual que en la Ficha 23.
+
+## 1/1/2027: APLAZADA por Eduardo (repite casi toda la Guía 01). Sin fecha
+Aplicado: fuera la dilución de noradrenalina (200 µg/ml) de la vía periférica; PAM 60-65 si ≥ 65 años (SSC 2026); CTA nuevo.
+Al retomarla: centrarla en el paciente que engaña; separar en la diapositiva 3 el lactato de los perfiles y añadir «con sospecha de infección»; fuente para la fascitis sin TC; guion de reel en «El monitor».

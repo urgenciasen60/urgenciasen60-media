@@ -1,5 +1,5 @@
 # Ficha 24 · TSV de QRS estrecho: checklist «Mejora por pieza» (11/12/2026)
-Carrusel hecho; sin reel (se monta tras el OK de la ficha y del guion). Sin programar. CTA A «Envíaselo a tu R1».
+Carrusel revisado el 1/1/2027, línea 2027; sin reel (se monta tras el OK de la ficha y del guion). Sin programar. CTA «Guárdalo para tu próxima guardia».
 
 ## Ganchos de portada
 - **A (usado): «Sopla y piernas arriba antes de la adenosina»**
@@ -7,21 +7,17 @@ Carrusel hecho; sin reel (se monta tras el OK de la ficha y del guion). Sin prog
 - C: «6, 12… y 18»
 
 ## Ganchos de reel (sin cifras ni dosis)
-- **A (propuesto, fórmula 2: lo que ya no se hace, con la guía): «Valsalva clásica de entrada. Ya no.»** (ESC 2019, REVERT)
-- B (fórmula 1): «Taquicardia a las 4 de la mañana, estable: ¿adenosina ya?»
-- C (fórmula 3): «3 cosas antes de tocar la adenosina»
+- **A (propuesto, fórmula 1): «Taquicardia y estable. ¿Adenosina ya?»**
+- B (fórmula 2): «Valsalva clásica de entrada. Ya no.»
+- C (fórmula 3): «3 cosas antes de la adenosina»
 
-## Guion del reel (unos 26 s, sin voz, música del canal; ningún plano > 4 s)
-| Tiempo | Texto en pantalla | Visual |
+## Guion «El monitor» (15 s, sin voz, rótulo SIMULACIÓN; pendiente de OK)
+| Tiempo | Monitor | Texto |
 |---|---|---|
-| 0-3 s | Valsalva clásica de entrada. Ya no. | Tira de ECG con taquicardia regular de QRS estrecho (dibujo propio), tachón rojo |
-| 3-6 s | Primero: ¿está inestable? Cardioversión | Fondo rojo, icono de desfibrilador |
-| 6-10 s | Estable: sopla y, al acabar, piernas arriba | Silueta semisentada → tumbada con piernas elevadas |
-| 10-13 s | La modificada convierte mucho más | Dos barras (sin cifras) |
-| 13-16 s | ¿No revierte? Adenosina en bolo rápido | Jeringa + lavado y tira de ECG, golpe de zoom |
-| 16-19 s | Hay fármacos que ya no se usan aquí | Dos casillas tachadas, sin nombres |
-| 19-22 s | Al revertir, busca la onda delta | ECG en sinusal con onda delta resaltada |
-| 22-26 s | Ficha 24 en el carrusel. Envíaselo a tu R1 | Ficha final + CTA |
+| 0-3 s | FC 186, TA 118/72, SatO2 98 %, alarma; QRS estrecho regular | «Taquicardia y estable. ¿Adenosina ya?» |
+| 3-7 s | Sin cambios; cronómetro en marcha | «Antes: que sople, túmbalo y piernas arriba» |
+| 7-11 s | FC pasa a 82 en sinusal; cesa la alarma | «Revierte. Ahora, ECG: ¿hay onda delta?» |
+| 11-15 s | FC 82 estable | «Si no revierte, Ficha 24. Guárdalo para tu próxima guardia» |
 
 ## 8 términos de búsqueda
 taquicardia supraventricular · TSV urgencias · Valsalva modificada · adenosina dosis · verapamilo TSV · cardioversión sincronizada · onda delta · Wolff-Parkinson-White
