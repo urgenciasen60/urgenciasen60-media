@@ -1,0 +1,6 @@
+# Paper 03 · Lidocaína intranasal y sonda nasogástrica · Dudas para Eduardo (1/1/2027)
+1. **Presentación en España.** El ensayo usa un spray al 10 % de 10 mg por pulsación (total 40 mg). En España hay lidocaína tópica al 10 % en pulverizador; [VERIFICAR DATO CLÍNICO] que la dosis por pulsación sea también de 10 mg en la presentación de tu hospital. No pongo la dosis en miligramos en la ficha, solo en la nota de la diapositiva 3.
+2. **Comprobación de la posición.** En el ensayo se comprobó con insuflación de aire y auscultación. Muchos protocolos ya no la dan por válida (pH del aspirado o radiografía). No lo discuto en la pieza: pongo «Comprueba la posición según el protocolo de tu centro». ¿Quieres añadir una línea explícita?
+3. **Tamaño del efecto.** El 98 % frente al 28 % a la primera es muy llamativo (un operador, un centro, registro retrospectivo y ciego imperfecto); lo digo en la diapositiva de límites. El metaanálisis de 2018 (10 ensayos) no encontró menos intentos ni menos dificultad. ¿Te parece bien el tono «con prudencia»?
+4. **¿Encaja como paper de médico de puerta?** Es una técnica banal y muy frecuente, aplicable esa misma noche, y lo hace a menudo enfermería: por eso uno de los hashtags es #enfermeriadeurgencias.
+5. Fecha del artículo: publicado el 25/9/2026 (entró en PubMed en diciembre). No es novedad de la semana, pero sí de 2026.

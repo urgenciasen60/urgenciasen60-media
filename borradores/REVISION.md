@@ -493,3 +493,9 @@ Dudas en `borradores/tce-leve/DUDAS.md`. Principal: **discrepancia entre guías 
 
 ## Técnica 06 · Paracentesis (25/12/2026)
 Dudas en `borradores/tecnica-paracentesis/DUDAS.md`. Principal: si la albúmina (8 g/l si > 5 l, BSG/BASL 2021) va en una técnica; «2 cm» del trayecto en Z sin fuente de guía; sin guía española de la técnica en texto completo. El vídeo v2 del 7/12 no está en el repositorio: hay que renderizarlo de nuevo.
+
+## 1/1/2027 · Ficha 30 dolor abdominal y Paper 03 lidocaína y SNG
+Dudas completas en `borradores/dolor-abdominal/DUDAS.md` y `borradores/paper-sng-lidocaina/DUDAS.md`. Resumen:
+- Ficha 30: sin fuente española; Gans 2015 solo en resumen [VERIFICAR DATO CLÍNICO]; aneurisma/ectópico y β-hCG sin cotejar esta semana con una guía en texto completo [VERIFICAR DATO CLÍNICO]; corte de edad 65 frente a 75; frase «Analgesiar no impide diagnosticar».
+- Paper 03: dosis por pulsación del spray al 10 % en España [VERIFICAR DATO CLÍNICO]; comprobación de la posición por auscultación en el ensayo; tamaño del efecto probablemente inflado.
+- Discrepancia de reglas: la skill `urgencias-control-copy` pide una pregunta como CTA; `GUIA_PUBLICACIONES.md` (punto 5) y la prueba del 1/12 piden un solo CTA sin pregunta. Se sigue la guía.

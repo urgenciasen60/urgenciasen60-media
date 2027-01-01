@@ -18,7 +18,7 @@ El estilo es siempre el mismo (amarillo, negro y rojo; Anton e Inter; portada am
 
 ## Series transversales (ideas de Claude)
 
-- **Paper en 60:** un artículo reciente que afecta a una decisión de la guardia. Solo con texto completo leído.
+- **Paper en 60:** un artículo reciente que afecta a una decisión de la guardia. Solo con texto completo leído. Paper 03 (1/1/2027): lidocaína intranasal y sonda nasogástrica.
 - **Guía nueva, ¿qué cambia?:** tres cambios prácticos cuando una sociedad actualiza una guía (ERC, ESC, SEMES, GEMA, GOLD, Surviving Sepsis).
 - **Antes y ahora:** prácticas que han cambiado con la evidencia (por ejemplo, oxígeno sistemático, sueroterapia agresiva en pancreatitis).
 - **El número de la guardia:** una cifra que conviene saber de memoria (una dosis, un umbral, un tiempo).
@@ -64,7 +64,7 @@ El estilo es siempre el mismo (amarillo, negro y rojo; Anton e Inter; portada am
 | 30 | Traumatismo craneoencefálico: a quién hacer TC | Ficha | Ficha 29, pendiente de revisión (25/12) |
 | 31 | Ecografía pulmonar: líneas A y B | Prueba | |
 | 32 | Pancreatitis aguda | Ficha | Ficha 28, pendiente de revisión (23/12) |
-| 33 | Dolor abdominal: banderas rojas | Ficha | |
+| 33 | Dolor abdominal: banderas rojas | Ficha | Ficha 30, pendiente de revisión (1/1/2027) |
 | 34 | Analgesia escalonada | Fármaco | |
 | 35 | Hemorragia en el paciente anticoagulado y reversión | Ficha | |
 | 36 | Neumotórax | Ficha | |
