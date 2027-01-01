@@ -215,15 +215,20 @@ REFS={
   "cita": "Clavería O, de Torres JP. Crisis de asma. En: Guías de actuación en Urgencias. Pamplona: Clínica Universidad de Navarra; 2018. Disponible en: https://www.cun.es/dam/cun/archivos/pdf/publicaciones-cun/urgencias/guia-actuacion-crisis-asma",
   "doi": ""
  },
- "hupm": {
-  "corto": "Protocolo HUPM",
-  "cita": "Servicio de Urgencias. Protocolo del servicio. Cádiz: Hospital Universitario Puerta del Mar. [Completar título, versión y fecha]",
+ "cuncolico": {
+  "corto": "CUN 2018",
+  "cita": "Clínica Universidad de Navarra. Cólico renal. En: Guías de actuación en Urgencias. Pamplona: Clínica Universidad de Navarra; 2018. Disponible en: https://www.cun.es/dam/cun/archivos/pdf/publicaciones-cun/urgencias/guia-actuacion-colico-renal",
   "doi": ""
  },
- "hupmab": {
-  "corto": "Guía antimicrobiana HUPM",
-  "cita": "Guía antimicrobiana. Cádiz: Hospital Universitario Puerta del Mar. Disponible en: https://guia.implemento.es [Completar versión y fecha de consulta]",
+ "samfyc": {
+  "corto": "SAMFyC 2023",
+  "cita": "Garrido Redondo N. Complicaciones agudas de la diabetes mellitus. En: Guía de diabetes mellitus, capítulo 12. Sociedad Andaluza de Medicina Familiar y Comunitaria (SAMFyC); 2023. Disponible en: https://www.samfyc.es/wp-content/uploads/2023/12/2023_guiaDMsamfyc_cap12.pdf",
   "doi": ""
+ },
+ "iusti": {
+  "corto": "IUSTI 2020",
+  "cita": "Unemo M, Ross J, Serwin AB, Gomberg M, Cusini M, Jensen JS. 2020 European guideline for the diagnosis and treatment of gonorrhoea in adults. Int J STD AIDS. 2020;31(14):NP1-17. doi:10.1177/0956462420949126",
+  "doi": "10.1177/0956462420949126"
  },
  "eau": {
   "corto": "EAU 2026",
@@ -232,7 +237,7 @@ REFS={
  },
  "garcia": {
   "corto": "García Sierra",
-  "cita": "García Sierra A, et al. Cólico nefrítico en Atención Primaria. [Completar revista, año y páginas con el original]",
+  "cita": "García Sierra A, Sánchez Merino JM, Cuenco Velasco JC, Lancina Martín A. Manejo inicial del cólico nefrítico en Atención Primaria. Criterios de derivación. En: Urología en Atención Primaria. Manual de algoritmos diagnóstico-terapéuticos. p. 81 y ss. Disponible en: https://dialnet.unirioja.es/descarga/articulo/4218699.pdf [Completar editorial, año y páginas]",
   "doi": ""
  },
  "gesida": {

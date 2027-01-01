@@ -297,11 +297,6 @@ DO  - 10.55633/s3me/REUE014.2026
 KW  - libro: 03 Crisis de asma
 ER  - 
 
-TY  - RPRT
-TI  - Servicio de Urgencias. Protocolo del servicio. Cádiz: Hospital Universitario Puerta del Mar. [Completar título, versión y fecha]
-KW  - libro: 03 Crisis de asma, 04 Punción lumbar: ¿sí o no?, 05 Hipoglucemia, 06 Cólico nefrítico
-ER  - 
-
 TY  - JOUR
 AU  - Dodd, Katherine C
 AU  - Ahmed, Fayyaz
@@ -463,6 +458,12 @@ DO  - 10.2337/dc26-S006
 KW  - libro: 05 Hipoglucemia
 ER  - 
 
+TY  - RPRT
+TI  - Garrido Redondo N. Complicaciones agudas de la diabetes mellitus. En: Guía de diabetes mellitus, capítulo 12. Sociedad Andaluza de Medicina Familiar y Comunitaria (SAMFyC); 2023. Disponible en: https://www.samfyc.es/wp-content/uploads/2023/12/2023_guiaDMsamfyc_cap12.pdf
+PY  - 2023
+KW  - libro: 05 Hipoglucemia
+ER  - 
+
 TY  - JOUR
 AU  - Glatstein, M
 AU  - Scolnik, D
@@ -481,24 +482,25 @@ KW  - libro: 05 Hipoglucemia
 ER  - 
 
 TY  - RPRT
+TI  - Clínica Universidad de Navarra. Cólico renal. En: Guías de actuación en Urgencias. Pamplona: Clínica Universidad de Navarra; 2018. Disponible en: https://www.cun.es/dam/cun/archivos/pdf/publicaciones-cun/urgencias/guia-actuacion-colico-renal
+PY  - 2018
+KW  - libro: 06 Cólico nefrítico
+ER  - 
+
+TY  - RPRT
 TI  - EAU Guidelines on Urolithiasis. Arnhem: European Association of Urology; 2026. Disponible en: https://uroweb.org/guidelines/urolithiasis [Completar panel de autores e ISBN]
 PY  - 2026
 KW  - libro: 06 Cólico nefrítico
 ER  - 
 
 TY  - RPRT
-TI  - García Sierra A, et al. Cólico nefrítico en Atención Primaria. [Completar revista, año y páginas con el original]
+TI  - García Sierra A, Sánchez Merino JM, Cuenco Velasco JC, Lancina Martín A. Manejo inicial del cólico nefrítico en Atención Primaria. Criterios de derivación. En: Urología en Atención Primaria. Manual de algoritmos diagnóstico-terapéuticos. p. 81 y ss. Disponible en: https://dialnet.unirioja.es/descarga/articulo/4218699.pdf [Completar editorial, año y páginas]
 KW  - libro: 06 Cólico nefrítico
 ER  - 
 
 TY  - RPRT
 TI  - GeSIDA, GEHEP-SEIMC, SEIP, SEMPSPGS. Documento de consenso sobre profilaxis posexposición al VIH, VHB y VHC en adultos y niños. Madrid; 2025. [Completar URL]
 PY  - 2025
-KW  - libro: 07 Profilaxis posexposición al VIH
-ER  - 
-
-TY  - RPRT
-TI  - Guía antimicrobiana. Cádiz: Hospital Universitario Puerta del Mar. Disponible en: https://guia.implemento.es [Completar versión y fecha de consulta]
 KW  - libro: 07 Profilaxis posexposición al VIH
 ER  - 
 
@@ -526,6 +528,13 @@ SP  - 1
 EP  - 56
 AN  - 40331832
 DO  - 10.15585/mmwr.rr7401a1
+KW  - libro: 07 Profilaxis posexposición al VIH
+ER  - 
+
+TY  - RPRT
+TI  - Unemo M, Ross J, Serwin AB, Gomberg M, Cusini M, Jensen JS. 2020 European guideline for the diagnosis and treatment of gonorrhoea in adults. Int J STD AIDS. 2020;31(14):NP1-17. doi:10.1177/0956462420949126
+PY  - 2020
+DO  - 10.1177/0956462420949126
 KW  - libro: 07 Profilaxis posexposición al VIH
 ER  - 
 
@@ -1424,28 +1433,6 @@ SP  - 200
 EP  - 208
 AN  - 42345989
 DO  - 10.55633/s3me/045.2026
-KW  - canal
-ER  - 
-
-TY  - JOUR
-AU  - Altman, Douglas
-AU  - Carroli, Guillermo
-AU  - Duley, Lelia
-AU  - Farrell, Barbara
-AU  - Moodley, Jack
-AU  - Neilson, James
-AU  - Smith, David
-AU  - Magpie Trial Collaboration Group
-TI  - Do women with pre-eclampsia, and their babies, benefit from magnesium sulphate? The Magpie Trial: a randomised placebo-controlled trial.
-JO  - Lancet
-T2  - Lancet (London, England)
-PY  - 2002
-VL  - 359
-IS  - 9321
-SP  - 1877
-EP  - 90
-AN  - 12057549
-DO  - 10.1016/s0140-6736(02)08778-0
 KW  - canal
 ER  - 
 
@@ -5298,16 +5285,16 @@ KW  - canal
 ER  - 
 
 TY  - RPRT
-TI  - American College of Emergency Physicians Clinical Policies Subcommittee on Mild Traumatic Brain Injury, Valente JH, Anderson JD, Paolo WF, Sarmiento K, Tomaszewski CA, et al. Clinical Policy: Critical Issues in the Management of Adult Patients Presenting to the Emergency Department With Mild Traumatic Brain Injury. Ann Emerg Med. 2023;81(5):e63-105. doi:10.1016/j.annemergmed.2023.01.014
-PY  - 2023
-DO  - 10.1016/j.annemergmed.2023.01.014
+TI  - Stiell IG, Wells GA, Vandemheen K, et al. The Canadian CT Head Rule for patients with minor head injury. Lancet. 2001;357(9266):1391-6. doi:10.1016/S0140-6736(00)04561-X
+PY  - 2001
+DO  - 10.1016/s0140-6736(00)04561-x
 KW  - canal
 ER  - 
 
 TY  - RPRT
-TI  - Stiell IG, Wells GA, Vandemheen K, et al. The Canadian CT Head Rule for patients with minor head injury. Lancet. 2001;357(9266):1391-6. doi:10.1016/S0140-6736(00)04561-X
-PY  - 2001
-DO  - 10.1016/s0140-6736(00)04561-x
+TI  - American College of Emergency Physicians Clinical Policies Subcommittee on Mild Traumatic Brain Injury, Valente JH, Anderson JD, Paolo WF, Sarmiento K, Tomaszewski CA, et al. Clinical Policy: Critical Issues in the Management of Adult Patients Presenting to the Emergency Department With Mild Traumatic Brain Injury. Ann Emerg Med. 2023;81(5):e63-105. doi:10.1016/j.annemergmed.2023.01.014
+PY  - 2023
+DO  - 10.1016/j.annemergmed.2023.01.014
 KW  - canal
 ER  - 
 
