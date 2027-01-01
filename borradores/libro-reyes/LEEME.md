@@ -21,6 +21,6 @@ El intermedio no tiene ya ninguna †. Fuentes: ESC 2024, fichas técnicas AEMPS
 Regla: el algoritmo dice lo mismo que la ficha; lo añadido lleva fuente publicada. Sin referencias al hospital.
 - **Contradecían la ficha y se han corregido:** hiperpotasemia (calcio también con K ≥ 6,5 y ECG normal; consenso español 2023, tabla 6 y box 1) y cólico (la sepsis va a Urología aunque no haya dilatación).
 - **Faltaban y se han añadido:** bictegravir, exclusiones e ITS solo si se sospechan (07); nitroglicerina en la aorta y HTA maligna (08); contraindicaciones completas de la trombólisis (10); fallo de marcapasos y bloqueo SA (11); ceftriaxona o cefotaxima en la grave, nebulizar con aire solo si retiene CO₂ (12); contraindicaciones de la cinarizina (13); clopidogrel 600, enoxaparina y relativas (14); criterios de grave (15).
-- **Quitado por no tener fuente comprobada:** alta con insulina rápida y no conducir (05), umbral de 60 años para la aorta (06), no asociar sulpirida y metoclopramida (13). Siguen en el libro, que no es público.
+- **Quitado por no tener fuente comprobada:** alta con insulina rápida y no conducir (05), umbral de 60 años para la aorta y evitar petidina (06), no asociar sulpirida y metoclopramida (13). Siguen en el libro, que no es público.
 - **Distinto de la ficha a propósito:** asma (GEMA 6.0) y umbral de 160/110 en el embarazo (ESC 2024).
 - Fuentes nuevas en lugar del hospital: SAMFyC 2023 (sulfonilureas, 48-72 h), IUSTI 2020 (ceftriaxona 1 g), CUN 2018 (cólico).
