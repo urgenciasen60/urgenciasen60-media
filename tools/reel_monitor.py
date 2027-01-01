@@ -1,5 +1,5 @@
 """Reel «El monitor» (plantilla aprobada por Eduardo el 28/12/2026). Basado en borradores/monitor-prototipo/mon.py.
-python3 tools/reel_monitor.py <caso> <salida.mp4>     casos: pancreatitis, hda, epistaxis, mir12, paper01, tep
+python3 tools/reel_monitor.py <caso> <salida.mp4>     casos: pancreatitis, hda, epistaxis, mir12, paper01, tep, toracocentesis
 Cambios frente al prototipo: contenido desde y=340, constantes por caso, alarma sonora suave, TA no invasiva opcional.
 1/1/2027: «clip» (imagen real o escena del propio canal a la izquierda y constantes a la derecha), «reloj» (tiempo en Urgencias en la fila grande),
 «cab» (color de la cabecera) y «calma» (sin alarma sonora ni parpadeo).
@@ -25,6 +25,12 @@ CASOS={
   alarma="SANGRADO NASAL",luego="POSTURA CORRECTA",
   gancho=("SANGRA LA NARIZ","¿CABEZA HACIA ATRÁS?"),A="CABEZA HACIA ATRÁS",B="INCLINADO HACIA DELANTE",
   sol="B · HACIA DELANTE",porque="Que no trague sangre. Y pinza en la parte blanda",cta=("GUÁRDALO PARA TU","PRÓXIMA GUARDIA"),fin="Técnica 02 completa, en el perfil"),
+ # Técnica 03: rayos X del propio vídeo en la pregunta y corte con la aguja en la solución (escenas en borradores/tecnica-toracocentesis/)
+ "toracocentesis":dict(hr=lin(96,100,94),sp=lin(93,92,93),fr=None,ta=None,clip="toracocentesis",
+  der=(("SpO2",lambda t:f"{round(lin(93,92,93)(t))}",C),("TA",lambda t:"128/78",WH)),
+  alarma="DERRAME PLEURAL",luego="PUNTO MARCADO CON ECO",
+  gancho=("DERRAME PLEURAL","¿DÓNDE PINCHAS?"),A="DEBAJO DE LA COSTILLA",B="ENCIMA DE LA COSTILLA DE ABAJO",
+  sol="B · ENCIMA DE LA COSTILLA",porque="El paquete vasculonervioso va por debajo",cta=("GUÁRDALO PARA TU","PRÓXIMA GUARDIA"),fin="Técnica 03 completa, en el perfil"),
  # MIR 12: tensiones del caso 23; tras la respuesta, hacia el objetivo de la solución (PAS < 120, FC <= 60)
  "mir12":dict(hr=lin(96,102,60),sp=lambda t:97,fr=None,ta=None,clip="mir12",nota="TC real de otro paciente · Eremia 2025, CC BY",
   der=(("TA BRAZO DERECHO",lambda t:f"{round(lin(168,168,116)(t))}/{round(lin(96,96,68)(t))}",WH),
@@ -86,6 +92,11 @@ elif q_.get("clip")=="epistaxis":
   i1=surf(['-i',src,'-t','0.5','-vf',f'fps={F},crop=742:562:262:438,scale={CW}:{CH}:flags=lanczos'],CW,CH)
   i2=surf(['-ss','3.5','-i',src,'-t','1.4','-vf',f'fps={F},crop=686:520:0:480,scale={CW}:{CH}:flags=lanczos'],CW,CH)
   clip=lambda t:i1[min(len(i1)-1,int(t*F))] if t<T2 else i2[min(len(i2)-1,int((t-T2)*F*.5))]
+elif q_.get("clip")=="toracocentesis":
+  d_=f'{RAIZ}/borradores/tecnica-toracocentesis'
+  i1=surf(['-i',f'{d_}/escena-rayos.jpg','-vf',f'crop=440:333:100:250,scale={CW}:{CH}:flags=lanczos'],CW,CH)
+  i2=surf(['-i',f'{d_}/escena-corte.mp4','-vf',f'fps={F},crop=440:333:80:375,scale={CW}:{CH}:flags=lanczos'],CW,CH)
+  clip=lambda t:i1[0] if t<T2 else i2[min(len(i2)-1,int((t-T2)*F))]
 def ease(a):a=max(0,min(1,a));return 1-(1-a)**3
 v_=f'{tmp}/v.mp4'
 ff=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','bgra','-s',f'{W}x{H}','-r',str(F),'-i','-','-c:v','libx264','-preset','medium','-crf','18','-pix_fmt','yuv420p','-movflags','+faststart',v_],stdin=subprocess.PIPE)
