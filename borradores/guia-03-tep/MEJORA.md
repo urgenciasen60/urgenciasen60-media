@@ -1,5 +1,5 @@
 # Guía 03 · TEP, AHA/ACC 2026 (dom 24/1/2027) · Mejora por pieza (1/1/2027)
-Carrusel, pie, ganchos y guion del reel aprobados por Eduardo el 1/1/2027. Reel montado ese día (`tools/reel_monitor.py tep`), pendiente de que lo vea; también el rótulo «TEP CATEGORÍA D2» y `pie-reel.txt`, que no estaban en el guion.
+Todo aprobado por Eduardo el 1/1/2027: carrusel, pies, ganchos y reel (`tools/reel_monitor.py tep`). Programado en Buffer (ver COLA.md).
 
 ## Ganchos de portada
 1. TEP: DE LA A LA E (usado)
