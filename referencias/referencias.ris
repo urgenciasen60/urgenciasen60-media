@@ -285,8 +285,8 @@ KW  - libro: 03 Crisis de asma
 ER  - 
 
 TY  - RPRT
-TI  - GEMA 5.5. Guía Española para el Manejo del Asma. Madrid: Luzán 5; 2025. Disponible en: https://www.gemasma.com
-PY  - 2025
+TI  - GEMA 6.0. Guía Española para el Manejo del Asma. Madrid: Sanidad y Ediciones; 2026. Disponible en: https://www.gemasma.com
+PY  - 2026
 KW  - libro: 03 Crisis de asma
 ER  - 
 
@@ -1659,6 +1659,29 @@ KW  - canal
 ER  - 
 
 TY  - JOUR
+AU  - Asciak, Rachelle
+AU  - Bedawi, Eihab O
+AU  - Bhatnagar, Rahul
+AU  - Clive, Amelia O
+AU  - Hassan, Maged
+AU  - Lloyd, Heather
+AU  - Reddy, Raja
+AU  - Roberts, Helen
+AU  - Rahman, Najib M
+TI  - British Thoracic Society Clinical Statement on pleural procedures.
+JO  - Thorax
+T2  - Thorax
+PY  - 2023
+VL  - 78
+IS  - Suppl 3
+SP  - s43
+EP  - s68
+AN  - 37433579
+DO  - 10.1136/thorax-2022-219371
+KW  - canal
+ER  - 
+
+TY  - JOUR
 AU  - Baek, Seon Ha
 AU  - Jo, You Hwan
 AU  - Ahn, Soyeon
@@ -2395,19 +2418,6 @@ SP  - 989
 EP  - 1000
 AN  - 36103415
 DO  - 10.1056/nejmoa2202884
-KW  - canal
-ER  - 
-
-TY  - JOUR
-TI  - Department of Error.
-JO  - Lancet
-T2  - Lancet (London, England)
-PY  - 2026
-VL  - 408
-IS  - 10567
-SP  - 1940
-AN  - 42987881
-DO  - 10.1016/s0140-6736(26)02203-8
 KW  - canal
 ER  - 
 

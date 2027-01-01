@@ -57,9 +57,9 @@ def salida(nombre,css,cuerpo,titulo,pag="210mm 297mm",fijo=True):
 def portada(sub,fs,tit="QUINCE FICHAS<br>PARA LA GUARDIA"):
     return f'''<div style="position:absolute;inset:0;background-color:{Y};{papel()}"><div style="position:absolute;left:9%;top:7%">{crono(1,int(150*fs))}</div><div style="position:absolute;left:9%;right:9%;bottom:9%"><div style="{A};font-size:{88*fs}px;line-height:1.04">{tit}</div><div style="font-size:{27*fs}px;font-weight:600;margin-top:{16*fs}px;line-height:1.3">{sub}</div><div style="font-size:{22*fs}px;margin-top:{26*fs}px;font-weight:700">@urgenciasen60 <span style="font-weight:400">· Reyes 2027</span></div></div></div>'''
 def cot(t,k): return "" if FINAL or "†" not in str(t["alg"][k]) else f'<b style="color:{R}">†</b> Dato pendiente de cotejar con la fuente original. '
-def algoritmos(clave,nombre,sub,maxz):
+def algoritmos(clave,nombre,sub,maxz,tit="QUINCE FICHAS<br>PARA LA GUARDIA"):
     css=ACSS+f'.p{{padding:11mm 12mm 0}}.t{{font-family:Anton;font-size:27pt;line-height:1.08;text-wrap:balance}}.i{{font-size:12pt;font-weight:600;margin:1.5mm 0 4mm;line-height:1.5}}.pie{{position:absolute;left:12mm;right:12mm;bottom:7mm;font-size:7.4pt;line-height:1.3;color:{G}}}'
-    out=f'<div class="p"><div class="tope" style="position:absolute;bottom:0"></div>{portada(sub,.9)}</div>'
+    out=f'<div class="p"><div class="tope" style="position:absolute;bottom:0"></div>{portada(sub,.9,tit)}</div>'
     for t in T:
         niv,pan=t["alg"][clave]; fl=algo(niv)
         if clave=="ALG3": c=f'<div style="display:grid;grid-template-columns:minmax(0,1fr) 56mm;gap:6mm"><div>{fl}</div><div style="display:flex;flex-direction:column;gap:3.5mm">{"".join(map(panel,pan))}</div></div>'
@@ -119,4 +119,5 @@ table{{width:100%;border-collapse:collapse;margin:1mm 0 3mm;break-inside:avoid}}
 if "basico" in QUE: algoritmos("ALG1","Algoritmos 1 - Basico","Algoritmos, nivel básico.<br>Una decisión por paso.",1.3)
 if "intermedio" in QUE: algoritmos("ALG2","Algoritmos 2 - Intermedio","Algoritmos, nivel intermedio.<br>Decisión, dosis y advertencias.",1.25)
 if "avanzado" in QUE: algoritmos("ALG3","Algoritmos 3 - Avanzado","Algoritmos, nivel avanzado.<br>Con dosis, criterios y excepciones al margen.",1.15)
+if "reyes" in QUE: algoritmos("ALG2","15-algoritmos-urgencias","Decisión, dosis y advertencias.<br>Un tema por página.",1.25,"QUINCE ALGORITMOS<br>PARA LA GUARDIA")  # versión pública, carpeta pdf/
 if "libro" in QUE: libro()

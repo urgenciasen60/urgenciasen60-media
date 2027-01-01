@@ -201,8 +201,8 @@ REFS={
   "doi": ""
  },
  "gema": {
-  "corto": "GEMA 5.5",
-  "cita": "GEMA 5.5. Guía Española para el Manejo del Asma. Madrid: Luzán 5; 2025. Disponible en: https://www.gemasma.com",
+  "corto": "GEMA 6.0",
+  "cita": "GEMA 6.0. Guía Española para el Manejo del Asma. Madrid: Sanidad y Ediciones; 2026. Disponible en: https://www.gemasma.com",
   "doi": ""
  },
  "semes-asma": {
