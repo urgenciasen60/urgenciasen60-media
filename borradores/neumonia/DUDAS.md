@@ -23,3 +23,12 @@ No consultadas: guía SEPAR posterior a 2020 (no encontré una actualización) n
 9. **SatO2 de corte.** Ingreso con SatO2 < 90 % o PaO2 < 60 (PSI modificado); gasometría si SatO2 ≤ 93 % o FR > 20 (SEMES). SEMES pone < 93 % como criterio de derivación desde Primaria. Comprueba que no confunda.
 10. **Mayores de 80 años.** Cillóniz C, et al. Arch Bronconeumol 2023;59:19-26 (doi:10.1016/j.arbres.2022.08.012; solo resumen): en ≥ 80 años con solo criterios menores, la planta puede ser aceptable. No lo incluí; podría servir para el reel «80 años, vive sola».
 11. **Pie.** Termina con el CTA y después los hashtags (mismo orden que el pie de TEP). Si el pie debe acabar literalmente en «Guárdalo para tu próxima guardia.», hay que mover los hashtags arriba. 2199 caracteres: al límite.
+
+## Revisión del 1/1/2027 (decisiones de Eduardo)
+- Antibiótico y duración según la guía antimicrobiana HUPM/H. San Carlos (guia.implemento.es/neumonias.php, leída mediante herramienta que resume: **cotejar las dosis con el texto literal**). Cierra las dudas 2, 3, 4 y 6.
+- La guía reserva meropenem 1 g/8 h a la NAC grave con criterios de IOT o vasopresores, dentro del apartado de riesgo de BLEE. No va en la ficha («otra pauta»).
+- PCT ≥ 1: apoya el ingreso, no decide sola (duda 7). Lactato ≥ 2 se mantiene.
+- Añadido: fracaso de antibiótico previo, EPOC con hipoxemia crónica (redacción propia, sin cita), oseltamivir, alergia a betalactámicos.
+- Fuera del pie: CAPE COD (Dequin 2023), que la ficha no usa.
+- Hemocultivos y antigenurias en todo ingreso: se mantiene.
+- Sin cotejar con García Gil/Mensa.

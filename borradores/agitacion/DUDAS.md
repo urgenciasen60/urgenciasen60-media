@@ -25,3 +25,10 @@ No leído completo:
 9. Contención: vigilancia cada 15 min las 2 primeras horas y después cada hora (Vieta 2017). Su protocolo pide 5 personas, cabecero a 30° y comunicar a la autoridad judicial. Lo he dejado como «comunícala según la normativa vigente». ¿Algún documento autonómico o del centro que prefieras citar?
 10. Tiamina en la abstinencia: en la tabla figura sin dosis (Vieta solo dice «vitamina B»). ¿Añadimos dosis?
 11. Parkinson: Vieta propone evitar haloperidol y considerar ziprasidona; he puesto «Atípico» en «Elige». [VERIFICAR DATO CLÍNICO: disponibilidad de ziprasidona IM en España.]
+
+## Revisión del 1/1/2027 (decisiones de Eduardo)
+- Haloperidol IM: delirium 1 mg, anciano 0,5 mg. Máximos de ficha técnica (CIMA 58345): 20 mg/día en psicosis, 10 en delirium, 5 en anciano. Volúmenes calculados para la ampolla de 5 mg/ml.
+- Combinación haloperidol 5 + midazolam 5: se mantiene solo si falla un fármaco; no con alcohol. La recoge el manual del H. U. Virgen del Rocío; Vieta 2017 prefiere monoterapia. «Ni en anciano» es criterio de redacción, sin cita.
+- Aplicado además: contraindicaciones de haloperidol, máximo de olanzapina y no en demencia, vigilancia cada 30 min tras IM, CTA «Guárdalo» y portada nueva.
+- Parkinson: «Atípico» pasa a «Quetiapina oral», evitando haloperidol, olanzapina y risperidona (Pirker W, et al. Lancet Reg Health Eur 2026;62:101569, leído solo el resumen; Parkinson's Foundation 2026). Vieta 2017 proponía ziprasidona. **Cambio posterior a las preguntas: falta el OK de Eduardo.**
+- Sin cotejar con García Gil/Mensa. Dudas 1, 3, 4, 5 y 11 cerradas salvo lo dicho.

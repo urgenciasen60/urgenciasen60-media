@@ -379,7 +379,7 @@ AVISO: el DOI del encargo para la ESGE 2021 (10.1055/a-1496-8969) corresponde a 
 
 
 ## Ficha 20 · Agitación psicomotriz (`agitacion/`), 7/12
-Detalle completo en `borradores/agitacion/DUDAS.md`.
+Detalle completo en `borradores/agitacion/DUDAS.md`. **Revisada el 1/1/2027: las decisiones están al final de ese archivo y prevalecen sobre lo que sigue.**
 
 # Ficha 20 · Agitación psicomotriz: fuentes y dudas para Eduardo (7/12/2026)
 
@@ -411,7 +411,7 @@ No leído completo:
 
 
 ## Ficha 21 · Neumonía (`neumonia/`), 7/12
-Detalle completo en `borradores/neumonia/DUDAS.md`.
+Detalle completo en `borradores/neumonia/DUDAS.md`. **Revisada el 1/1/2027: las decisiones están al final de ese archivo y prevalecen sobre lo que sigue.**
 
 # Ficha 21 · Neumonía (NAC) · Fuentes y dudas para Eduardo (7/12/2026)
 
