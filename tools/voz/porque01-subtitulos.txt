@@ -1,0 +1,18 @@
+1.3	El potasio era normal.
+2.4	Pones la insulina, y horas después, esto.
+0.9	¿Por qué?
+2.8	En la cetoacidosis, el potasio de la sangre engaña.
+2.0	Casi todo está dentro de la célula.
+2.3	Sin insulina y con acidosis, se sale.
+1.7	Y se pierde por la orina.
+2.7	El cuerpo se vacía, y la analítica, normal.
+1.5	Pero el peligro viene ahora.
+2.1	La insulina lo devuelve a la célula.
+1.8	Y en la sangre, apenas queda.
+2.0	Riesgo de arritmia.
+1.3	Por eso, potasio antes que insulina.
+2.2	¿Está bajo? La insulina espera, y repones.
+2.8	¿Es normal? Insulina, y repones también.
+2.2	Y a las 2 horas, repites.
+1.6	Las cifras, en la Ficha 15
+3.2	Envíaselo a quien vaya a poner la insulina sin ver el potasio.

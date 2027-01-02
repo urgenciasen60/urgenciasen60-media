@@ -1,5 +1,5 @@
 # «¿Por qué…?» 01 · Potasio e insulina en la cetoacidosis (borrador del 2/1/2027)
-**Pendiente del OK de Eduardo a guion, constantes y vídeo. No programar.** Encargo: `claude/encargo-reels-por-que` (proyecto). 34 s (versión 2, tras pedir Eduardo más ritmo: «el vídeo está bien, pero un poco lento»), voz D a 0,86 y subtítulos de 2-4 palabras (excepción aprobada para estos 4 reels).
+**Pendiente del OK de Eduardo a guion, constantes y vídeo. No programar.** Encargo: `claude/encargo-reels-por-que` (proyecto). 37 s (versión 3, 2/1/2027: sin voz, a petición de Eduardo; solo subtítulos y pista en silencio, la música la pone él en la app) (excepción aprobada para estos 4 reels).
 
 ## Ganchos
 - A (usado): «El potasio era normal. Pones la insulina, y horas después, esto.»
@@ -7,7 +7,7 @@
 - C: «Potasio normal. ¿Pones ya la insulina?»
 
 ## Escenas
-| Tiempo | Pantalla | Locución |
+| Tiempo | Pantalla | Subtítulo |
 |---|---|---|
 | 0-3,5 s | Monitor. K 4,6 → 2,9; 0 → 24 h; T aplanada, onda U y extrasístoles | El potasio era normal. Pones la insulina, y horas después, esto. |
 | 3,5-4 s | «¿POR QUÉ?» | ¿Por qué? |
@@ -24,4 +24,4 @@ Texto completo del consenso, en su publicación simultánea (Diabetologia 2024, 
 - La caída simulada (4,6 → 2,9) se muestra en 24 h, no en 4 h como en la versión 1. El consenso describe 1-2 mmol/l en 48 h. Pendiente del OK de Eduardo.
 - Añadido en la tarjeta de K normal: «Si orina y sin fallo renal». Pendiente del OK de Eduardo.
 
-Montaje: `tools/voz/locucion.py tools/voz/porque01.txt voz.wav 0.86 0.07 0.1` y `tools/reel_porque01.py voz.wav salida.mp4`. Portada: `portada.jpg`.
+Montaje: `tools/reel_porque01.py tools/voz/porque01-subtitulos.txt salida.mp4`. Los tiempos de la tabla son de la versión con voz; los vigentes están en ese archivo de subtítulos. En las tarjetas no hay subtítulo, porque repetiría el texto. Portada: `portada.jpg`.

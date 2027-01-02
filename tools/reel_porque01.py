@@ -1,13 +1,17 @@
 """Reel «¿Por qué…?» 01: potasio e insulina en la cetoacidosis (prueba aprobada el 2/1/2027, encargo en claude/encargo-reels-por-que).
 python3 tools/voz/locucion.py tools/voz/porque01.txt voz.wav 0.86 0.07 0.1 && python3 tools/reel_porque01.py voz.wav salida.mp4 [t1,t2,… solo fotogramas]
+Sin voz (versión 3, Eduardo 2/1/2027): python3 tools/reel_porque01.py tools/voz/porque01-subtitulos.txt salida.mp4
 Monitor -> mecanismo animado -> decisión -> CTA. Valores de K simulados; sin dosis. Fuente: Umpierrez 2024."""
 import cairocffi as c, numpy as np, subprocess, sys, os, math, wave, tempfile, random
 import soundfile as sf
 W,H,F=1080,1920,30
 Y=(1,.839,.039);R=(.92,.12,.14);G=(.2,.95,.45);C=(.25,.8,1);WH=(1,1,1);K=(.07,.07,.07);GR=(.62,.65,.69)
 voz,out=sys.argv[1],sys.argv[2]
-M=[(float(a),b) for a,b in (l.rstrip("\n").split("\t") for l in open(voz+".tiempos.txt"))]
-A0,sr0=sf.read(voz); DV=len(A0)/sr0; D=DV+1.0
+MUDO=voz.endswith('.txt')
+M=[(float(a),b) for a,b in (l.rstrip("\n").split("\t") for l in open(voz if MUDO else voz+".tiempos.txt"))]
+if MUDO:
+  ac=np.cumsum([0]+[a for a,_ in M]);M=[(float(ac[i]),b) for i,(_,b) in enumerate(M)];DV=float(ac[-1]);D=DV
+else:A0,sr0=sf.read(voz); DV=len(A0)/sr0; D=DV+1.0
 TXT=[b for _,b in M]; TXT=[s.replace("Ficha quince","Ficha 15").replace("dos horas","2 horas") for s in TXT]
 t0=[a for a,_ in M]; fin=[*(t0[1:]),DV]
 # instantes clave, por número de frase
@@ -178,6 +182,19 @@ def subt(t):
     X=540-w/2;sp=x.text_extents(' ')[4]
     for wd in l:
       on=tw[n]<=t and (n+1==len(tw) or t<tw[n+1]);T(wd,X,base+j*78,sz,Y if on else WH,'Inter',b=True);X+=x.text_extents(wd)[4]+sp;n+=1
+CLAVE=dict(era='normal.',esto='esto.',engana='engaña.',celula='célula.',sale='sale.',orina='orina.',vacia='normal.',bomba='célula.',apenas='apenas',arr='arritmia.',cifras='15')
+I2={v:k for k,v in I.items()};I2[0]='era'
+def subq(t):
+  i=max(j for j in range(len(t0)) if t0[j]<=t+1e-6);k=I2[i]
+  if k not in CLAVE:return
+  ws=TXT[i].split();L=[ws]
+  if len(TXT[i])>24:
+    j=min(range(1,len(ws)),key=lambda j:abs(len(' '.join(ws[:j]))-len(' '.join(ws[j:]))));L=[ws[:j],ws[j:]]
+  a=ease((t-t0[i])/.12) if i else 1
+  f('Inter',True);sz=74;x.set_font_size(sz);m=max(x.text_extents(' '.join(l))[4] for l in L);sz*=min(1,1000/m);x.set_font_size(sz);sp=x.text_extents(' ')[4] or sz*.28
+  for j,l in enumerate(L):
+    w=x.text_extents(' '.join(l))[4];X=540-w/2
+    for wd in l:T(wd,X,(1415 if len(L)==2 else 1460)+j*92,sz,Y if wd==CLAVE[k] else WH,'Inter',a=a,b=True);X+=x.text_extents(wd)[4]+sp
 def frame(t):
   x.set_source_rgb(.02,.025,.03);x.paint()
   if t<q('engana')-.05:monitor(t,0)
@@ -189,7 +206,7 @@ def frame(t):
     a=ease((t-q('por'))/.25);x.set_source_rgba(.02,.025,.03,.6*a);x.rectangle(0,416,W,740);x.fill();T('¿POR QUÉ?',540,860,250,Y,al='c',a=a,mx=980)
   if q('peligro')-.05<=t<q('bomba')-.05:
     a=ease((t-q('peligro'))/.25);x.set_source_rgba(.02,.025,.03,.72*a);x.rectangle(0,416,W,934);x.fill();T('EL PELIGRO',540,760,170,WH,al='c',a=a,mx=960);T('VIENE AHORA',540,940,170,R,al='c',a=a,mx=960)
-  if t<q('cta')-.05:subt(t)
+  if t<q('cta')-.05:(subq if MUDO else subt)(t)
   x.set_source_rgb(*Y);rr(330,1565,420,62,8);x.fill();T('@urgenciasen60',540,1608,38,K,'Inter','c',1,True);s.flush()
 if len(sys.argv)>3:
   for v in sys.argv[3].split(','):frame(float(v));s.write_to_png(f"{out}-{float(v):05.1f}.png")
@@ -198,6 +215,8 @@ tmp=tempfile.mkdtemp();v_=f'{tmp}/v.mp4'
 ff=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','bgra','-s',f'{W}x{H}','-r',str(F),'-i','-','-c:v','libx264','-preset','medium','-crf','18','-pix_fmt','yuv420p',v_],stdin=subprocess.PIPE)
 for n in range(int(F*D)):frame(n/F);ff.stdin.write(bytes(s.get_data()))
 ff.stdin.close();ff.wait()
+if MUDO:   # pista de silencio: la música la pone Eduardo en la app
+  subprocess.run(['ffmpeg','-v','error','-y','-i',v_,'-f','lavfi','-i','anullsrc=r=44100:cl=stereo','-c:v','copy','-c:a','aac','-shortest','-movflags','+faststart',out],check=True);sys.exit()
 # ---- audio: voz, pitido solo con el monitor en pantalla y música del canal muy baja
 sr=44100;N=int(D*sr);A=np.zeros(N);vz=np.interp(np.arange(int(DV*sr))/sr,np.arange(len(A0))/sr0,A0);A[:len(vz)]+=vz[:N]/np.abs(vz).max()*.85
 def tono(b,fr,dur,v):
