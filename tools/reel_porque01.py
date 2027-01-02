@@ -1,5 +1,5 @@
 """Reel «¿Por qué…?» 01: potasio e insulina en la cetoacidosis (prueba aprobada el 2/1/2027, encargo en claude/encargo-reels-por-que).
-python3 tools/voz/locucion.py tools/voz/porque01.txt voz.wav 0.95 && python3 tools/reel_porque01.py voz.wav salida.mp4 [t1,t2,… solo fotogramas]
+python3 tools/voz/locucion.py tools/voz/porque01.txt voz.wav 0.86 0.07 0.1 && python3 tools/reel_porque01.py voz.wav salida.mp4 [t1,t2,… solo fotogramas]
 Monitor -> mecanismo animado -> decisión -> CTA. Valores de K simulados; sin dosis. Fuente: Umpierrez 2024."""
 import cairocffi as c, numpy as np, subprocess, sys, os, math, wave, tempfile, random
 import soundfile as sf
@@ -7,7 +7,7 @@ W,H,F=1080,1920,30
 Y=(1,.839,.039);R=(.92,.12,.14);G=(.2,.95,.45);C=(.25,.8,1);WH=(1,1,1);K=(.07,.07,.07);GR=(.62,.65,.69)
 voz,out=sys.argv[1],sys.argv[2]
 M=[(float(a),b) for a,b in (l.rstrip("\n").split("\t") for l in open(voz+".tiempos.txt"))]
-A0,sr0=sf.read(voz); DV=len(A0)/sr0; D=DV+1.3
+A0,sr0=sf.read(voz); DV=len(A0)/sr0; D=DV+1.0
 TXT=[b for _,b in M]; TXT=[s.replace("Ficha quince","Ficha 15").replace("dos horas","2 horas") for s in TXT]
 t0=[a for a,_ in M]; fin=[*(t0[1:]),DV]
 # instantes clave, por número de frase
@@ -29,10 +29,10 @@ FS=400;PRE=3;NS=int((D+PRE+2)*FS);tt=np.arange(NS)/FS-PRE;ecg=np.zeros(NS);beats
 def g(tc,sg,a):
   i0=max(0,int((tc-5*sg+PRE)*FS));i1=min(NS,int((tc+5*sg+PRE)*FS));ecg[i0:i1]+=a*np.exp(-((tt[i0:i1]-tc)**2)/(2*sg*sg))
 def grav(t):   # 0 normal, 1 hipopotasemia
-  if t<q('por')+1.2:return sm((t-t0[1]-.9)/1.3)
+  if t<q('por')+1.2:return sm((t-t0[1]-.2)/.9)
   return 1.0 if q('arr')-.6<=t<q('antes') else .0
 t=-2.8;k=0
-pv=[t0[1]+2.45,q('por')+.15]; a_=q('arr'); pv+=[a_+.35,a_+1.25,a_+1.6]
+pv=[t0[1]+1.45,t0[1]+1.8]; a_=q('arr'); pv+=[a_+.1,a_+.8,a_+1.1]
 while t<D+1:
   m=grav(t);rrv=.6
   n=[p for p in pv if t<p<=t+rrv]
@@ -61,9 +61,9 @@ def grid(y0,y1):
 def cab(txt,col,der):
   x.set_source_rgb(*col);x.rectangle(0,340,W,74);x.fill();T(txt,40,394,44,WH,'Inter',b=True,mx=700);T(der,1040,392,30,WH,'Inter','r',.9,True)
 def kval(t):   # K en sangre mostrado
-  if t<q('por')+1.3:return 4.6-1.7*sm((t-t0[1]-.5)/2.0)
+  if t<q('por')+1.3:return 4.6-1.7*sm((t-t0[1]-.05)/1.3)
   if t<q('bomba')+1:return 4.6
-  return 4.6-1.7*sm((t-q('bomba')-1.2)/3.0)
+  return 4.6-1.7*sm((t-q('bomba')-.45)/2.0)
 nf=lambda v:f"{v:.1f}".replace('.',',')
 def monitor(t,t_ini,arr=False):
   kv=kval(t) if not arr else 2.9;bad=kv<3.5
@@ -72,8 +72,8 @@ def monitor(t,t_ini,arr=False):
   x.set_source_rgba(1,1,1,.14);x.set_line_width(2);x.move_to(40,800);x.line_to(1040,800);x.stroke()
   T('POTASIO',40,880,44,Y,'Inter',b=True);T('en sangre, mmol/l',40,926,32,GR,'Inter',b=True)
   T(nf(kv),1040,1095,290,R if bad else Y,al='r')
-  h=0 if t<t0[1]+.5 else 4*sm((t-t0[1]-.5)/2.0)
-  if arr:h=4
+  h=0 if t<t0[1]+.05 else 24*sm((t-t0[1]-.05)/1.3)
+  if arr:h=24
   T('TRAS LA INSULINA',40,1030,32,GR,'Inter',b=True);T(f'{int(round(h))} h',40,1112,80,WH)
 # ---- esquema
 CEL=(70,500,940,360);VY0,VY1=930,1085;ORX=880
@@ -90,15 +90,15 @@ def pos(i,t):
   wx=7*math.sin(t*1.7+p['ph']);wy=6*math.cos(t*1.3+p['ph']);a=1
   X,Yy=(cx,cy) if p['tipo']=='cel' else (bx,by)
   if i in SAL:
-    n=SAL.index(i);u=sm((t-q('sale')-.5-n*.19)/1.0);X=cx+(bx-cx)*u;Yy=cy+(by-cy)*u
+    n=SAL.index(i);u=sm((t-q('sale')-.1-n*.11)/.6);X=cx+(bx-cx)*u;Yy=cy+(by-cy)*u
     if i in PIS:
-      n=PIS.index(i);v=(t-q('orina')-.3-n*.27)/1.3
+      n=PIS.index(i);v=(t-q('orina')-.0-n*.14)/.85
       if v>0:
         u=sm(v/.55);X=bx+(ORX-bx)*u;Yy=by+((VY0+VY1)/2-by)*u
         if v>.55:Yy+=(1235-Yy)*sm((v-.55)/.45)
         a=1-cl((v-.9)/.15)
   if i in VUEL:
-    n=VUEL.index(i);u=sm((t-q('bomba')-1.3-n*.42)/.9);X=bx+(540-bx)*sm(u*1.6)+(cx-540)*sm((u-.5)*2);Yy=by+(cy-by)*u
+    n=VUEL.index(i);u=sm((t-q('bomba')-.5-n*.28)/.6);X=bx+(540-bx)*sm(u*1.6)+(cx-540)*sm((u-.5)*2);Yy=by+(cy-by)*u
   return X+wx,Yy+wy,a
 def ion(X,Yy,a,r=33):
   if a<=.01:return
@@ -106,7 +106,7 @@ def ion(X,Yy,a,r=33):
 def esquema(t):
   cab('CETOACIDOSIS, POR DENTRO',(.12,.3,.5),'ESQUEMA')
   a=ease((t-q('engana'))/.5)
-  ins=sm((t-q('bomba')-.2)/.7)
+  ins=sm((t-q('bomba')-.1)/.35)
   # célula
   x.set_source_rgba(.16,.27,.42,a);rr(*CEL,120);x.fill_preserve();x.set_source_rgba(.45,.68,.95,a);x.set_line_width(9);x.stroke()
   T('CÉLULA',CEL[0]+70,CEL[1]-14,40,(.6,.8,1),'Inter',b=True,a=a)
@@ -121,7 +121,7 @@ def esquema(t):
   col=(.2,.95,.45) if ins>.5 else (.4,.44,.5)
   x.set_source_rgba(*col,a);rr(540-62,CEL[1]+CEL[3]-34,124,84,20);x.fill();T('BOMBA',540,CEL[1]+CEL[3]+18,30,K,'Inter','c',a,True)
   if ins>0:
-    X=1180+(700-1180)*ease((t-q('bomba'))/.7);yy=CEL[1]+CEL[3]+6
+    X=1180+(700-1180)*ease((t-q('bomba'))/.35);yy=CEL[1]+CEL[3]+6
     x.set_source_rgba(1,1,1,1);rr(X,yy-31,230,62,31);x.fill();T('INSULINA',X+115,yy+12,34,(.05,.35,.17),'Inter','c',1,True)
   for i in range(len(P)):
     X,Yy,al=pos(i,t);ion(X,Yy,al*ease((t-q('celula')+.9-(i%5)*.06)/.4) if P[i]['tipo']=='cel' else al*a)
@@ -129,7 +129,7 @@ def esquema(t):
   kv=kval(t);bad=kv<3.5
   f1=cl((t-q('vacia')+.1)/.4)
   if f1>0:
-    u=ease(f1);tot=1-.52*sm((t-q('vacia')+.2)/1.8);yb=1262
+    u=ease(f1);tot=1-.52*sm((t-q('vacia')+.1)/1.1);yb=1262
     x.set_source_rgba(.02,.025,.03,.96*u);x.rectangle(0,1172,W,178);x.fill()
     for j,(lab,val,col,frac) in enumerate((('EN TODO EL CUERPO','',Y,tot),('EN LA ANALÍTICA',nf(kv),R if bad else G,kv/5.6))):
       bx=40+j*510
@@ -137,10 +137,10 @@ def esquema(t):
       x.set_source_rgba(1,1,1,.14*u);rr(bx,1246,490,56,14);x.fill();x.set_source_rgba(*(Y if j==0 else col),u);rr(bx,1246,max(28,490*frac),56,14);x.fill()
 def decide(t):
   cab('ANTES DE LA INSULINA',(.05,.35,.17),'MIRA EL POTASIO')
-  for i,(k,h,a1,a2,col) in enumerate((('bajo','K BAJO','LA INSULINA ESPERA','Primero repones',R),('normal','K NORMAL','INSULINA Y REPONES','Si está alto: insulina sin reponer',Y),('rep','SIEMPRE','REPITE A LAS 2 H','Con la insulina puesta, baja',C))):
-    a=ease((t-q(k)+.1)/.4);yy=470+i*272+40*(1-a)
+  for i,(k,h,a1,a2,col) in enumerate((('bajo','K BAJO','LA INSULINA ESPERA','Primero repones',R),('normal','K NORMAL','INSULINA Y REPONES','Si orina y sin fallo renal. K alto: insulina sola',Y),('rep','SIEMPRE','REPITE A LAS 2 H','Con la insulina puesta, baja',C))):
+    a=ease((t-q(k)+.1)/.22);yy=470+i*272+40*(1-a)
     x.set_source_rgba(1,1,1,.08*a);rr(40,yy,1000,240,24);x.fill();x.set_source_rgba(*col,a);rr(40,yy,20,240,10);x.fill()
-    T(h,100,yy+66,48,col,'Inter',b=True,a=a);T(a1,100,yy+160,92,WH,a=a,mx=900);T(a2,100,yy+213,38,GR,'Inter',b=True,a=a)
+    T(h,100,yy+66,48,col,'Inter',b=True,a=a);T(a1,100,yy+160,92,WH,a=a,mx=900);T(a2,100,yy+213,38,GR,'Inter',b=True,a=a,mx=900)
   a=1-ease((t-q('bajo')+.1)/.3)
   if a>0:T('K+',540,930,420,Y,al='c',a=a*ease((t-q('antes'))/.4))
 def cierre(t):
@@ -157,12 +157,12 @@ import re
 def trozos(i):
   ws=TXT[i].split();L=[[]];
   for w in ws:
-    if len(' '.join(L[-1]+[w]))>27:L.append([])
+    if L[-1] and (len(' '.join(L[-1]+[w]))>17 or L[-1][-1][-1] in '.,?'):L.append([])
     L[-1].append(w)
-  P2=[L[j:j+2] for j in range(0,len(L),2)];return P2
+  P2=[[l] for l in L if l];return P2
 SUB=[]
 for i in range(len(TXT)):
-  ws=TXT[i].split();pe=[len(w)+1.5+(3 if w[-1] in '.,' else 0) for w in ws];tot=sum(pe);d=fin[i]-t0[i]-.22;tw=[];a=t0[i]
+  ws=TXT[i].split();pe=[len(w)+1.5+(3 if w[-1] in '.,' else 0) for w in ws];tot=sum(pe);d=fin[i]-t0[i]-.07;tw=[];a=t0[i]
   for p_ in pe:tw.append(a);a+=p_/tot*d
   n=0
   for par in trozos(i):
@@ -170,10 +170,10 @@ for i in range(len(TXT)):
 def subt(t):
   cur=[z for z in SUB if z[0]<=t]
   if not cur:cur=SUB[:1]
-  a0,par,tw=cur[-1];n=0;base=1420 if len(par)==2 else 1460
+  a0,par,tw=cur[-1];n=0;base=1455
   big=t>=q('cta')
   for j,l in enumerate(par):
-    f('Inter',True);sz=62;x.set_font_size(sz);w=x.text_extents(' '.join(l))[4]
+    f('Inter',True);sz=88;x.set_font_size(sz);w=x.text_extents(' '.join(l))[4]
     if w>1000:sz*=1000/w;x.set_font_size(sz);w=1000
     X=540-w/2;sp=x.text_extents(' ')[4]
     for wd in l:
@@ -188,7 +188,7 @@ def frame(t):
   if q('por')-.05<=t<q('engana')-.05:
     a=ease((t-q('por'))/.25);x.set_source_rgba(.02,.025,.03,.6*a);x.rectangle(0,416,W,740);x.fill();T('¿POR QUÉ?',540,860,250,Y,al='c',a=a,mx=980)
   if q('peligro')-.05<=t<q('bomba')-.05:
-    a=ease((t-q('peligro'))/.25);x.set_source_rgba(.02,.025,.03,.72*a);x.rectangle(0,416,W,934);x.fill();T('Y ESO NO ES',540,760,150,WH,al='c',a=a,mx=960);T('LO PELIGROSO',540,930,170,R,al='c',a=a,mx=960)
+    a=ease((t-q('peligro'))/.25);x.set_source_rgba(.02,.025,.03,.72*a);x.rectangle(0,416,W,934);x.fill();T('EL PELIGRO',540,760,170,WH,al='c',a=a,mx=960);T('VIENE AHORA',540,940,170,R,al='c',a=a,mx=960)
   if t<q('cta')-.05:subt(t)
   x.set_source_rgb(*Y);rr(330,1565,420,62,8);x.fill();T('@urgenciasen60',540,1608,38,K,'Inter','c',1,True);s.flush()
 if len(sys.argv)>3:
@@ -208,6 +208,6 @@ for b_,ex in beats:
 for b_ in (t0[1]+2.3,q('arr')+.2):
   for j in range(3):tono(b_+j*.16,520,.1,.09)
 mus=f'{tmp}/m.wav';subprocess.run([sys.executable,os.path.join(os.path.dirname(os.path.abspath(__file__)),'musica.py'),mus,str(D)],check=True,stdout=subprocess.DEVNULL)
-m,ms=sf.read(mus);m=m.mean(axis=1) if m.ndim>1 else m;m=m[:N];A[:len(m)]+=m/np.abs(m).max()*.045
+m,ms=sf.read(mus);m=m.mean(axis=1) if m.ndim>1 else m;m=m[:N];A[:len(m)]+=m/np.abs(m).max()*.075
 sf.write(f'{tmp}/a.wav',np.clip(A,-1,1),sr)
 subprocess.run(['ffmpeg','-v','error','-y','-i',v_,'-i',f'{tmp}/a.wav','-c:v','copy','-c:a','aac','-b:a','160k','-af','loudnorm=I=-16:TP=-1.5','-ar','44100','-shortest','-movflags','+faststart',out],check=True)
