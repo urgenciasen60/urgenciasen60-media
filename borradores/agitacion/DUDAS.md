@@ -32,3 +32,10 @@ No leído completo:
 - Aplicado además: contraindicaciones de haloperidol, máximo de olanzapina y no en demencia, vigilancia cada 30 min tras IM, CTA «Guárdalo» y portada nueva.
 - Parkinson: «Atípico» pasa a «Quetiapina oral», evitando haloperidol, olanzapina y risperidona (Pirker W, et al. Lancet Reg Health Eur 2026;62:101569, leído solo el resumen; Parkinson's Foundation 2026). Vieta 2017 proponía ziprasidona. **Cambio posterior a las preguntas: falta el OK de Eduardo.**
 - Sin cotejar con García Gil/Mensa. Dudas 1, 3, 4, 5 y 11 cerradas salvo lo dicho.
+
+## Anciano agitado (2/1/2027, búsqueda pedida por Eduardo)
+- Oral primero: quetiapina 12,5-25 mg. IM: haloperidol 0,5 mg, repetible a los 30-60 min, máx. 2 mg/24 h (INESSS 2024: 0,25-0,5 mg, máx. 4 dosis o 2 mg/24 h; Healthcare Improvement Scotland: 0,5 mg IM, máx. 2 mg/24 h; ADEPT/ACEP 2020: 0,5-1 mg IM). Más bajo que el tope de la ficha técnica (5 mg/día).
+- Benzodiacepinas: evitar salvo abstinencia. Casey 2025 (GED Guidelines 2.0): efectos adversos 53 % con midazolam, 16 % haloperidol, 5 % quetiapina; estudios observacionales con riesgo de sesgo grave.
+- Levomepromazina: ninguna de esas guías la recoge; nomenclátor: desaconsejada en geriatría.
+- Parkinson: INESSS respalda quetiapina y desaconseja haloperidol, risperidona y olanzapina. Sustituye a la cita de Pirker 2026.
+- Detalle: proyecto, claude/anciano-agitado-evidencia.md.

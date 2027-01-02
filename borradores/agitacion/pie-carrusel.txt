@@ -4,8 +4,8 @@ Agitación psicomotriz en Urgencias, en 6 decisiones:
 1. Seguridad y desescalada verbal: entorno tranquilo, una sola voz, frases cortas.
 2. Busca hipoglucemia, hipoxia, delirium, tóxicos, abstinencia o TCE.
 3. Si colabora, vía oral antes que la inyección.
-4. Estimulantes y abstinencia alcohólica: benzodiacepina. Intoxicación etílica: haloperidol. Delirium: haloperidol a dosis baja.
-5. Haloperidol IM: 5 mg en la psicosis, 1 mg en el delirium, 0,5 mg en el anciano. ECG antes o en cuanto se deje; no con QT largo, Parkinson ni Lewy. Olanzapina IM: 10 mg, sin benzodiacepina parenteral en la hora siguiente.
+4. Estimulantes y abstinencia alcohólica: benzodiacepina. Intoxicación etílica: haloperidol. Anciano con delirium: quetiapina oral a dosis baja; evita benzodiacepinas.
+5. Haloperidol IM: 5 mg en la psicosis, 1 mg en el delirium, 0,5 mg en el anciano (máx. 2 mg/día). ECG antes o en cuanto se deje; no con QT largo, Parkinson ni Lewy. Olanzapina IM: 10 mg, sin benzodiacepina parenteral en la hora siguiente.
 6. Contención mecánica como último recurso: explica el motivo y vigila cada 15 min las 2 primeras horas.
 
 La Ficha 20 completa, en el carrusel.
@@ -15,8 +15,9 @@ Fuentes:
 2. Wilson MP, Pepper D, Currier GW, et al. The psychopharmacology of agitation: consensus statement of the American Association for Emergency Psychiatry Project BETA Psychopharmacology Workgroup. West J Emerg Med. 2012;13(1):26-34. doi:10.5811/westjem.2011.9.6866
 3. National Institute for Health and Care Excellence. Violence and aggression (NG10). London: NICE; 2015.
 4. Thiessen MEW, Godwin SA, et al. Clinical policy: severe agitation (ACEP). Ann Emerg Med. 2024;83(1):e1-e30. doi:10.1016/j.annemergmed.2023.09.010
-5. Pirker W, Ferreira JJ, Rascol O, Poewe W. Management of Parkinson's disease psychosis: a European perspective. Lancet Reg Health Eur. 2026;62:101569. doi:10.1016/j.lanepe.2025.101569
-6. Haloperidol 5 mg/ml y olanzapina 10 mg, solución inyectable. Fichas técnicas. CIMA, AEMPS.
+5. INESSS. Delirium in elderly persons in emergency departments. Québec; 2024.
+6. Casey MF, Elder NM, Fenn A, et al. Comparative safety of medications for severe agitation. J Am Geriatr Soc. 2025;73(9):2893-904. doi:10.1111/jgs.19485
+7. Haloperidol 5 mg/ml y olanzapina 10 mg, solución inyectable. Fichas técnicas. CIMA, AEMPS.
 
 Contenido formativo para profesionales sanitarios. No sustituye a los protocolos de tu centro ni al juicio clínico.
 
