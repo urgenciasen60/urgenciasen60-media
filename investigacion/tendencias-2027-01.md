@@ -1,6 +1,6 @@
 # Qué funciona en el nicho y plan de enero (investigación del 2/1/2027)
 
-**Estado: propuestas. Las decisiones del apartado 4 están pendientes de Eduardo. Nada programado se ha movido.** Une esta investigación con `claude/perfiles-referencia-2027-01` y `claude/encargo-reels-por-que`.
+**Estado: aprobado en parte el 2/1/2027 (apartado 4). Nada programado se ha movido.** Une esta investigación con `claude/perfiles-referencia-2027-01` y `claude/encargo-reels-por-que`.
 
 ## 1. La verdad incómoda
 @guardiacritica (intensivista de Alicante, contenido etiquetado como IA) publica desde el 4-6/11/2026. @urgenciasen60, desde el 16/11.
@@ -53,9 +53,9 @@ Desde el 2/12/2026, el contenido realista hecho con IA y sin etiquetar deja de r
 | Qué | Cómo | Cuándo | Quién |
 |---|---|---|---|
 | Llegar a 200 seguidores | Seguir 3-5 cuentas sanitarias afines al día y comentar en 1-2. En diciembre, los días con ≥ 3 cuentas nuevas seguidas sumaron +5,2 seguidores frente a +2,6 (asociación) | Desde el 3/1 | Eduardo |
-| Nombre del perfil | «Urgencias en 60 · Medicina de Urgencias» | 3/1 | Eduardo |
+| Nombre del perfil | «Urgencias en 60 \| Medicina de urgencias» | Hecho el 2/1 | Eduardo |
 | Estado de la cuenta | Comprobar que los reels se pueden recomendar | 3/1 | Eduardo |
-| Reel de la insulina | Publicarlo con música. Adelantarlo del 20/1 al lun 11/1 a las 21:00 para saber antes si funciona | Si da el OK | Eduardo pone la música |
+| Reel de la insulina | Publicarlo con música, a mano, en Instagram y TikTok | Lun 11/1 a las 21:00 | Eduardo |
 | Ganchos nuevos | Reescribir los de los reels sin programar | Antes de cada OK | Claude |
 | Cuatro reels «¿Por qué…?» | 35-60 s, respuesta completa, poco texto, con sonido | Uno por semana | Claude; OK de Eduardo |
 | TikTok | Mantener todos los carruseles. Portada con el gancho en dos frases y el término de búsqueda en la primera línea del pie | Desde la Ficha 20 | Claude |
@@ -72,10 +72,11 @@ Cada uno necesita comprobación clínica antes de usarse.
 - SVA: «Parece asistolia. Es una FV.»
 - Pancreatitis: «Más suero. Peor pulmón.»
 
-## 4. Decisiones pendientes de Eduardo
-1. **¿El reel da la respuesta completa?** Cambia la regla del 22/11 («gancho, sin datos»). Las dosis seguirían en la ficha. Recomendado: sí, en los 4 de la prueba.
-2. **¿Música a mano o del canal?** A mano, cada reel lo sube él desde la app. Con la base propia del canal se puede programar. Recomendado: a mano en el primero y del canal en el resto.
-3. **¿Se adelanta el reel de la insulina al lun 11/1?**
+## 4. Decisiones de Eduardo
+1. **¿El reel da la respuesta completa?** Cambia la regla del 22/11 («gancho, sin datos»). Las dosis seguirían en la ficha. **Sí, a probar en los 4 (2/1/2027).** El resto de reels mantiene la regla.
+2. **¿Música a mano o del canal?** A mano, cada reel lo sube él desde la app. Con la base propia del canal se puede programar. **El primero, a mano. Para el resto, pendiente** (recomendado: la del canal).
+3. **¿Se adelanta el reel de la insulina al lun 11/1?** **Sí (2/1/2027).**
+4. **Ajustes clínicos del reel (caída en 24 h y «Si orina y sin fallo renal»).** **OK (2/1/2027).**
 
 ## 5. Cómo sabremos si funciona
 - Por reel, a los 7 días: visualizaciones, abandono antes de 3 s, envíos por mil.
